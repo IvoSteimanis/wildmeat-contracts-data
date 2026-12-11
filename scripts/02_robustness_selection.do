@@ -44,6 +44,9 @@ keep if wave2 == 1
 * Moved to scripts/_sel_covariates.do on 2026-08-13 so that this script and
 * 02_analysis_intervention_survey.do cannot drift apart again. The list and the
 * labels are unchanged; see that file for why these four and not others.
+* 2026-12-11: the coverage counts above are from July. In the frozen data avg_daily_customers
+* is observed for 161 of the 172 sellers (all interviewed sellers). The attendance model keeps
+* the four covariates as decided; whether to add daily customers is an open question (IS).
 do "$working_ANALYSIS/scripts/_sel_covariates.do"
 
 * Coverage report for the estimation frames, so the sample sizes below are
@@ -147,9 +150,10 @@ gen bio_concern = opinion_biodiversity
 lab var bio_concern "Wild meat threatens wildlife (1-5)"
 lab var share_bushmeat1 "Wild meat dishes out of 10"
 lab var avg_daily_customers "Daily customers"
-* The probit is separated (Stata 16 r(2000): owners with 10 of 10 wild meat dishes and two
-* business-age categories never take up), so the PAP model is reported as a linear
-* probability model with robust SEs, as for the acceptance model above.
+* The probit separated in an earlier version of the data (Stata 16 r(2000): owners with 10 of
+* 10 wild meat dishes and two business-age categories never took up); in that case the PAP
+* model falls back to a linear probability model with robust SEs. In the frozen data (run of
+* 2026-12-11) the probit converges and the table reports probit average marginal effects.
 capture noisily probit takeup_all share_bushmeat1 importance_bushmeat avg_daily_customers i.business_age ///
     bio_concern opinion_zoonoses if bushmeat_maquis == 1, robust
 local pap_est = cond(_rc, "LPM", "probit AME")
@@ -165,6 +169,36 @@ else {
 di "PAPTAKEUP estimator = `pap_est' ; N = " e(N)
 quietly count if e(sample) & takeup_all == 1
 di "PAPTAKEUP takers in sample: " r(N)
+
+* --- (4b) MAIN since 2026-12-11 (IS): keep the 18 interviewed sellers with one missing covariate ---
+* Complete case above (4) drops 11 never-interviewed sellers (unavoidable) and 18 interviewed sellers who
+* miss exactly one covariate: business age (14) or importance of wild meat (4). Their missingness is
+* not related to attendance or take-up (decisions.md 2026-12-11). This model, on all 161 interviewed
+* sellers, is the main take-up determinants model; complete case (4) is reported next to it in the SI.
+* Business age gets a "not reported" category (9) and importance is mean-imputed among interviewed
+* sellers with a missing indicator. Same estimator and SEs. Variables are recoded in place inside
+* preserve so the column lines up with the complete-case one in the table.
+preserve
+    keep if bushmeat_maquis == 1 & !missing(share_bushmeat1)        // interviewed sellers (161)
+    assert _N == 161
+    quietly replace business_age = 9 if missing(business_age)
+    gen byte imp_missing = missing(importance_bushmeat)
+    lab var imp_missing "Importance of wild meat not reported"
+    quietly summarize importance_bushmeat
+    quietly replace importance_bushmeat = r(mean) if imp_missing
+    if "`pap_est'" == "LPM" {
+        reg takeup_all share_bushmeat1 importance_bushmeat imp_missing avg_daily_customers i.business_age ///
+            bio_concern opinion_zoonoses, robust
+    }
+    else {
+        probit takeup_all share_bushmeat1 importance_bushmeat imp_missing avg_daily_customers i.business_age ///
+            bio_concern opinion_zoonoses, robust
+        margins, dydx(*) post
+    }
+    eststo takeup_pap_all
+    di "PAPTAKEUP_ALL N = " e(N)
+    assert e(N) == 161
+restore
 
 * --- Export combined table ---
 esttab workshop_ame contract_lpm using ///
@@ -186,13 +220,14 @@ esttab workshop_ame contract_lpm using ///
 * 2026-10-22: the contract-acceptance LPM among attendees is dropped from the SI table
 * (only 1 of 12 decliners has baseline data, so it cannot show anything about who
 * declines); the PAP take-up model (4) takes its place.
-esttab takeup_h1 workshop_ame takeup_pap using ///
+* 2026-12-11: the take-up model on all 161 interviewed sellers (4b) is column 3 (main); complete case is column 4.
+esttab takeup_h1 workshop_ame takeup_pap_all takeup_pap using ///
     "$working_ANALYSIS/results/tables/selection_models.tex", ///
     se(%9.3f) star(* 0.05 ** 0.01 *** 0.001) label booktabs ///
-    keep(2.participation $sel_covariates share_bushmeat1 avg_daily_customers 2.business_age 3.business_age 4.business_age bio_concern) ///
-    order(2.participation share_bushmeat1 importance_bushmeat avg_daily_customers 2.business_age 3.business_age 4.business_age bio_concern opinion_zoonoses) ///
-    coeflabels(2.participation "Offered poster+compensation (vs poster)") ///
-    mtitles("Take-up by offer (AME)" "Workshop attendance (AME)" "Take-up, PAP covariates (`pap_est')") ///
+    keep(2.participation $sel_covariates share_bushmeat1 avg_daily_customers 2.business_age 3.business_age 4.business_age 9.business_age imp_missing bio_concern) ///
+    order(2.participation share_bushmeat1 importance_bushmeat imp_missing avg_daily_customers 2.business_age 3.business_age 4.business_age 9.business_age bio_concern opinion_zoonoses) ///
+    coeflabels(2.participation "Offered poster+compensation (vs poster)" 9.business_age "Business age not reported" imp_missing "Importance not reported (imputed at mean)") ///
+    mtitles("Take-up by offer (AME)" "Workshop attendance (AME)" "Take-up, PAP covariates (`pap_est')" "Take-up, complete cases (`pap_est')") ///
     stats(N, labels("Observations") fmt(%9.0f)) ///
     nonotes nonumbers replace
 
