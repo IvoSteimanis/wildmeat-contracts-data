@@ -1,0 +1,3 @@
+name,type,vallab,varlab
+site_id,long,,"Sampling site (code), Yopougon, 2024 consumer survey"
+any_bushmeat,long,,Ate any wild meat species in the past 30 days (1 = yes)

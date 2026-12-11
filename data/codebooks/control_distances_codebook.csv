@@ -1,0 +1,5 @@
+name,type,vallab,varlab
+maquis_id,long,,Restaurant (release id; order of the original id)
+min_dist_treated,float,,Min distance to treated maquis (km)
+avg_dist_treated,float,,Avg distance to treated maquis (km)
+n_treated_1km,float,,Number of treated maquis within 1km

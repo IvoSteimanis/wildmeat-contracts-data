@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use these data, please cite this dataset (Zenodo concept DOI) and the paper."
-title: "Data: Temporary voluntary compensation contracts reduce wild meat sales in a zoonotic disease hotspot"
+message: "If you use these data or code, please cite this package (Zenodo concept DOI) and the paper."
+title: "Replication package: Temporary voluntary compensation contracts reduce wild meat sales in a zoonotic disease hotspot"
 type: dataset
 license: CC-BY-4.0
-version: "1.0"
-date-released: "2026-10-28"
+version: "2.0"
+date-released: "2026-12-10"
 authors:
   - family-names: Steimanis
     given-names: Ivo

@@ -1,7 +1,8 @@
 {
-  "title": "Data: Temporary voluntary compensation contracts reduce wild meat sales in a zoonotic disease hotspot",
+  "title": "Replication package: Temporary voluntary compensation contracts reduce wild meat sales in a zoonotic disease hotspot",
   "upload_type": "dataset",
-  "description": "De-identified data for a field experiment with informal restaurant owners in Abidjan, Côte d'Ivoire (2025), its twelve-month follow-up (2026), and a companion online donation experiment (Prolific, 2025). Version 1 contains the cleaned datasets; the full replication package will be added after publication.",
+  "version": "2.0",
+  "description": "De-identified data and analysis code for a field experiment with informal restaurant owners in Abidjan, Côte d'Ivoire (2025), its twelve-month follow-up (2026), and a companion online donation experiment (Prolific, 2025). Version 2 is the full replication package: running run.do (Stata) and scripts/r/run_all_figures.R (R) reproduces every table and figure of the paper and its Supplementary Information from the released data, except the study-site map, which needs restaurant coordinates. README.md maps each exhibit to its script and output. Version 1 contained the cleaned datasets only. Data: CC BY 4.0; code: MIT (LICENSE-CODE).",
   "license": "cc-by-4.0",
   "access_right": "open",
   "creators": [
@@ -14,7 +15,8 @@
   ],
   "notes": "Funding: Volkswagen Foundation (Ref. 9C 446) and the Austrian Science Fund (FWF, Grant DOI 10.55776/F63).",
   "related_identifiers": [
-    {"identifier": "https://osf.io/yzqng", "relation": "isDocumentedBy", "resource_type": "publication-preprint", "scheme": "url"}
+    {"identifier": "https://osf.io/4fw26", "relation": "isDocumentedBy", "resource_type": "other", "scheme": "url"},
+    {"identifier": "https://osf.io/yzqng", "relation": "isSupplementTo", "resource_type": "other", "scheme": "url"}
   ],
-  "keywords": ["wild meat", "bushmeat", "field experiment", "compensation contracts", "Côte d'Ivoire", "zoonoses"]
+  "keywords": ["wild meat", "bushmeat", "field experiment", "compensation contracts", "Côte d'Ivoire", "zoonoses", "replication package"]
 }

@@ -1,0 +1,1403 @@
+file,variable,type,label,decision,reason
+2025_baseline_rdy.dta,maquis_id,int16,maquis_id,REKEY,restaurant id -> order-preserving release id
+2025_baseline_rdy.dta,poster_id,int16,poster_id,DROP,poster number (printed on the poster at the restaurant)
+2025_baseline_rdy.dta,enumerator,int8,Please select your tablet number:,CODE,enumerator -> numeric code
+2025_baseline_rdy.dta,maquis_name,string,maquis_name,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,treatment,string,,KEEP,text used by analysis (codes or dish names)
+2025_baseline_rdy.dta,contact_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,mobile_money,string,Which mobile money application should we use to sent you or a person you trust t,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,latitude,double,latitude,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,longitude,double,longitude,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,today,int16,,KEEP,
+2025_baseline_rdy.dta,deviceid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,id,int16,unique respondent id,DROP,"survey row index, not used"
+2025_baseline_rdy.dta,start,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,end,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,maquis_previous,int8,Has this maquis already been visited in a previous data collection and has a uni,KEEP,
+2025_baseline_rdy.dta,gps_coord,string,Please record the location of the maquis before you approach the owner for the i,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,female,int8,[DO NOT READ] What is the gender of the respondent?,KEEP,
+2025_baseline_rdy.dta,contract_length,int8,list(1 = 2-weeks; 2 = 4-weeks),KEEP,
+2025_baseline_rdy.dta,owner,int8,Are you the owner or manager of this business?,KEEP,
+2025_baseline_rdy.dta,business_age,int8,How many years ago did you start the business?,KEEP,
+2025_baseline_rdy.dta,start_managing,int8,How many years ago did you start managing this business?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,workers_paid,int8,Number of paid workers:,KEEP,
+2025_baseline_rdy.dta,workers_unpaid,int8,Number of unpaid workers:,KEEP,
+2025_baseline_rdy.dta,opening_days,int8,How many days per week are you open?,KEEP,
+2025_baseline_rdy.dta,serving1,int8,Breakfast,KEEP,
+2025_baseline_rdy.dta,serving2,int8,Lunch,KEEP,
+2025_baseline_rdy.dta,serving3,int8,Dinner,KEEP,
+2025_baseline_rdy.dta,serving4,int8,Drinks (alcoholic),KEEP,
+2025_baseline_rdy.dta,tables,int8,How many tables do you have?,KEEP,
+2025_baseline_rdy.dta,chairs,int8,How many chairs do you have?,KEEP,
+2025_baseline_rdy.dta,customers_weekday,int16,on weekdays? (per day),KEEP,
+2025_baseline_rdy.dta,customers_weekend,int16,on the weekend? (per day),KEEP,
+2025_baseline_rdy.dta,total_customers,int16,,KEEP,
+2025_baseline_rdy.dta,regulars,int16,How many of your  customers are 'regulars' ? These are people you recognize as t,KEEP,
+2025_baseline_rdy.dta,meats_offered1,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered2,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered3,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered4,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered5,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered6,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered7,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered8,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered9,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered10,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered11,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered12,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered13,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered14,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered15,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered66,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered88,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered99,int8,,KEEP,
+2025_baseline_rdy.dta,meats_offered_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,daily_profit,int8,"On a typical day, how much profit do you make? Considering all the input  cost o",KEEP,
+2025_baseline_rdy.dta,share_bushmeat1,int8,"Out of 10  dishes sold, how many typically contain bushmeat (agouti, biche, pang",KEEP,
+2025_baseline_rdy.dta,share_bushmeat2,int8,"How much of your daily profit comes from bushmeat (such as agouti, biche, pangol",KEEP,
+2025_baseline_rdy.dta,importance_bushmeat,int8,"Please tell me, in general, how dependent is your business on selling wild meat?",KEEP,
+2025_baseline_rdy.dta,empirical_expectations,int8,Make a guess of how many out of 10 maquis in this area offer bushmeat regularly?,KEEP,
+2025_baseline_rdy.dta,opinion_biodiversity,int8,"Hunting, trading and eating bushmeat threatens wild animal populations in our fo",KEEP,
+2025_baseline_rdy.dta,opinion_biodiversity2,int8,Some wild animals might completely disappear from Côte d'Ivoire's forests.,KEEP,
+2025_baseline_rdy.dta,opinion_zoonoses,int8,Diseases can spread from wild animals to humans through contact causing public h,KEEP,
+2025_baseline_rdy.dta,opinion_zoonoses2,int8,"Bushmeat hunting, trade and consumption increase the risk of such disease outbre",KEEP,
+2025_baseline_rdy.dta,phone_number_mm,string,Phone number to which we should transfer the money as agreed on in the contract,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,same_phone,int8,Can we reach you on the same number as the one for the mobile money payment ()?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,phone_number_updated,string,Your phone_number:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,surname_you,string,Your name:,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,name_you,string,Your surname:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,complete,int8,[DO NOT READ] Did the respondent complete the survey?,KEEP,
+2025_baseline_rdy.dta,reason_complete,string,[DO NOT READ] What is the reason for not completing survey?,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,comment,string,[DO NOT READ] Please add any comments about the interview here:,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,_id,int32,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,_uuid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,_submission_time,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,_status,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,_submitted_by,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,__version__,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,consent,float,,KEEP,
+2025_baseline_rdy.dta,bushmeat_maquis,float,,KEEP,
+2025_baseline_rdy.dta,no_accounting_training,float,,KEEP,
+2025_baseline_rdy.dta,end_001,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,written_consent,string,Ask the respondent to sign on the tablet if they agree to give their consent and,DROP,consent record
+2025_baseline_rdy.dta,consequences_stop_bushmeat1,int8,Customer loss,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat2,int8,Difficult to substitute,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat3,int8,Lower profits,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat4,int8,Issues with suppliers,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat5,int8,Reputation concern,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat6,int8,Customer disapproval,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat66,int8,Other,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat88,int8,Don't know,KEEP,
+2025_baseline_rdy.dta,consequences_stop_bushmeat99,int8,Will not say,KEEP,
+2025_baseline_rdy.dta,consequences_stop_other,string,What other consequences?,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,consequences_customers,int8,Do you think you could maintain your current customer base with non-bushmeat dis,KEEP,
+2025_baseline_rdy.dta,wta_poster,int8,Suppose you were offered a one-time payment to:  - Display an A1-size informatio,KEEP,
+2025_baseline_rdy.dta,wta_poster_certainty,int8,How certain are you about this amount?,KEEP,
+2025_baseline_rdy.dta,poster_concern,int8,What is your main concern about displaying the poster?,KEEP,
+2025_baseline_rdy.dta,poster_concern_other,string,What other concern?,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,willingness_participate,int8,Would you be interested to be  contacted by us with offers for financial trainin,KEEP,
+2025_baseline_rdy.dta,decision_maker,int8,"Suppose you were offered such a contract,  can you take the final decision of si",KEEP,
+2025_baseline_rdy.dta,reason_no_consent1,int8,Lack of time,KEEP,
+2025_baseline_rdy.dta,reason_no_consent2,int8,Distrust,KEEP,
+2025_baseline_rdy.dta,reason_no_consent3,int8,Fear of negative impact,KEEP,
+2025_baseline_rdy.dta,reason_no_consent4,int8,Privacy / anonymity concerns,KEEP,
+2025_baseline_rdy.dta,reason_no_consent66,int8,Other,KEEP,
+2025_baseline_rdy.dta,reason_no_consent_other,string,Please specify,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,appointment,int8,You said you do not have time right now. Could i come back on another day for th,KEEP,
+2025_baseline_rdy.dta,dish_days_other,int8,1 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_other,int8,1 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_other,int8,1 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_other,int8,1 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_beef,int8,2 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_beef,int8,2 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_beef,int8,2 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_beef,int8,2 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_bat,int8,3 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_bat,int8,3 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_bat,int8,3 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_bat,int8,3 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_chimpanzee,int8,4 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_chimpanzee,int8,4 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_chimpanzee,int8,4 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_chimpanzee,int8,4 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_goat,int8,5 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_goat,int8,5 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_goat,int8,5 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_goat,int8,5 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_antilope,int8,6 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_antilope,int8,6 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_antilope,int8,6 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_antilope,int8,6 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_sheep,int8,7 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_sheep,int8,7 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_sheep,int8,7 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_sheep,int8,7 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_bird,int8,8 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_bird,int8,8 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_bird,int8,8 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_bird,int8,8 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_pangolin,int8,9 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_pangolin,int8,9 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_pangolin,int8,9 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_pangolin,int8,9 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_fish,int8,10 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_fish,int8,10 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_fish,int8,10 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_fish,int8,10 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_porc,int8,11 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_porc,int8,11 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_porc,int8,11 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_porc,int8,11 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_chicken,int8,12 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_chicken,int8,12 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_chicken,int8,12 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_chicken,int8,12 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_reptiles,int8,13 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_reptiles,int8,13 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_reptiles,int8,13 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_reptiles,int8,13 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_agouti,int8,14 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_agouti,int8,14 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_agouti,int8,14 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_agouti,int8,14 dish_profit,KEEP,
+2025_baseline_rdy.dta,dish_days_monkey,int8,15 dish_days,KEEP,
+2025_baseline_rdy.dta,dish_plates_monkey,int8,15 dish_plates,KEEP,
+2025_baseline_rdy.dta,dish_price_monkey,int8,15 dish_price,KEEP,
+2025_baseline_rdy.dta,dish_profit_monkey,int8,15 dish_profit,KEEP,
+2025_baseline_rdy.dta,bushmeat_frequency_14,float,,KEEP,
+2025_baseline_rdy.dta,wta_stop_bushmeat,float,,KEEP,
+2025_baseline_rdy.dta,wta_certainty,float,,KEEP,
+2025_baseline_rdy.dta,bushmeat_interest,float,,KEEP,
+2025_baseline_rdy.dta,bushmeat_willing,float,,KEEP,
+2025_baseline_rdy.dta,bushmeat_profit_share1,int8,None (0%),KEEP,
+2025_baseline_rdy.dta,bushmeat_profit_share2,int8,Very little (1-20%),KEEP,
+2025_baseline_rdy.dta,bushmeat_profit_share3,int8,Some (21-40%),KEEP,
+2025_baseline_rdy.dta,bushmeat_profit_share4,int8,About half (41-50%),KEEP,
+2025_baseline_rdy.dta,bushmeat_profit_share5,int8,Most (61-80%),KEEP,
+2025_baseline_rdy.dta,bushmeat_profit_share6,int8,Almost all (81-100%),KEEP,
+2025_baseline_rdy.dta,bio_zoonoses_index,float,mean(unstandardized items),KEEP,
+2025_baseline_rdy.dta,surname,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,phone_number,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_baseline_rdy.dta,participate_ft,int8,participate_ft,KEEP,
+2025_baseline_rdy.dta,FT_id,int8,FT_id,DROP,"field-team record number, not used"
+2025_baseline_rdy.dta,contract_offered,int8,contract_offered,KEEP,
+2025_baseline_rdy.dta,contract_type,int8,contract_type,KEEP,
+2025_baseline_rdy.dta,contract_accepted,int8,contract_accepted,KEEP,
+2025_baseline_rdy.dta,started_project,int8,started_project,KEEP,
+2025_baseline_rdy.dta,finished_project,int8,finished_project,KEEP,
+2025_baseline_rdy.dta,notes,string,notes,DROP,text not used by any analysis script
+2025_baseline_rdy.dta,contract_type_recorded,int8,,KEEP,
+2025_baseline_rdy.dta,started_project_recorded,int8,,KEEP,
+2025_baseline_rdy.dta,intervention,float,,KEEP,
+2025_baseline_rdy.dta,participation,float,,KEEP,
+2025_baseline_rdy.dta,avg_daily_customers,float,,KEEP,
+2025_baseline_rdy.dta,avg_daily_busmeat_sales,float,,KEEP,
+2025_baseline_rdy.dta,wave,string,,KEEP,text used by analysis (codes or dish names)
+2025_endline_rdy.dta,today,string,,KEEP,text used by analysis (codes or dish names)
+2025_endline_rdy.dta,deviceid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,start,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,end,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,enumerator,int8,Please select your tablet number:,CODE,enumerator -> numeric code
+2025_endline_rdy.dta,maquis_id,int16,"What is the unique maquis identification number (""maquis_id"" on google maps) of",REKEY,restaurant id -> order-preserving release id
+2025_endline_rdy.dta,written_consent,string,Ask the respondent to sign on the tablet if they agree to give their consent and,DROP,consent record
+2025_endline_rdy.dta,written_consent_URL,string,,DROP,text not used by any analysis script
+2025_endline_rdy.dta,consent,int8,[DO NOT READ] Has the respondent given written or oral consent?,KEEP,
+2025_endline_rdy.dta,respondent_same,int8,Are you the same person who participated in our original survey?,KEEP,
+2025_endline_rdy.dta,respondent_same_other,string,Who are you?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,meats_offered,string,"In the __past 14 days__, which meats did you offer at your maquis?",DROP,text not used by any analysis script
+2025_endline_rdy.dta,meats_offered1,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered2,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered3,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered4,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered5,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered6,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered7,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered8,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered9,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered10,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered11,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered12,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered13,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered14,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered15,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered66,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered88,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered99,int8,,KEEP,
+2025_endline_rdy.dta,meats_offered_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,bushmeat_current_check,int8,"Based on your answers, you currently (within the past 14 days) sell bushmeat . I",KEEP,
+2025_endline_rdy.dta,daily_profit,int8,"On a typical day, how much profit do you make? Considering all the input  cost o",KEEP,
+2025_endline_rdy.dta,share_bushmeat1,int8,"Out of 10  dishes sold, how many typically contain bushmeat (agouti, biche, pang",KEEP,
+2025_endline_rdy.dta,share_bushmeat2,int8,"How much of your daily profit comes from bushmeat (such as agouti, biche, pangol",KEEP,
+2025_endline_rdy.dta,importance_bushmeat,int8,"Please tell me, in general, how dependent is your business on selling wild meat?",KEEP,
+2025_endline_rdy.dta,empirical_expectations,int8,Make a guess of how many out of 10 maquis in this area offer bushmeat regularly?,KEEP,
+2025_endline_rdy.dta,customer_pressure_bushmeat,int8,I feel pressure from customers to serve bushmeat.,KEEP,
+2025_endline_rdy.dta,peer_influence,int8,Other maquis owners in this area influence my decisions about what to serve.,KEEP,
+2025_endline_rdy.dta,peer_bushmeat_changes,int8,I have noticed other maquis in this area changing how much bushmeat they sell in,KEEP,
+2025_endline_rdy.dta,openness1,int8,Not dealing with bushmeat gives me more time to improve my menu or customer serv,KEEP,
+2025_endline_rdy.dta,openness2,int8,Not offering bushmeat reduces the number of customers and profits I make.,KEEP,
+2025_endline_rdy.dta,openness3,int8,I can earn the same or more by offering other dishes instead of bushmeat.  ,KEEP,
+2025_endline_rdy.dta,openness4,int8,"I am confident that I can offer an attractive menu without bushmeat, even if som",KEEP,
+2025_endline_rdy.dta,openness5,int8,I have the skills and knowledge needed to change how I run my restaurant if I de,KEEP,
+2025_endline_rdy.dta,openness6,int8,I like experimenting with new dishes or changing my menu to attract different cu,KEEP,
+2025_endline_rdy.dta,openness7,int8,"Avoiding bushmeat is good for health and the environment, and I want my business",KEEP,
+2025_endline_rdy.dta,intention1,int8,I plan to reduce or stop selling bushmeat in the next 6 months.,KEEP,
+2025_endline_rdy.dta,intention2,int8,I want my restaurant to become known for dishes other than bushmeat.,KEEP,
+2025_endline_rdy.dta,intention3,int8,I plan to talk to my customers about why I offer alternatives to bushmeat.,KEEP,
+2025_endline_rdy.dta,participation_recall,int8,What did your participation in the project involve?,KEEP,
+2025_endline_rdy.dta,participation_recall_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,project_info,int8,How did you get to know about the project?,KEEP,
+2025_endline_rdy.dta,project_info_other,string,How?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,reason_non_participation,string,Why did you not participate further in the project?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,reason_non_participation1,int8,Lack of time,KEEP,
+2025_endline_rdy.dta,reason_non_participation2,int8,Distrust,KEEP,
+2025_endline_rdy.dta,reason_non_participation3,int8,Fear of negative impact,KEEP,
+2025_endline_rdy.dta,reason_non_participation4,int8,Privacy / anonymity concerns,KEEP,
+2025_endline_rdy.dta,reason_non_participation5,int8,Not relevant to me,KEEP,
+2025_endline_rdy.dta,reason_non_participation66,int8,Other,KEEP,
+2025_endline_rdy.dta,reason_non_other,string,What other reason?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,training_recall,int8,Do you remember participating in financial accounting training with our team?,KEEP,
+2025_endline_rdy.dta,training_content_recall,string,"What do you remember learning in the training? (do not read answer categories, t",DROP,text not used by any analysis script
+2025_endline_rdy.dta,training_content_recall1,int8,How to calculate profit,KEEP,
+2025_endline_rdy.dta,training_content_recall2,int8,Record keeping methods,KEEP,
+2025_endline_rdy.dta,training_content_recall3,int8,Tracking daily expenses,KEEP,
+2025_endline_rdy.dta,training_content_recall4,int8,Planning purchases,KEEP,
+2025_endline_rdy.dta,training_content_recall5,int8,Business decision making,KEEP,
+2025_endline_rdy.dta,training_content_recall66,int8,"Other, specify:",KEEP,
+2025_endline_rdy.dta,training_content_recall88,int8,Don't know,KEEP,
+2025_endline_rdy.dta,training_content_other,string,What else do you remember?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,training_usefulness,int8,How useful was the financial training for your business?,KEEP,
+2025_endline_rdy.dta,poster_customer_reaction,int8,How did customers react to the poster?,KEEP,
+2025_endline_rdy.dta,poster_customer_other,string,How?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,app_usefulness,int8,How useful was the customer application for your business?,KEEP,
+2025_endline_rdy.dta,stop_customer_reaction,string,How did customers react when you stopped selling bushmeat for 4 weeks?,KEEP,text used by analysis (codes or dish names)
+2025_endline_rdy.dta,stop_customer_reaction1,int8,They accepted it without complaints,KEEP,
+2025_endline_rdy.dta,stop_customer_reaction2,int8,They asked for bushmeat anyway,KEEP,
+2025_endline_rdy.dta,stop_customer_reaction3,int8,Some stopped coming,KEEP,
+2025_endline_rdy.dta,stop_customer_reaction4,int8,They were curious and tried the new dishes,KEEP,
+2025_endline_rdy.dta,stop_customer_reaction5,int8,They appreciated the change,KEEP,
+2025_endline_rdy.dta,stop_customer_reaction66,int8,"Other, specify:",KEEP,
+2025_endline_rdy.dta,stop_customer_reaction88,int8,Don't know,KEEP,
+2025_endline_rdy.dta,change_reaction,int8,"Over the 4-week period, did the way customers reacted to your menu change?",KEEP,
+2025_endline_rdy.dta,change_reaction_other,string,How did customer reactions change over time?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,sufficient_compensation,int8,To what extent did the compensation cover the profits you lost by not selling bu,KEEP,
+2025_endline_rdy.dta,fairness_compensation,int8,Would you have needed more or less compensation to feel the contract was fair?,KEEP,
+2025_endline_rdy.dta,behavior_changes,string,"Since participating in this project, which of the following changes have you mad",DROP,text not used by any analysis script
+2025_endline_rdy.dta,behavior_changes1,int8,I keep better records of my sales,KEEP,
+2025_endline_rdy.dta,behavior_changes2,int8,I calculate profits more carefully,KEEP,
+2025_endline_rdy.dta,behavior_changes3,int8,I plan my purchases more carefully,KEEP,
+2025_endline_rdy.dta,behavior_changes4,int8,I interact more with my customers,KEEP,
+2025_endline_rdy.dta,behavior_changes5,int8,I have reduced my bushmeat sales,KEEP,
+2025_endline_rdy.dta,behavior_changes6,int8,I have improved food safety in my kitchen,KEEP,
+2025_endline_rdy.dta,behavior_changes7,int8,Nothing changed,KEEP,
+2025_endline_rdy.dta,behavior_changes66,int8,"Other, specify:",KEEP,
+2025_endline_rdy.dta,behavior_changes88,int8,Don't know,KEEP,
+2025_endline_rdy.dta,behavior_changes_other,string,What other changes?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,spillover_sharing,string,Have you shared anything you learned or discussed during this project with other,DROP,text not used by any analysis script
+2025_endline_rdy.dta,spillover_sharing1,int8,I shared why it is important to reduce bushmeat consumption,KEEP,
+2025_endline_rdy.dta,spillover_sharing2,int8,I talked about using alternatives to bushmeat in restaurant menus,KEEP,
+2025_endline_rdy.dta,spillover_sharing3,int8,I shared the posters or messages shown during the project,KEEP,
+2025_endline_rdy.dta,spillover_sharing4,int8,I talked about the payments or contracts offered,KEEP,
+2025_endline_rdy.dta,spillover_sharing5,int8,I shared information about how to keep better sales or profit records,KEEP,
+2025_endline_rdy.dta,spillover_sharing6,int8,I did not share any information,KEEP,
+2025_endline_rdy.dta,spillover_sharing66,int8,"Other, specify:",KEEP,
+2025_endline_rdy.dta,spillover_sharing88,int8,Don't know,KEEP,
+2025_endline_rdy.dta,opinion_biodiversity,int8,"Hunting, trading and eating bushmeat threatens wild animal populations in our fo",KEEP,
+2025_endline_rdy.dta,opinion_biodiversity2,int8,Some wild animals might completely disappear from Côte d'Ivoire's forests.,KEEP,
+2025_endline_rdy.dta,opinion_zoonoses,int8,Diseases can spread from wild animals to humans through contact causing public h,KEEP,
+2025_endline_rdy.dta,opinion_zoonoses2,int8,"Bushmeat hunting, trade and consumption increase the risk of such disease outbre",KEEP,
+2025_endline_rdy.dta,knowledge_handling,int8,I know how to safely handle different types of meat.,KEEP,
+2025_endline_rdy.dta,profit_calculation,int16,"Imagine you buy ingredients for 5,000 CFA, pay 2,000 CFA for other costs (rent,",KEEP,
+2025_endline_rdy.dta,fixed_costs_understanding,int8,Which of these costs stays the same whether you serve 10 customers or 50 custome,KEEP,
+2025_endline_rdy.dta,record_keeping,int8,Do you currently keep written records of your daily sales?,KEEP,
+2025_endline_rdy.dta,record_keeping_method,int8,How do you keep these records?,KEEP,
+2025_endline_rdy.dta,hand_washing,int8,How often do you wash your hands with soap while preparing food?,KEEP,
+2025_endline_rdy.dta,cutting_boards,int8,Do you use different cutting boards or knives for different types of meat?,KEEP,
+2025_endline_rdy.dta,meat_storage,int8,"How do you usually store different types of meat (e.g., chicken, fish, bushmeat)",KEEP,
+2025_endline_rdy.dta,meat_storage_other,string,How?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,cleaning_products,string,What do you use to clean surfaces where you prepare meat?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,cleaning_products1,int8,Water,KEEP,
+2025_endline_rdy.dta,cleaning_products2,int8,Soap,KEEP,
+2025_endline_rdy.dta,cleaning_products3,int8,Bleach / disinfectant,KEEP,
+2025_endline_rdy.dta,cleaning_products4,int8,Cloth or Towel,KEEP,
+2025_endline_rdy.dta,cleaning_products5,int8,Other chemical products,KEEP,
+2025_endline_rdy.dta,cleaning_products6,int8,I  don’t clean surfaces,KEEP,
+2025_endline_rdy.dta,cleaning_products88,int8,Don't know,KEEP,
+2025_endline_rdy.dta,cleaning_frequency,int8,How often do you clean your cooking area?,KEEP,
+2025_endline_rdy.dta,bushmeat_handling,string,Do you take any special precautions when handling bushmeat compared to other mea,DROP,text not used by any analysis script
+2025_endline_rdy.dta,bushmeat_handling1,int8,I wash hands carefully,KEEP,
+2025_endline_rdy.dta,bushmeat_handling2,int8,I use separate tools or chopping boards,KEEP,
+2025_endline_rdy.dta,bushmeat_handling3,int8,I wear gloves or other protection,KEEP,
+2025_endline_rdy.dta,bushmeat_handling4,int8,I cook bushmeat longer or at higher temperatures,KEEP,
+2025_endline_rdy.dta,bushmeat_handling5,int8,I do not take any precautions,KEEP,
+2025_endline_rdy.dta,bushmeat_handling6,int8,I do not handle bushmeat personally,KEEP,
+2025_endline_rdy.dta,bushmeat_handling66,int8,Other precautions (please specify): __________,KEEP,
+2025_endline_rdy.dta,bushmeat_handling88,int8,Don't know,KEEP,
+2025_endline_rdy.dta,bushmeat_handling_other,string,What else?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,overall_satisfaction,int8,"Overall, how do you feel about having participated in our study?",KEEP,
+2025_endline_rdy.dta,feedback,string,"Do you have any feedback, suggestions, or ideas for us? (Optional open text)",DROP,text not used by any analysis script
+2025_endline_rdy.dta,intervention_audit,string,[DO NOT READ - ENUMERATOR OBSERVATIONS ONLY] Quickly observe and select all that,DROP,text not used by any analysis script
+2025_endline_rdy.dta,intervention_audit1,int8,Poster prominently displayed,KEEP,
+2025_endline_rdy.dta,intervention_audit2,int8,Poster visible but hidden/damaged,KEEP,
+2025_endline_rdy.dta,intervention_audit3,int8,No poster visible,KEEP,
+2025_endline_rdy.dta,intervention_audit4,int8,Bushmeat on written menu/board,KEEP,
+2025_endline_rdy.dta,intervention_audit5,int8,Bushmeat in prep area/kitchen,KEEP,
+2025_endline_rdy.dta,intervention_audit6,int8,Bushmeat in storage/freezer,KEEP,
+2025_endline_rdy.dta,intervention_audit7,int8,Customers ordering bushmeat,KEEP,
+2025_endline_rdy.dta,intervention_audit8,int8,No bushmeat evidence observed,KEEP,
+2025_endline_rdy.dta,intervention_audit9,int8,Clean food prep area,KEEP,
+2025_endline_rdy.dta,intervention_audit10,int8,Poor cleanliness observed,KEEP,
+2025_endline_rdy.dta,intervention_audit11,int8,Respondent seemed evasive,KEEP,
+2025_endline_rdy.dta,intervention_audit12,int8,Limited visibility of kitchen/storage,KEEP,
+2025_endline_rdy.dta,intervention_audit13,int8,Nothing.,KEEP,
+2025_endline_rdy.dta,audit_notes,string,[DO NOT READ] Brief notes on key observations:,DROP,text not used by any analysis script
+2025_endline_rdy.dta,complete,int8,[DO NOT READ] Did the respondent complete the survey?,KEEP,
+2025_endline_rdy.dta,reason_no_consent,string,What were the reasons the owner refused to participate?,DROP,text not used by any analysis script
+2025_endline_rdy.dta,reason_no_consent1,int8,Lack of time,KEEP,
+2025_endline_rdy.dta,reason_no_consent2,int8,Distrust,KEEP,
+2025_endline_rdy.dta,reason_no_consent3,int8,Fear of negative impact,KEEP,
+2025_endline_rdy.dta,reason_no_consent4,int8,Privacy / anonymity concerns,KEEP,
+2025_endline_rdy.dta,reason_no_consent5,int8,Not relevant to me,KEEP,
+2025_endline_rdy.dta,reason_no_consent66,int8,Other,KEEP,
+2025_endline_rdy.dta,reason_no_consent_other,string,Please specify,DROP,text not used by any analysis script
+2025_endline_rdy.dta,_id,int32,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,_uuid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,_submission_time,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,_status,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,_submitted_by,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,__version__,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,_index,int16,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_endline_rdy.dta,wave,string,,KEEP,text used by analysis (codes or dish names)
+2025_endline_rdy.dta,interview_order,float,,KEEP,
+2025_endline_rdy.dta,n_interviews,float,,KEEP,
+2025_field_study_surveys.dta,maquis_id,int16,maquis_id,REKEY,restaurant id -> order-preserving release id
+2025_field_study_surveys.dta,poster_id,int16,poster_id,DROP,poster number (printed on the poster at the restaurant)
+2025_field_study_surveys.dta,enumerator,int8,Please select your tablet number:,CODE,enumerator -> numeric code
+2025_field_study_surveys.dta,maquis_name,string,maquis_name,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,treatment,string,,KEEP,text used by analysis (codes or dish names)
+2025_field_study_surveys.dta,contact_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,mobile_money,string,Which mobile money application should we use to sent you or a person you trust t,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,latitude,double,latitude,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,longitude,double,longitude,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,start,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,end,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,maquis_previous,int8,Has this maquis already been visited in a previous data collection and has a uni,KEEP,
+2025_field_study_surveys.dta,female,int8,Female Owner (%),KEEP,
+2025_field_study_surveys.dta,contract_length,int8,list(1 = 2-weeks; 2 = 4-weeks),KEEP,
+2025_field_study_surveys.dta,owner,int8,Are you the owner or manager of this business?,KEEP,
+2025_field_study_surveys.dta,business_age,int8,How many years ago did you start the business?,KEEP,
+2025_field_study_surveys.dta,start_managing,int8,How many years ago did you start managing this business?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,workers_paid,int8,Number of paid workers:,KEEP,
+2025_field_study_surveys.dta,workers_unpaid,int8,Number of unpaid workers:,KEEP,
+2025_field_study_surveys.dta,opening_days,int8,Days open per week,KEEP,
+2025_field_study_surveys.dta,serving1,int8,Breakfast,KEEP,
+2025_field_study_surveys.dta,serving2,int8,Lunch,KEEP,
+2025_field_study_surveys.dta,serving3,int8,Dinner,KEEP,
+2025_field_study_surveys.dta,serving4,int8,Drinks (alcoholic),KEEP,
+2025_field_study_surveys.dta,tables,int8,How many tables do you have?,KEEP,
+2025_field_study_surveys.dta,chairs,int8,How many chairs do you have?,KEEP,
+2025_field_study_surveys.dta,customers_weekday,int16,on weekdays? (per day),KEEP,
+2025_field_study_surveys.dta,customers_weekend,int16,on the weekend? (per day),KEEP,
+2025_field_study_surveys.dta,total_customers,int16,,KEEP,
+2025_field_study_surveys.dta,regulars,int16,How many of your  customers are 'regulars' ? These are people you recognize as t,KEEP,
+2025_field_study_surveys.dta,meats_offered1,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered2,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered3,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered4,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered5,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered6,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered7,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered8,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered9,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered10,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered11,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered12,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered13,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered14,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered15,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered66,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered88,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered99,int8,,KEEP,
+2025_field_study_surveys.dta,meats_offered_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,daily_profit,int8,"On a typical day, how much profit do you make? Considering all the input  cost o",KEEP,
+2025_field_study_surveys.dta,share_bushmeat1,int8,"Out of 10  dishes sold, how many typically contain bushmeat (agouti, biche, pang",KEEP,
+2025_field_study_surveys.dta,share_bushmeat2,int8,"How much of your daily profit comes from bushmeat (such as agouti, biche, pangol",KEEP,
+2025_field_study_surveys.dta,importance_bushmeat,int8,Importance of bushmeat (0 to 10),KEEP,
+2025_field_study_surveys.dta,empirical_expectations,int8,Belief: % of Others Selling Bushmeat,KEEP,
+2025_field_study_surveys.dta,opinion_biodiversity,int8,"Hunting, trading and eating bushmeat threatens wild animal populations in our fo",KEEP,
+2025_field_study_surveys.dta,opinion_biodiversity2,int8,Some wild animals might completely disappear from Côte d'Ivoire's forests.,KEEP,
+2025_field_study_surveys.dta,opinion_zoonoses,int8,Diseases can spread from wild animals to humans through contact causing public h,KEEP,
+2025_field_study_surveys.dta,opinion_zoonoses2,int8,"Bushmeat hunting, trade and consumption increase the risk of such disease outbre",KEEP,
+2025_field_study_surveys.dta,phone_number_mm,string,Phone number to which we should transfer the money as agreed on in the contract,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,same_phone,int8,Can we reach you on the same number as the one for the mobile money payment ()?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,phone_number_updated,string,Your phone_number:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,surname_you,string,Your name:,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,name_you,string,Your surname:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,complete,int8,[DO NOT READ] Did the respondent complete the survey?,KEEP,
+2025_field_study_surveys.dta,comment,string,[DO NOT READ] Please add any comments about the interview here:,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,consent,float,,KEEP,
+2025_field_study_surveys.dta,bushmeat_maquis,float,,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat1,int8,Customer loss,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat2,int8,Difficult to substitute,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat3,int8,Lower profits,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat4,int8,Issues with suppliers,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat5,int8,Reputation concern,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat6,int8,Customer disapproval,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat66,int8,Other,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,consequences_stop_bushmeat99,int8,Will not say,KEEP,
+2025_field_study_surveys.dta,consequences_stop_other,string,What other consequences?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,consequences_customers,int8,Do you think you could maintain your current customer base with non-bushmeat dis,KEEP,
+2025_field_study_surveys.dta,wta_poster,int8,Suppose you were offered a one-time payment to:  - Display an A1-size informatio,KEEP,
+2025_field_study_surveys.dta,wta_poster_certainty,int8,How certain are you about this amount?,KEEP,
+2025_field_study_surveys.dta,poster_concern,int8,What is your main concern about displaying the poster?,KEEP,
+2025_field_study_surveys.dta,poster_concern_other,string,What other concern?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,willingness_participate,int8,Would you be interested to be  contacted by us with offers for financial trainin,KEEP,
+2025_field_study_surveys.dta,decision_maker,int8,"Suppose you were offered such a contract,  can you take the final decision of si",KEEP,
+2025_field_study_surveys.dta,reason_no_consent1,int8,Lack of time,KEEP,
+2025_field_study_surveys.dta,reason_no_consent2,int8,Distrust,KEEP,
+2025_field_study_surveys.dta,reason_no_consent3,int8,Fear of negative impact,KEEP,
+2025_field_study_surveys.dta,reason_no_consent4,int8,Privacy / anonymity concerns,KEEP,
+2025_field_study_surveys.dta,reason_no_consent66,int8,Other,KEEP,
+2025_field_study_surveys.dta,reason_no_consent_other,string,Please specify,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,bushmeat_frequency_14,float,,KEEP,
+2025_field_study_surveys.dta,wta_stop_bushmeat,float,,KEEP,
+2025_field_study_surveys.dta,wta_certainty,float,,KEEP,
+2025_field_study_surveys.dta,bushmeat_interest,float,,KEEP,
+2025_field_study_surveys.dta,bushmeat_willing,float,,KEEP,
+2025_field_study_surveys.dta,bushmeat_profit_share1,int8,None (0%),KEEP,
+2025_field_study_surveys.dta,bushmeat_profit_share2,int8,Very little (1-20%),KEEP,
+2025_field_study_surveys.dta,bushmeat_profit_share3,int8,Some (21-40%),KEEP,
+2025_field_study_surveys.dta,bushmeat_profit_share4,int8,About half (41-50%),KEEP,
+2025_field_study_surveys.dta,bushmeat_profit_share5,int8,Most (61-80%),KEEP,
+2025_field_study_surveys.dta,bushmeat_profit_share6,int8,Almost all (81-100%),KEEP,
+2025_field_study_surveys.dta,bio_zoonoses_index,float,mean(unstandardized items),KEEP,
+2025_field_study_surveys.dta,surname,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,phone_number,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys.dta,contract_type_recorded,int8,,KEEP,
+2025_field_study_surveys.dta,started_project_recorded,int8,,KEEP,
+2025_field_study_surveys.dta,intervention,float,,KEEP,
+2025_field_study_surveys.dta,participation,float,,KEEP,
+2025_field_study_surveys.dta,avg_daily_customers,float,Daily customers,KEEP,
+2025_field_study_surveys.dta,avg_daily_busmeat_sales,float,Daily bushmeat sales (dishes),KEEP,
+2025_field_study_surveys.dta,wave,string,,KEEP,text used by analysis (codes or dish names)
+2025_field_study_surveys.dta,respondent_same,int8,Are you the same person who participated in our original survey?,KEEP,
+2025_field_study_surveys.dta,respondent_same_other,string,Who are you?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,meats_offered,string,"In the __past 14 days__, which meats did you offer at your maquis?",DROP,text not used by any analysis script
+2025_field_study_surveys.dta,bushmeat_current_check,int8,"Based on your answers, you currently (within the past 14 days) sell bushmeat . I",KEEP,
+2025_field_study_surveys.dta,customer_pressure_bushmeat,int8,I feel pressure from customers to serve bushmeat.,KEEP,
+2025_field_study_surveys.dta,peer_influence,int8,Other maquis owners in this area influence my decisions about what to serve.,KEEP,
+2025_field_study_surveys.dta,peer_bushmeat_changes,int8,I have noticed other maquis in this area changing how much bushmeat they sell in,KEEP,
+2025_field_study_surveys.dta,openness1,int8,Not dealing with bushmeat gives me more time to improve my menu or customer serv,KEEP,
+2025_field_study_surveys.dta,openness2,int8,Not offering bushmeat reduces the number of customers and profits I make.,KEEP,
+2025_field_study_surveys.dta,openness3,int8,I can earn the same or more by offering other dishes instead of bushmeat.  ,KEEP,
+2025_field_study_surveys.dta,openness4,int8,"I am confident that I can offer an attractive menu without bushmeat, even if som",KEEP,
+2025_field_study_surveys.dta,openness5,int8,I have the skills and knowledge needed to change how I run my restaurant if I de,KEEP,
+2025_field_study_surveys.dta,openness6,int8,I like experimenting with new dishes or changing my menu to attract different cu,KEEP,
+2025_field_study_surveys.dta,openness7,int8,"Avoiding bushmeat is good for health and the environment, and I want my business",KEEP,
+2025_field_study_surveys.dta,intention1,int8,I plan to reduce or stop selling bushmeat in the next 6 months.,KEEP,
+2025_field_study_surveys.dta,intention2,int8,I want my restaurant to become known for dishes other than bushmeat.,KEEP,
+2025_field_study_surveys.dta,intention3,int8,I plan to talk to my customers about why I offer alternatives to bushmeat.,KEEP,
+2025_field_study_surveys.dta,participation_recall,int8,What did your participation in the project involve?,KEEP,
+2025_field_study_surveys.dta,participation_recall_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,project_info,int8,How did you get to know about the project?,KEEP,
+2025_field_study_surveys.dta,project_info_other,string,How?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,reason_non_participation,string,Why did you not participate further in the project?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,reason_non_participation1,int8,Lack of time,KEEP,
+2025_field_study_surveys.dta,reason_non_participation2,int8,Distrust,KEEP,
+2025_field_study_surveys.dta,reason_non_participation3,int8,Fear of negative impact,KEEP,
+2025_field_study_surveys.dta,reason_non_participation4,int8,Privacy / anonymity concerns,KEEP,
+2025_field_study_surveys.dta,reason_non_participation5,int8,Not relevant to me,KEEP,
+2025_field_study_surveys.dta,reason_non_participation66,int8,Other,KEEP,
+2025_field_study_surveys.dta,reason_non_other,string,What other reason?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,training_recall,int8,Do you remember participating in financial accounting training with our team?,KEEP,
+2025_field_study_surveys.dta,training_content_recall,string,"What do you remember learning in the training? (do not read answer categories, t",DROP,text not used by any analysis script
+2025_field_study_surveys.dta,training_content_recall1,int8,How to calculate profit,KEEP,
+2025_field_study_surveys.dta,training_content_recall2,int8,Record keeping methods,KEEP,
+2025_field_study_surveys.dta,training_content_recall3,int8,Tracking daily expenses,KEEP,
+2025_field_study_surveys.dta,training_content_recall4,int8,Planning purchases,KEEP,
+2025_field_study_surveys.dta,training_content_recall5,int8,Business decision making,KEEP,
+2025_field_study_surveys.dta,training_content_recall66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys.dta,training_content_recall88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,training_content_other,string,What else do you remember?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,training_usefulness,int8,How useful was the financial training for your business?,KEEP,
+2025_field_study_surveys.dta,poster_customer_reaction,int8,How did customers react to the poster?,KEEP,
+2025_field_study_surveys.dta,poster_customer_other,string,How?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,app_usefulness,int8,How useful was the customer application for your business?,KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction,string,How did customers react when you stopped selling bushmeat for 4 weeks?,KEEP,text used by analysis (codes or dish names)
+2025_field_study_surveys.dta,stop_customer_reaction1,int8,They accepted it without complaints,KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction2,int8,They asked for bushmeat anyway,KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction3,int8,Some stopped coming,KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction4,int8,They were curious and tried the new dishes,KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction5,int8,They appreciated the change,KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys.dta,stop_customer_reaction88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,change_reaction,int8,"Over the 4-week period, did the way customers reacted to your menu change?",KEEP,
+2025_field_study_surveys.dta,change_reaction_other,string,How did customer reactions change over time?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,sufficient_compensation,int8,To what extent did the compensation cover the profits you lost by not selling bu,KEEP,
+2025_field_study_surveys.dta,fairness_compensation,int8,Would you have needed more or less compensation to feel the contract was fair?,KEEP,
+2025_field_study_surveys.dta,behavior_changes,string,"Since participating in this project, which of the following changes have you mad",DROP,text not used by any analysis script
+2025_field_study_surveys.dta,behavior_changes1,int8,I keep better records of my sales,KEEP,
+2025_field_study_surveys.dta,behavior_changes2,int8,I calculate profits more carefully,KEEP,
+2025_field_study_surveys.dta,behavior_changes3,int8,I plan my purchases more carefully,KEEP,
+2025_field_study_surveys.dta,behavior_changes4,int8,I interact more with my customers,KEEP,
+2025_field_study_surveys.dta,behavior_changes5,int8,I have reduced my bushmeat sales,KEEP,
+2025_field_study_surveys.dta,behavior_changes6,int8,I have improved food safety in my kitchen,KEEP,
+2025_field_study_surveys.dta,behavior_changes7,int8,Nothing changed,KEEP,
+2025_field_study_surveys.dta,behavior_changes66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys.dta,behavior_changes88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,behavior_changes_other,string,What other changes?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,spillover_sharing,string,Have you shared anything you learned or discussed during this project with other,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,spillover_sharing1,int8,I shared why it is important to reduce bushmeat consumption,KEEP,
+2025_field_study_surveys.dta,spillover_sharing2,int8,I talked about using alternatives to bushmeat in restaurant menus,KEEP,
+2025_field_study_surveys.dta,spillover_sharing3,int8,I shared the posters or messages shown during the project,KEEP,
+2025_field_study_surveys.dta,spillover_sharing4,int8,I talked about the payments or contracts offered,KEEP,
+2025_field_study_surveys.dta,spillover_sharing5,int8,I shared information about how to keep better sales or profit records,KEEP,
+2025_field_study_surveys.dta,spillover_sharing6,int8,I did not share any information,KEEP,
+2025_field_study_surveys.dta,spillover_sharing66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys.dta,spillover_sharing88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,knowledge_handling,int8,I know how to safely handle different types of meat.,KEEP,
+2025_field_study_surveys.dta,profit_calculation,int16,"Imagine you buy ingredients for 5,000 CFA, pay 2,000 CFA for other costs (rent,",KEEP,
+2025_field_study_surveys.dta,fixed_costs_understanding,int8,Which of these costs stays the same whether you serve 10 customers or 50 custome,KEEP,
+2025_field_study_surveys.dta,record_keeping,int8,Do you currently keep written records of your daily sales?,KEEP,
+2025_field_study_surveys.dta,record_keeping_method,int8,How do you keep these records?,KEEP,
+2025_field_study_surveys.dta,hand_washing,int8,How often do you wash your hands with soap while preparing food?,KEEP,
+2025_field_study_surveys.dta,cutting_boards,int8,Do you use different cutting boards or knives for different types of meat?,KEEP,
+2025_field_study_surveys.dta,meat_storage,int8,"How do you usually store different types of meat (e.g., chicken, fish, bushmeat)",KEEP,
+2025_field_study_surveys.dta,meat_storage_other,string,How?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,cleaning_products,string,What do you use to clean surfaces where you prepare meat?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,cleaning_products1,int8,Water,KEEP,
+2025_field_study_surveys.dta,cleaning_products2,int8,Soap,KEEP,
+2025_field_study_surveys.dta,cleaning_products3,int8,Bleach / disinfectant,KEEP,
+2025_field_study_surveys.dta,cleaning_products4,int8,Cloth or Towel,KEEP,
+2025_field_study_surveys.dta,cleaning_products5,int8,Other chemical products,KEEP,
+2025_field_study_surveys.dta,cleaning_products6,int8,I  don’t clean surfaces,KEEP,
+2025_field_study_surveys.dta,cleaning_products88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,cleaning_frequency,int8,How often do you clean your cooking area?,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling,string,Do you take any special precautions when handling bushmeat compared to other mea,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,bushmeat_handling1,int8,I wash hands carefully,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling2,int8,I use separate tools or chopping boards,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling3,int8,I wear gloves or other protection,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling4,int8,I cook bushmeat longer or at higher temperatures,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling5,int8,I do not take any precautions,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling6,int8,I do not handle bushmeat personally,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling66,int8,Other precautions (please specify): __________,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling88,int8,Don't know,KEEP,
+2025_field_study_surveys.dta,bushmeat_handling_other,string,What else?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,overall_satisfaction,int8,"Overall, how do you feel about having participated in our study?",KEEP,
+2025_field_study_surveys.dta,feedback,string,"Do you have any feedback, suggestions, or ideas for us? (Optional open text)",DROP,text not used by any analysis script
+2025_field_study_surveys.dta,intervention_audit,string,[DO NOT READ - ENUMERATOR OBSERVATIONS ONLY] Quickly observe and select all that,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,intervention_audit1,int8,Poster prominently displayed,KEEP,
+2025_field_study_surveys.dta,intervention_audit2,int8,Poster visible but hidden/damaged,KEEP,
+2025_field_study_surveys.dta,intervention_audit3,int8,No poster visible,KEEP,
+2025_field_study_surveys.dta,intervention_audit4,int8,Bushmeat on written menu/board,KEEP,
+2025_field_study_surveys.dta,intervention_audit5,int8,Bushmeat in prep area/kitchen,KEEP,
+2025_field_study_surveys.dta,intervention_audit6,int8,Bushmeat in storage/freezer,KEEP,
+2025_field_study_surveys.dta,intervention_audit7,int8,Customers ordering bushmeat,KEEP,
+2025_field_study_surveys.dta,intervention_audit8,int8,No bushmeat evidence observed,KEEP,
+2025_field_study_surveys.dta,intervention_audit9,int8,Clean food prep area,KEEP,
+2025_field_study_surveys.dta,intervention_audit10,int8,Poor cleanliness observed,KEEP,
+2025_field_study_surveys.dta,intervention_audit11,int8,Respondent seemed evasive,KEEP,
+2025_field_study_surveys.dta,intervention_audit12,int8,Limited visibility of kitchen/storage,KEEP,
+2025_field_study_surveys.dta,intervention_audit13,int8,Nothing.,KEEP,
+2025_field_study_surveys.dta,audit_notes,string,[DO NOT READ] Brief notes on key observations:,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,reason_no_consent,string,What were the reasons the owner refused to participate?,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,reason_no_consent5,int8,Not relevant to me,KEEP,
+2025_field_study_surveys.dta,interview_order,float,,KEEP,
+2025_field_study_surveys.dta,n_interviews,float,,KEEP,
+2025_field_study_surveys.dta,wave2,int32,,KEEP,
+2025_field_study_surveys.dta,participate_ft,int8,participate_ft,KEEP,
+2025_field_study_surveys.dta,FT_id,int8,FT_id,DROP,"field-team record number, not used"
+2025_field_study_surveys.dta,notes,string,notes,DROP,text not used by any analysis script
+2025_field_study_surveys.dta,contract_offered,int8,contract_offered,KEEP,
+2025_field_study_surveys.dta,contract_type,int8,contract_type,KEEP,
+2025_field_study_surveys.dta,contract_accepted,int8,contract_accepted,KEEP,
+2025_field_study_surveys.dta,started_project,int8,started_project,KEEP,
+2025_field_study_surveys.dta,finished_project,int8,finished_project,KEEP,
+2025_field_study_surveys.dta,bio_risk_bushmeat,float,Bushmeat threatens wildlife (0 to 10),KEEP,
+2025_field_study_surveys.dta,zoonosis_risk,float,Bushmeat creates zoonotic risk (0 to 10),KEEP,
+2025_field_study_surveys.dta,maquis_age1,int8,<1,KEEP,
+2025_field_study_surveys.dta,maquis_age2,int8,1 - 3,KEEP,
+2025_field_study_surveys.dta,maquis_age3,int8,3 - 10,KEEP,
+2025_field_study_surveys.dta,maquis_age4,int8,> 10,KEEP,
+2025_field_study_surveys.dta,daily_profit1,int8,"< 10,000",KEEP,
+2025_field_study_surveys.dta,daily_profit2,int8,"10,000 - 20,000",KEEP,
+2025_field_study_surveys.dta,daily_profit3,int8,"20,001 - 35,000",KEEP,
+2025_field_study_surveys.dta,daily_profit4,int8,"35,001 - 50,000",KEEP,
+2025_field_study_surveys.dta,daily_profit5,int8,"> 50,000",KEEP,
+2025_field_study_surveys.dta,workers,float,Number of workers,KEEP,
+2025_field_study_surveys_anon.dta,maquis_id,int16,maquis_id,REKEY,restaurant id -> order-preserving release id
+2025_field_study_surveys_anon.dta,poster_id,int16,poster_id,DROP,poster number (printed on the poster at the restaurant)
+2025_field_study_surveys_anon.dta,enumerator,int8,Please select your tablet number:,CODE,enumerator -> numeric code
+2025_field_study_surveys_anon.dta,treatment,string,,KEEP,text used by analysis (codes or dish names)
+2025_field_study_surveys_anon.dta,start,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys_anon.dta,end,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys_anon.dta,maquis_previous,int8,Has this maquis already been visited in a previous data collection and has a uni,KEEP,
+2025_field_study_surveys_anon.dta,female,int8,Female Owner (%),KEEP,
+2025_field_study_surveys_anon.dta,contract_length,int8,list(1 = 2-weeks; 2 = 4-weeks),KEEP,
+2025_field_study_surveys_anon.dta,owner,int8,Are you the owner or manager of this business?,KEEP,
+2025_field_study_surveys_anon.dta,business_age,int8,How many years ago did you start the business?,KEEP,
+2025_field_study_surveys_anon.dta,start_managing,int8,How many years ago did you start managing this business?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2025_field_study_surveys_anon.dta,workers_paid,int8,Number of paid workers:,KEEP,
+2025_field_study_surveys_anon.dta,workers_unpaid,int8,Number of unpaid workers:,KEEP,
+2025_field_study_surveys_anon.dta,opening_days,int8,Days open per week,KEEP,
+2025_field_study_surveys_anon.dta,serving1,int8,Breakfast,KEEP,
+2025_field_study_surveys_anon.dta,serving2,int8,Lunch,KEEP,
+2025_field_study_surveys_anon.dta,serving3,int8,Dinner,KEEP,
+2025_field_study_surveys_anon.dta,serving4,int8,Drinks (alcoholic),KEEP,
+2025_field_study_surveys_anon.dta,tables,int8,How many tables do you have?,KEEP,
+2025_field_study_surveys_anon.dta,chairs,int8,How many chairs do you have?,KEEP,
+2025_field_study_surveys_anon.dta,customers_weekday,int16,on weekdays? (per day),KEEP,
+2025_field_study_surveys_anon.dta,customers_weekend,int16,on the weekend? (per day),KEEP,
+2025_field_study_surveys_anon.dta,total_customers,int16,,KEEP,
+2025_field_study_surveys_anon.dta,regulars,int16,How many of your  customers are 'regulars' ? These are people you recognize as t,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered1,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered2,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered3,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered4,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered5,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered6,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered7,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered8,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered9,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered10,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered11,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered12,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered13,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered14,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered15,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered66,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered88,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered99,int8,,KEEP,
+2025_field_study_surveys_anon.dta,meats_offered_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,daily_profit,int8,"On a typical day, how much profit do you make? Considering all the input  cost o",KEEP,
+2025_field_study_surveys_anon.dta,share_bushmeat1,int8,"Out of 10  dishes sold, how many typically contain bushmeat (agouti, biche, pang",KEEP,
+2025_field_study_surveys_anon.dta,share_bushmeat2,int8,"How much of your daily profit comes from bushmeat (such as agouti, biche, pangol",KEEP,
+2025_field_study_surveys_anon.dta,importance_bushmeat,int8,Importance of bushmeat (0 to 10),KEEP,
+2025_field_study_surveys_anon.dta,empirical_expectations,int8,Belief: % of Others Selling Bushmeat,KEEP,
+2025_field_study_surveys_anon.dta,opinion_biodiversity,int8,"Hunting, trading and eating bushmeat threatens wild animal populations in our fo",KEEP,
+2025_field_study_surveys_anon.dta,opinion_biodiversity2,int8,Some wild animals might completely disappear from Côte d'Ivoire's forests.,KEEP,
+2025_field_study_surveys_anon.dta,opinion_zoonoses,int8,Diseases can spread from wild animals to humans through contact causing public h,KEEP,
+2025_field_study_surveys_anon.dta,opinion_zoonoses2,int8,"Bushmeat hunting, trade and consumption increase the risk of such disease outbre",KEEP,
+2025_field_study_surveys_anon.dta,complete,int8,[DO NOT READ] Did the respondent complete the survey?,KEEP,
+2025_field_study_surveys_anon.dta,comment,string,[DO NOT READ] Please add any comments about the interview here:,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,consent,float,,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_maquis,float,,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat1,int8,Customer loss,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat2,int8,Difficult to substitute,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat3,int8,Lower profits,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat4,int8,Issues with suppliers,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat5,int8,Reputation concern,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat6,int8,Customer disapproval,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat66,int8,Other,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_bushmeat99,int8,Will not say,KEEP,
+2025_field_study_surveys_anon.dta,consequences_stop_other,string,What other consequences?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,consequences_customers,int8,Do you think you could maintain your current customer base with non-bushmeat dis,KEEP,
+2025_field_study_surveys_anon.dta,wta_poster,int8,Suppose you were offered a one-time payment to:  - Display an A1-size informatio,KEEP,
+2025_field_study_surveys_anon.dta,wta_poster_certainty,int8,How certain are you about this amount?,KEEP,
+2025_field_study_surveys_anon.dta,poster_concern,int8,What is your main concern about displaying the poster?,KEEP,
+2025_field_study_surveys_anon.dta,poster_concern_other,string,What other concern?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,willingness_participate,int8,Would you be interested to be  contacted by us with offers for financial trainin,KEEP,
+2025_field_study_surveys_anon.dta,decision_maker,int8,"Suppose you were offered such a contract,  can you take the final decision of si",KEEP,
+2025_field_study_surveys_anon.dta,reason_no_consent1,int8,Lack of time,KEEP,
+2025_field_study_surveys_anon.dta,reason_no_consent2,int8,Distrust,KEEP,
+2025_field_study_surveys_anon.dta,reason_no_consent3,int8,Fear of negative impact,KEEP,
+2025_field_study_surveys_anon.dta,reason_no_consent4,int8,Privacy / anonymity concerns,KEEP,
+2025_field_study_surveys_anon.dta,reason_no_consent66,int8,Other,KEEP,
+2025_field_study_surveys_anon.dta,reason_no_consent_other,string,Please specify,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,bushmeat_frequency_14,float,,KEEP,
+2025_field_study_surveys_anon.dta,wta_stop_bushmeat,float,,KEEP,
+2025_field_study_surveys_anon.dta,wta_certainty,float,,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_interest,float,,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_willing,float,,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_profit_share1,int8,None (0%),KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_profit_share2,int8,Very little (1-20%),KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_profit_share3,int8,Some (21-40%),KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_profit_share4,int8,About half (41-50%),KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_profit_share5,int8,Most (61-80%),KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_profit_share6,int8,Almost all (81-100%),KEEP,
+2025_field_study_surveys_anon.dta,bio_zoonoses_index,float,mean(unstandardized items),KEEP,
+2025_field_study_surveys_anon.dta,contract_type_recorded,int8,,KEEP,
+2025_field_study_surveys_anon.dta,started_project_recorded,int8,,KEEP,
+2025_field_study_surveys_anon.dta,intervention,float,,KEEP,
+2025_field_study_surveys_anon.dta,participation,float,,KEEP,
+2025_field_study_surveys_anon.dta,avg_daily_customers,float,Daily customers,KEEP,
+2025_field_study_surveys_anon.dta,avg_daily_busmeat_sales,float,Daily bushmeat sales (dishes),KEEP,
+2025_field_study_surveys_anon.dta,wave,string,,KEEP,text used by analysis (codes or dish names)
+2025_field_study_surveys_anon.dta,respondent_same,int8,Are you the same person who participated in our original survey?,KEEP,
+2025_field_study_surveys_anon.dta,respondent_same_other,string,Who are you?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,meats_offered,string,"In the __past 14 days__, which meats did you offer at your maquis?",DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,bushmeat_current_check,int8,"Based on your answers, you currently (within the past 14 days) sell bushmeat . I",KEEP,
+2025_field_study_surveys_anon.dta,customer_pressure_bushmeat,int8,I feel pressure from customers to serve bushmeat.,KEEP,
+2025_field_study_surveys_anon.dta,peer_influence,int8,Other maquis owners in this area influence my decisions about what to serve.,KEEP,
+2025_field_study_surveys_anon.dta,peer_bushmeat_changes,int8,I have noticed other maquis in this area changing how much bushmeat they sell in,KEEP,
+2025_field_study_surveys_anon.dta,openness1,int8,Not dealing with bushmeat gives me more time to improve my menu or customer serv,KEEP,
+2025_field_study_surveys_anon.dta,openness2,int8,Not offering bushmeat reduces the number of customers and profits I make.,KEEP,
+2025_field_study_surveys_anon.dta,openness3,int8,I can earn the same or more by offering other dishes instead of bushmeat.  ,KEEP,
+2025_field_study_surveys_anon.dta,openness4,int8,"I am confident that I can offer an attractive menu without bushmeat, even if som",KEEP,
+2025_field_study_surveys_anon.dta,openness5,int8,I have the skills and knowledge needed to change how I run my restaurant if I de,KEEP,
+2025_field_study_surveys_anon.dta,openness6,int8,I like experimenting with new dishes or changing my menu to attract different cu,KEEP,
+2025_field_study_surveys_anon.dta,openness7,int8,"Avoiding bushmeat is good for health and the environment, and I want my business",KEEP,
+2025_field_study_surveys_anon.dta,intention1,int8,I plan to reduce or stop selling bushmeat in the next 6 months.,KEEP,
+2025_field_study_surveys_anon.dta,intention2,int8,I want my restaurant to become known for dishes other than bushmeat.,KEEP,
+2025_field_study_surveys_anon.dta,intention3,int8,I plan to talk to my customers about why I offer alternatives to bushmeat.,KEEP,
+2025_field_study_surveys_anon.dta,participation_recall,int8,What did your participation in the project involve?,KEEP,
+2025_field_study_surveys_anon.dta,participation_recall_other,string,Which other meat did you offer?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,project_info,int8,How did you get to know about the project?,KEEP,
+2025_field_study_surveys_anon.dta,project_info_other,string,How?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,reason_non_participation,string,Why did you not participate further in the project?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,reason_non_participation1,int8,Lack of time,KEEP,
+2025_field_study_surveys_anon.dta,reason_non_participation2,int8,Distrust,KEEP,
+2025_field_study_surveys_anon.dta,reason_non_participation3,int8,Fear of negative impact,KEEP,
+2025_field_study_surveys_anon.dta,reason_non_participation4,int8,Privacy / anonymity concerns,KEEP,
+2025_field_study_surveys_anon.dta,reason_non_participation5,int8,Not relevant to me,KEEP,
+2025_field_study_surveys_anon.dta,reason_non_participation66,int8,Other,KEEP,
+2025_field_study_surveys_anon.dta,reason_non_other,string,What other reason?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,training_recall,int8,Do you remember participating in financial accounting training with our team?,KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall,string,"What do you remember learning in the training? (do not read answer categories, t",DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,training_content_recall1,int8,How to calculate profit,KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall2,int8,Record keeping methods,KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall3,int8,Tracking daily expenses,KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall4,int8,Planning purchases,KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall5,int8,Business decision making,KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys_anon.dta,training_content_recall88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,training_content_other,string,What else do you remember?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,training_usefulness,int8,How useful was the financial training for your business?,KEEP,
+2025_field_study_surveys_anon.dta,poster_customer_reaction,int8,How did customers react to the poster?,KEEP,
+2025_field_study_surveys_anon.dta,poster_customer_other,string,How?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,app_usefulness,int8,How useful was the customer application for your business?,KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction,string,How did customers react when you stopped selling bushmeat for 4 weeks?,KEEP,text used by analysis (codes or dish names)
+2025_field_study_surveys_anon.dta,stop_customer_reaction1,int8,They accepted it without complaints,KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction2,int8,They asked for bushmeat anyway,KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction3,int8,Some stopped coming,KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction4,int8,They were curious and tried the new dishes,KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction5,int8,They appreciated the change,KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys_anon.dta,stop_customer_reaction88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,change_reaction,int8,"Over the 4-week period, did the way customers reacted to your menu change?",KEEP,
+2025_field_study_surveys_anon.dta,change_reaction_other,string,How did customer reactions change over time?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,sufficient_compensation,int8,To what extent did the compensation cover the profits you lost by not selling bu,KEEP,
+2025_field_study_surveys_anon.dta,fairness_compensation,int8,Would you have needed more or less compensation to feel the contract was fair?,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes,string,"Since participating in this project, which of the following changes have you mad",DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,behavior_changes1,int8,I keep better records of my sales,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes2,int8,I calculate profits more carefully,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes3,int8,I plan my purchases more carefully,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes4,int8,I interact more with my customers,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes5,int8,I have reduced my bushmeat sales,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes6,int8,I have improved food safety in my kitchen,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes7,int8,Nothing changed,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,behavior_changes_other,string,What other changes?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,spillover_sharing,string,Have you shared anything you learned or discussed during this project with other,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,spillover_sharing1,int8,I shared why it is important to reduce bushmeat consumption,KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing2,int8,I talked about using alternatives to bushmeat in restaurant menus,KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing3,int8,I shared the posters or messages shown during the project,KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing4,int8,I talked about the payments or contracts offered,KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing5,int8,I shared information about how to keep better sales or profit records,KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing6,int8,I did not share any information,KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing66,int8,"Other, specify:",KEEP,
+2025_field_study_surveys_anon.dta,spillover_sharing88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,knowledge_handling,int8,I know how to safely handle different types of meat.,KEEP,
+2025_field_study_surveys_anon.dta,profit_calculation,int16,"Imagine you buy ingredients for 5,000 CFA, pay 2,000 CFA for other costs (rent,",KEEP,
+2025_field_study_surveys_anon.dta,fixed_costs_understanding,int8,Which of these costs stays the same whether you serve 10 customers or 50 custome,KEEP,
+2025_field_study_surveys_anon.dta,record_keeping,int8,Do you currently keep written records of your daily sales?,KEEP,
+2025_field_study_surveys_anon.dta,record_keeping_method,int8,How do you keep these records?,KEEP,
+2025_field_study_surveys_anon.dta,hand_washing,int8,How often do you wash your hands with soap while preparing food?,KEEP,
+2025_field_study_surveys_anon.dta,cutting_boards,int8,Do you use different cutting boards or knives for different types of meat?,KEEP,
+2025_field_study_surveys_anon.dta,meat_storage,int8,"How do you usually store different types of meat (e.g., chicken, fish, bushmeat)",KEEP,
+2025_field_study_surveys_anon.dta,meat_storage_other,string,How?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,cleaning_products,string,What do you use to clean surfaces where you prepare meat?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,cleaning_products1,int8,Water,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_products2,int8,Soap,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_products3,int8,Bleach / disinfectant,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_products4,int8,Cloth or Towel,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_products5,int8,Other chemical products,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_products6,int8,I  don’t clean surfaces,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_products88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,cleaning_frequency,int8,How often do you clean your cooking area?,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling,string,Do you take any special precautions when handling bushmeat compared to other mea,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,bushmeat_handling1,int8,I wash hands carefully,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling2,int8,I use separate tools or chopping boards,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling3,int8,I wear gloves or other protection,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling4,int8,I cook bushmeat longer or at higher temperatures,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling5,int8,I do not take any precautions,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling6,int8,I do not handle bushmeat personally,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling66,int8,Other precautions (please specify): __________,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling88,int8,Don't know,KEEP,
+2025_field_study_surveys_anon.dta,bushmeat_handling_other,string,What else?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,overall_satisfaction,int8,"Overall, how do you feel about having participated in our study?",KEEP,
+2025_field_study_surveys_anon.dta,feedback,string,"Do you have any feedback, suggestions, or ideas for us? (Optional open text)",DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,intervention_audit,string,[DO NOT READ - ENUMERATOR OBSERVATIONS ONLY] Quickly observe and select all that,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,intervention_audit1,int8,Poster prominently displayed,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit2,int8,Poster visible but hidden/damaged,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit3,int8,No poster visible,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit4,int8,Bushmeat on written menu/board,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit5,int8,Bushmeat in prep area/kitchen,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit6,int8,Bushmeat in storage/freezer,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit7,int8,Customers ordering bushmeat,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit8,int8,No bushmeat evidence observed,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit9,int8,Clean food prep area,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit10,int8,Poor cleanliness observed,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit11,int8,Respondent seemed evasive,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit12,int8,Limited visibility of kitchen/storage,KEEP,
+2025_field_study_surveys_anon.dta,intervention_audit13,int8,Nothing.,KEEP,
+2025_field_study_surveys_anon.dta,audit_notes,string,[DO NOT READ] Brief notes on key observations:,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,reason_no_consent,string,What were the reasons the owner refused to participate?,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,reason_no_consent5,int8,Not relevant to me,KEEP,
+2025_field_study_surveys_anon.dta,interview_order,float,,KEEP,
+2025_field_study_surveys_anon.dta,n_interviews,float,,KEEP,
+2025_field_study_surveys_anon.dta,wave2,int32,,KEEP,
+2025_field_study_surveys_anon.dta,participate_ft,int8,participate_ft,KEEP,
+2025_field_study_surveys_anon.dta,FT_id,int8,FT_id,DROP,"field-team record number, not used"
+2025_field_study_surveys_anon.dta,notes,string,notes,DROP,text not used by any analysis script
+2025_field_study_surveys_anon.dta,contract_offered,int8,contract_offered,KEEP,
+2025_field_study_surveys_anon.dta,contract_type,int8,contract_type,KEEP,
+2025_field_study_surveys_anon.dta,contract_accepted,int8,contract_accepted,KEEP,
+2025_field_study_surveys_anon.dta,started_project,int8,started_project,KEEP,
+2025_field_study_surveys_anon.dta,finished_project,int8,finished_project,KEEP,
+2025_field_study_surveys_anon.dta,bio_risk_bushmeat,float,Bushmeat threatens wildlife (0 to 10),KEEP,
+2025_field_study_surveys_anon.dta,zoonosis_risk,float,Bushmeat creates zoonotic risk (0 to 10),KEEP,
+2025_field_study_surveys_anon.dta,maquis_age1,int8,<1,KEEP,
+2025_field_study_surveys_anon.dta,maquis_age2,int8,1 - 3,KEEP,
+2025_field_study_surveys_anon.dta,maquis_age3,int8,3 - 10,KEEP,
+2025_field_study_surveys_anon.dta,maquis_age4,int8,> 10,KEEP,
+2025_field_study_surveys_anon.dta,daily_profit1,int8,"< 10,000",KEEP,
+2025_field_study_surveys_anon.dta,daily_profit2,int8,"10,000 - 20,000",KEEP,
+2025_field_study_surveys_anon.dta,daily_profit3,int8,"20,001 - 35,000",KEEP,
+2025_field_study_surveys_anon.dta,daily_profit4,int8,"35,001 - 50,000",KEEP,
+2025_field_study_surveys_anon.dta,daily_profit5,int8,"> 50,000",KEEP,
+2025_field_study_surveys_anon.dta,workers,float,Number of workers,KEEP,
+2026_followup_rdy.dta,maquis_id,int16,,REKEY,restaurant id -> order-preserving release id
+2026_followup_rdy.dta,wave,string,Survey wave,KEEP,text used by analysis (codes or dish names)
+2026_followup_rdy.dta,enumerator,int8,,CODE,enumerator -> numeric code
+2026_followup_rdy.dta,participation_recall,int8,,KEEP,
+2026_followup_rdy.dta,maquis_found,int8,,KEEP,
+2026_followup_rdy.dta,consent,int8,,KEEP,
+2026_followup_rdy.dta,fu_found,int8,Maquis found at follow-up,KEEP,
+2026_followup_rdy.dta,fu_consent,int8,Consent obtained,KEEP,
+2026_followup_rdy.dta,fu_complete,int8,Survey completed,KEEP,
+2026_followup_rdy.dta,fu_mpl_completed,int8,Completed MPL module,KEEP,
+2026_followup_rdy.dta,bushmeat_current_check,int8,,KEEP,
+2026_followup_rdy.dta,daily_profit,int8,,KEEP,
+2026_followup_rdy.dta,share_bushmeat1,int8,,KEEP,
+2026_followup_rdy.dta,share_bushmeat2,int8,,KEEP,
+2026_followup_rdy.dta,importance_bushmeat,int8,,KEEP,
+2026_followup_rdy.dta,mpl_order,int8,,KEEP,
+2026_followup_rdy.dta,n_accept,int8,Number of price levels accepted,KEEP,
+2026_followup_rdy.dta,mpl_quality,int8,MPL response quality,KEEP,
+2026_followup_rdy.dta,mpl_switches,int8,,KEEP,
+2026_followup_rdy.dta,wta_followup,float,"WTA, CFA/week (main coding: first)",KEEP,
+2026_followup_rdy.dta,wta_first_accept,float,"WTA first acceptance, CFA/week (any accept)",KEEP,
+2026_followup_rdy.dta,wta_diverges,int8,Stable and first-accept WTA differ (multiple-switcher),KEEP,
+2026_followup_rdy.dta,always_reject,int8,"Never accepts (WTA > 65,000 CFA)",KEEP,
+2026_followup_rdy.dta,always_accept,int8,"Accepts at all prices (WTA <= 10,000 CFA)",KEEP,
+2026_followup_rdy.dta,openness_index,float,Openness to change index (Cronbach alpha),KEEP,
+2026_followup_rdy.dta,intention_index,float,Intention to reduce bushmeat index (Cronbach alpha),KEEP,
+2026_followup_rdy.dta,today,string,,KEEP,text used by analysis (codes or dish names)
+2026_followup_rdy.dta,deviceid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,start,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,end,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,maquis_name_current,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,consent_info,int8,,KEEP,
+2026_followup_rdy.dta,written_consent,string,,DROP,consent record
+2026_followup_rdy.dta,written_consent_url,string,written_consent_URL,DROP,consent record
+2026_followup_rdy.dta,respondent_same,int8,,KEEP,
+2026_followup_rdy.dta,respondent_same_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,start_info,int8,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,meats_offered,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,meats_offered1,int8,meats_offered/1,KEEP,
+2026_followup_rdy.dta,meats_offered2,int8,meats_offered/2,KEEP,
+2026_followup_rdy.dta,meats_offered3,int8,meats_offered/3,KEEP,
+2026_followup_rdy.dta,meats_offered4,int8,meats_offered/4,KEEP,
+2026_followup_rdy.dta,meats_offered5,int8,meats_offered/5,KEEP,
+2026_followup_rdy.dta,meats_offered6,int8,meats_offered/6,KEEP,
+2026_followup_rdy.dta,meats_offered7,int8,meats_offered/7,KEEP,
+2026_followup_rdy.dta,meats_offered8,int8,meats_offered/8,KEEP,
+2026_followup_rdy.dta,meats_offered9,int8,meats_offered/9,KEEP,
+2026_followup_rdy.dta,meats_offered10,int8,meats_offered/10,KEEP,
+2026_followup_rdy.dta,meats_offered11,int8,meats_offered/11,KEEP,
+2026_followup_rdy.dta,meats_offered12,int8,meats_offered/12,KEEP,
+2026_followup_rdy.dta,meats_offered13,int8,meats_offered/13,KEEP,
+2026_followup_rdy.dta,meats_offered14,int8,meats_offered/14,KEEP,
+2026_followup_rdy.dta,meats_offered15,int8,meats_offered/15,KEEP,
+2026_followup_rdy.dta,meats_offered66,int8,meats_offered/-66,KEEP,
+2026_followup_rdy.dta,meats_offered88,int8,meats_offered/-88,KEEP,
+2026_followup_rdy.dta,meats_offered99,int8,meats_offered/-99,KEEP,
+2026_followup_rdy.dta,meats_offered_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,stopped_intentional,int8,,KEEP,
+2026_followup_rdy.dta,why_no_bushmeat_temp,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,when_stopped_treat,int8,,KEEP,
+2026_followup_rdy.dta,when_stopped_ctrl,int8,,KEEP,
+2026_followup_rdy.dta,reasons_stopped,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,reasons_stopped1,int8,reasons_stopped/1,KEEP,
+2026_followup_rdy.dta,reasons_stopped2,int8,reasons_stopped/2,KEEP,
+2026_followup_rdy.dta,reasons_stopped3,int8,reasons_stopped/3,KEEP,
+2026_followup_rdy.dta,reasons_stopped4,int8,reasons_stopped/4,KEEP,
+2026_followup_rdy.dta,reasons_stopped5,int8,reasons_stopped/5,KEEP,
+2026_followup_rdy.dta,reasons_stopped6,int8,reasons_stopped/6,KEEP,
+2026_followup_rdy.dta,reasons_stopped7,int8,reasons_stopped/7,KEEP,
+2026_followup_rdy.dta,reasons_stopped8,int8,reasons_stopped/8,KEEP,
+2026_followup_rdy.dta,reasons_stopped9,int8,reasons_stopped/9,KEEP,
+2026_followup_rdy.dta,reasons_stopped10,int8,reasons_stopped/10,KEEP,
+2026_followup_rdy.dta,reasons_stopped11,int8,reasons_stopped/11,KEEP,
+2026_followup_rdy.dta,reasons_stopped66,int8,reasons_stopped/-66,KEEP,
+2026_followup_rdy.dta,reasons_stopped88,int8,reasons_stopped/-88,KEEP,
+2026_followup_rdy.dta,reasons_stopped_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,considered_before,int8,,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,customer_reaction_stop1,int8,customer_reaction_stop/1,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop2,int8,customer_reaction_stop/2,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop3,int8,customer_reaction_stop/3,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop4,int8,customer_reaction_stop/4,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop5,int8,customer_reaction_stop/5,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop66,int8,customer_reaction_stop/-66,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop88,int8,customer_reaction_stop/-88,KEEP,
+2026_followup_rdy.dta,customer_reaction_stop_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,certainty_stop,int8,,KEEP,
+2026_followup_rdy.dta,bushmeat_trend,int8,,KEEP,
+2026_followup_rdy.dta,empirical_expectations,int8,,KEEP,
+2026_followup_rdy.dta,openness1,int8,,KEEP,
+2026_followup_rdy.dta,openness2,int8,,KEEP,
+2026_followup_rdy.dta,openness3,int8,,KEEP,
+2026_followup_rdy.dta,openness4,int8,,KEEP,
+2026_followup_rdy.dta,openness5,int8,,KEEP,
+2026_followup_rdy.dta,openness6,int8,,KEEP,
+2026_followup_rdy.dta,openness7,int8,,KEEP,
+2026_followup_rdy.dta,intention1,int8,,KEEP,
+2026_followup_rdy.dta,intention2,int8,,KEEP,
+2026_followup_rdy.dta,intention3,int8,,KEEP,
+2026_followup_rdy.dta,info_treatment_intro,int8,,KEEP,
+2026_followup_rdy.dta,info_treatment_image,int8,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,wta_certainty,int8,,KEEP,
+2026_followup_rdy.dta,mpl_comprehension,int8,,KEEP,
+2026_followup_rdy.dta,mobile_money_intro,int8,,DROP,mobile-money details
+2026_followup_rdy.dta,mobile_money,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,mobile_money_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,mobile_money_owner_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,phone_number_mm,int32,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,customer_pressure_bushmeat,int8,,KEEP,
+2026_followup_rdy.dta,peer_influence,int8,,KEEP,
+2026_followup_rdy.dta,peer_bushmeat_changes,int8,,KEEP,
+2026_followup_rdy.dta,record_keeping,int8,,KEEP,
+2026_followup_rdy.dta,record_keeping_method,int8,,KEEP,
+2026_followup_rdy.dta,record_keeping_other,int8,,KEEP,
+2026_followup_rdy.dta,accounting_usefulness,int8,,KEEP,
+2026_followup_rdy.dta,training_books_use,int8,,KEEP,
+2026_followup_rdy.dta,training_books_freq,int8,,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,why_stopped_accounting1,int8,why_stopped_accounting/1,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting2,int8,why_stopped_accounting/2,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting3,int8,why_stopped_accounting/3,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting4,int8,why_stopped_accounting/4,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting5,int8,why_stopped_accounting/5,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting66,int8,why_stopped_accounting/-66,KEEP,
+2026_followup_rdy.dta,why_stopped_accounting_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,contact_participants,int8,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,info_exchange,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,info_exchange1,int8,info_exchange/1,KEEP,
+2026_followup_rdy.dta,info_exchange2,int8,info_exchange/2,KEEP,
+2026_followup_rdy.dta,info_exchange3,int8,info_exchange/3,KEEP,
+2026_followup_rdy.dta,info_exchange4,int8,info_exchange/4,KEEP,
+2026_followup_rdy.dta,info_exchange5,int8,info_exchange/5,KEEP,
+2026_followup_rdy.dta,info_exchange6,int8,info_exchange/6,KEEP,
+2026_followup_rdy.dta,info_exchange66,int8,info_exchange/-66,KEEP,
+2026_followup_rdy.dta,info_exchange_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,association_member,int8,,KEEP,
+2026_followup_rdy.dta,association_usefulness,int8,,KEEP,
+2026_followup_rdy.dta,feedback,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,debriefing_info,int8,,KEEP,
+2026_followup_rdy.dta,intervention_audit,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,intervention_audit1,int8,intervention_audit/1,KEEP,
+2026_followup_rdy.dta,intervention_audit2,int8,intervention_audit/2,KEEP,
+2026_followup_rdy.dta,intervention_audit3,int8,intervention_audit/3,KEEP,
+2026_followup_rdy.dta,intervention_audit4,int8,intervention_audit/4,KEEP,
+2026_followup_rdy.dta,intervention_audit5,int8,intervention_audit/5,KEEP,
+2026_followup_rdy.dta,intervention_audit6,int8,intervention_audit/6,KEEP,
+2026_followup_rdy.dta,intervention_audit7,int8,intervention_audit/7,KEEP,
+2026_followup_rdy.dta,intervention_audit8,int8,intervention_audit/8,KEEP,
+2026_followup_rdy.dta,intervention_audit9,int8,intervention_audit/9,KEEP,
+2026_followup_rdy.dta,intervention_audit10,int8,intervention_audit/10,KEEP,
+2026_followup_rdy.dta,intervention_audit11,int8,intervention_audit/11,KEEP,
+2026_followup_rdy.dta,intervention_audit12,int8,intervention_audit/12,KEEP,
+2026_followup_rdy.dta,intervention_audit13,int8,intervention_audit/13,KEEP,
+2026_followup_rdy.dta,audit_notes,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,complete,int8,,KEEP,
+2026_followup_rdy.dta,reason_complete,int8,,KEEP,
+2026_followup_rdy.dta,reason_no_consent,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,reason_no_consent1,int8,reason_no_consent/1,KEEP,
+2026_followup_rdy.dta,reason_no_consent2,int8,reason_no_consent/2,KEEP,
+2026_followup_rdy.dta,reason_no_consent3,int8,reason_no_consent/3,KEEP,
+2026_followup_rdy.dta,reason_no_consent4,int8,reason_no_consent/4,KEEP,
+2026_followup_rdy.dta,reason_no_consent5,int8,reason_no_consent/5,KEEP,
+2026_followup_rdy.dta,reason_no_consent66,int8,reason_no_consent/-66,KEEP,
+2026_followup_rdy.dta,reason_no_consent_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,reason_not_found,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,reason_not_found1,int8,reason_not_found/1,KEEP,
+2026_followup_rdy.dta,reason_not_found2,int8,reason_not_found/2,KEEP,
+2026_followup_rdy.dta,reason_not_found3,int8,reason_not_found/3,KEEP,
+2026_followup_rdy.dta,reason_not_found4,int8,reason_not_found/4,KEEP,
+2026_followup_rdy.dta,reason_not_found5,int8,reason_not_found/5,KEEP,
+2026_followup_rdy.dta,reason_not_found66,int8,reason_not_found/-66,KEEP,
+2026_followup_rdy.dta,reason_not_found_other,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,not_found_notes,string,,DROP,text not used by any analysis script
+2026_followup_rdy.dta,when_stopped,int8,,KEEP,
+2026_followup_rdy.dta,bushmeat_consistency,int8,,KEEP,
+2026_followup_rdy.dta,bushmeat_consistency_other,int8,,KEEP,
+2026_followup_rdy.dta,supply_availability,int8,,KEEP,
+2026_followup_rdy.dta,wholesale_price,int8,,KEEP,
+2026_followup_rdy.dta,_id,int32,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_uuid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_submission_time,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_validation_status,int8,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_notes,int8,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_status,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_submitted_by,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,__version__,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,_tags,int8,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,metarootuuid,string,meta/rootUuid,DROP,platform metadata
+2026_followup_rdy.dta,_index,int16,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+2026_followup_rdy.dta,v210,int8,,DROP,platform metadata
+2026_followup_rdy.dta,v211,int8,,DROP,platform metadata
+2026_followup_rdy.dta,v212,int8,,DROP,platform metadata
+2026_followup_rdy.dta,accept_10000,int8,"Accept contract at 10000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_15000,int8,"Accept contract at 15000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_20000,int8,"Accept contract at 20000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_25000,int8,"Accept contract at 25000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_30000,int8,"Accept contract at 30000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_35000,int8,"Accept contract at 35000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_40000,int8,"Accept contract at 40000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_45000,int8,"Accept contract at 45000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_50000,int8,"Accept contract at 50000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_55000,int8,"Accept contract at 55000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_60000,int8,"Accept contract at 60000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,accept_65000,int8,"Accept contract at 65000 CFA/week (1=Yes, 0=No)",KEEP,
+2026_followup_rdy.dta,wta_stable,float,"WTA switching point, CFA/week (stable from top)",KEEP,
+baseline_rdy.dta,id,int16,unique respondent id,REKEY,restaurant id -> order-preserving release id
+baseline_rdy.dta,start,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,today,int16,,KEEP,
+baseline_rdy.dta,deviceid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,start_001,double,Start date and time of the survey,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,end,double,End date and time of the survey,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,enumerator,int8,Select your tablet number:,CODE,enumerator -> numeric code
+baseline_rdy.dta,gps_coord,string,Please record the location of the maquis before you approach the owner for the i,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_gps_coord_latitude,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_gps_coord_longitude,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_gps_coord_altitude,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_gps_coord_precision,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,written_consent,string,Ask respondent to sign on the tablet if he/she is willing to give their consent,DROP,consent record
+baseline_rdy.dta,consent,int8,[DO NOT READ] Did the respondent give written or oral consent?,KEEP,
+baseline_rdy.dta,starttime_survey,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,owner,int8,Are you the owner or manager of this business?,KEEP,
+baseline_rdy.dta,decision_maker,int8,Who is responsible for taking the day-to-day business decisions?,KEEP,
+baseline_rdy.dta,business_age,int8,How many years ago did you start the business?,KEEP,
+baseline_rdy.dta,start_managing,int8,How many years ago did you start managing this business?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,organization,int8,Do you belong to a restaurant' organization which represents your business inter,KEEP,
+baseline_rdy.dta,organizationname,string,What is the name of the organization?,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,organization_function,string,For what type of problem/difficulty does this organization help you?,DROP,text not used by any analysis script
+baseline_rdy.dta,organization_function1,int8,Technical training,KEEP,
+baseline_rdy.dta,organization_function2,int8,Procurement assistance,KEEP,
+baseline_rdy.dta,organization_function3,int8,Organization/accounting training,KEEP,
+baseline_rdy.dta,organization_function4,int8,Access to credit,KEEP,
+baseline_rdy.dta,organization_function5,int8,Access to market information,KEEP,
+baseline_rdy.dta,organization_function6,int8,Problems with administration,KEEP,
+baseline_rdy.dta,organization_function7,int8,Disputes with competitors,KEEP,
+baseline_rdy.dta,organization_function8,int8,Security problems,KEEP,
+baseline_rdy.dta,accounting,int8,How do you compile your accounts?,KEEP,
+baseline_rdy.dta,budget,int8,"Do you have a written budget for monthly costs, such as rent, electricity, maint",KEEP,
+baseline_rdy.dta,accounting_interest,int8,Would you be interested in a training where you learn how to write a budget and,KEEP,
+baseline_rdy.dta,workers_paid,int8,Number of paid workers:,KEEP,
+baseline_rdy.dta,workers_unpaid,int8,Number of unpaid workers:,KEEP,
+baseline_rdy.dta,opening_days,int8,How many days per week are you open?,KEEP,
+baseline_rdy.dta,serving,string,What do you serve?,DROP,text not used by any analysis script
+baseline_rdy.dta,serving1,int8,Breakfast,KEEP,
+baseline_rdy.dta,serving2,int8,Lunch,KEEP,
+baseline_rdy.dta,serving3,int8,Dinner,KEEP,
+baseline_rdy.dta,serving4,int8,Drinks (alcoholic),KEEP,
+baseline_rdy.dta,tables,int8,How many tables do you have?,KEEP,
+baseline_rdy.dta,chairs,int8,How many chairs do you have?,KEEP,
+baseline_rdy.dta,customers_weekday,int8,on weekdays? (per day),KEEP,
+baseline_rdy.dta,customers_weekend,int8,on the weekend? (per day),KEEP,
+baseline_rdy.dta,total_customers,int16,,KEEP,
+baseline_rdy.dta,regulars,int8,How many of your  customers are 'regulars' ? These are people you recognize as t,KEEP,
+baseline_rdy.dta,dishes,string,"In the last seven days, which of the following dishes did you offer?",KEEP,text used by analysis (codes or dish names)
+baseline_rdy.dta,dishes1,int8,Chicken,KEEP,
+baseline_rdy.dta,dishes2,int8,Fish,KEEP,
+baseline_rdy.dta,dishes3,int8,Grasscutter,KEEP,
+baseline_rdy.dta,dishes4,int8,Beef,KEEP,
+baseline_rdy.dta,dishes5,int8,Antelope,KEEP,
+baseline_rdy.dta,dish_other,string,"During the past month, did you offer any of these dishes as well?",DROP,text not used by any analysis script
+baseline_rdy.dta,dish_other1,int8,"Primate (monkey, ape, ...)",KEEP,
+baseline_rdy.dta,dish_other2,int8,Pangolin,KEEP,
+baseline_rdy.dta,dish_other3,int8,"Reptiles (snake, crocodile,...)",KEEP,
+baseline_rdy.dta,dish_other4,int8,Fruit bats,KEEP,
+baseline_rdy.dta,dish_other5,int8,Other,KEEP,
+baseline_rdy.dta,dish_other6,int8,None of the above,KEEP,
+baseline_rdy.dta,importance_bushmeat,int8,"Please tell me, in general, how dependent is your business on selling wild meat?",KEEP,
+baseline_rdy.dta,motivation_bushmeat,string,Why do you offer wild meat dishes?,KEEP,text used by analysis (codes or dish names)
+baseline_rdy.dta,motivation_bushmeat1,int8,High profit margin / important for business,KEEP,
+baseline_rdy.dta,motivation_bushmeat2,int8,Diversification of menu by offering 'organic' option,KEEP,
+baseline_rdy.dta,motivation_bushmeat3,int8,Cultural service: help maintain culture/identity,KEEP,
+baseline_rdy.dta,motivation_bushmeat4,int8,High in demand by consumers,KEEP,
+baseline_rdy.dta,motivation_bushmeat5,int8,Other,KEEP,
+baseline_rdy.dta,motivationother,string,Please specify:,DROP,text not used by any analysis script
+baseline_rdy.dta,supply,string,Where do you buy your grasscutter?,KEEP,text used by analysis (codes or dish names)
+baseline_rdy.dta,supply1,int8,Local markets,KEEP,
+baseline_rdy.dta,supply2,int8,Wholesale markets,KEEP,
+baseline_rdy.dta,supply3,int8,Direct from traders,KEEP,
+baseline_rdy.dta,supply4,int8,Direct from hunters,KEEP,
+baseline_rdy.dta,supply5,int8,Other,KEEP,
+baseline_rdy.dta,farmed_agouti,int8,What do you know about bred grasscutter?,KEEP,
+baseline_rdy.dta,uniqueness,string,What are the main things that seperate your maquis from others?,DROP,text not used by any analysis script
+baseline_rdy.dta,uniqueness1,int8,Unique Menu and Signature Dishes,KEEP,
+baseline_rdy.dta,uniqueness2,int8,Ambiance and Decor,KEEP,
+baseline_rdy.dta,uniqueness3,int8,Customer service,KEEP,
+baseline_rdy.dta,uniqueness4,int8,Cleanliness,KEEP,
+baseline_rdy.dta,uniqueness5,int8,Special offers and promotions,KEEP,
+baseline_rdy.dta,uniqueness6,int8,Online presence,KEEP,
+baseline_rdy.dta,uniqueness7,int8,Food Quality,KEEP,
+baseline_rdy.dta,uniqueness8,int8,Other,KEEP,
+baseline_rdy.dta,uniqueother,string,Please specify:,DROP,text not used by any analysis script
+baseline_rdy.dta,openness1,int8,"You consider yourself to be ""open"" to make changes to your business.",KEEP,
+baseline_rdy.dta,openness2,int8,"Right now, you are receptive to make changes to my business.",KEEP,
+baseline_rdy.dta,openness3,int8,You look forward to implement changes in your business.,KEEP,
+baseline_rdy.dta,openness4,int8,You are quite willing to consider changing the way you currently run your busine,KEEP,
+baseline_rdy.dta,openness5,int8,"From your perspective, implementing changes in your business will be for the bet",KEEP,
+baseline_rdy.dta,general_risk,int8,"Please tell me, in general, how willing or unwilling you are to take risks. Plea",KEEP,
+baseline_rdy.dta,phonenumber,int32,Please provide us with a phone number where we can reach you in case we have fur,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,surname,string,Your surname:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,name,string,Your first name:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,maquis_name,string,Name of your maquis:,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,endtime_survey,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,duration_survey,int32,,KEEP,
+baseline_rdy.dta,willingness_participate,int8,"In general, would you be interest in participating in this research project?",KEEP,
+baseline_rdy.dta,complete,int8,[DO NOT READ] Did the respondent complete the survey?,KEEP,
+baseline_rdy.dta,reason_complete,string,[DO NOT READ] What is the reason for not completing survey?,DROP,text not used by any analysis script
+baseline_rdy.dta,comment,string,[DO NOT READ] Please add any comments about the interview here:,DROP,text not used by any analysis script
+baseline_rdy.dta,reason_no_consent,string,What were the reasons the owner refused to participate?,DROP,text not used by any analysis script
+baseline_rdy.dta,reason_no_consent1,int8,Lack of time,KEEP,
+baseline_rdy.dta,reason_no_consent2,int8,Distrust,KEEP,
+baseline_rdy.dta,reason_no_consent3,int8,Fear of negative impact,KEEP,
+baseline_rdy.dta,reason_no_consent4,int8,Privacy / anonymity concerns,KEEP,
+baseline_rdy.dta,reason_no_consent5,int8,Other,KEEP,
+baseline_rdy.dta,reason_no_consent_other,string,Please specify,DROP,text not used by any analysis script
+baseline_rdy.dta,appointment,int8,You said you do not have time right now. Could i come back on another day for th,KEEP,
+baseline_rdy.dta,date_second_visit,double,Which day and time work best for you?,KEEP,
+baseline_rdy.dta,_id,int32,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_uuid,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_submission_time,double,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_status,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,_submitted_by,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,__version__,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,agouti_days,float,Numb-er of days dish was available in the last 7 days.,KEEP,
+baseline_rdy.dta,biche_days,float,Numb-er of days dish was available in the last 7 days.,KEEP,
+baseline_rdy.dta,beef_days,float,Numb-er of days dish was available in the last 7 days.,KEEP,
+baseline_rdy.dta,fish_days,float,Numb-er of days dish was available in the last 7 days.,KEEP,
+baseline_rdy.dta,chicken_days,float,Numb-er of days dish was available in the last 7 days.,KEEP,
+baseline_rdy.dta,_submission___version__,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+baseline_rdy.dta,bushmeat_types_sold,float,,KEEP,
+baseline_rdy.dta,bushmeat_maquis,float,Maquis that sold bushmeat in the past 7 days.,KEEP,
+contract_payments_aspaid.dta,maquis_id,int32,,REKEY,restaurant id -> order-preserving release id
+contract_payments_aspaid.dta,poster_cfa,int32,,KEEP,
+contract_payments_aspaid.dta,completer,int8,,KEEP,
+contract_payments_aspaid.dta,contract_cfa,int32,,KEEP,
+contract_payments_aspaid.dta,contract_weeks,int8,,KEEP,
+contract_payments_aspaid.dta,post_weeks,int8,,KEEP,
+daily_raw_sales.dta,maquis_id,int32,What is the unique maquis identification number (“maquis_id” on Google Maps) of,REKEY,restaurant id -> order-preserving release id
+daily_raw_sales.dta,week_id,int32,,KEEP,
+daily_raw_sales.dta,day_id,int32,,KEEP,
+daily_raw_sales.dta,sale_id,int32,,KEEP,
+daily_raw_sales.dta,enumerator,string,Please select your tablet number:,CODE,enumerator -> numeric code
+daily_raw_sales.dta,intervention_week,string,For which week of data collection do you want to enter the data of ____ with the,DROP,text not used by any analysis script
+daily_raw_sales.dta,dish_name,string,Dish name,KEEP,text used by analysis (codes or dish names)
+daily_raw_sales.dta,dish_category,float,What type of meat/main ingredient in  ?,KEEP,
+daily_raw_sales.dta,dish_category_other,string,Which other type of meat / main ingredient  in  ?,KEEP,text used by analysis (codes or dish names)
+daily_raw_sales.dta,number_sold,double,Number of  sold,KEEP,
+daily_raw_sales.dta,price_per_dish,double,Price per  in CFA,KEEP,
+daily_raw_sales.dta,calculated_item_revenue,double,Calculated Revenue,KEEP,
+daily_raw_sales.dta,photo_cat,int8,,KEEP,
+daily_raw_sales.dta,is_bushmeat,float,,KEEP,
+daily_raw_sales.dta,bm_recoded,int8,,KEEP,
+daily_raw_sales.dta,is_snail_frog,int8,Snail or frog dish (contract bushmeat; robustness: BUSHMEAT_DEF contract_nosnail,KEEP,
+daily_raw_sales.dta,bushmeat_revenue,float,,KEEP,
+daily_raw_sales.dta,bushmeat_qty_sold,float,,KEEP,
+daily_raw_sales.dta,snailfrog_revenue,float,,KEEP,
+daily_raw_sales.dta,treatment,string,,KEEP,text used by analysis (codes or dish names)
+daily_raw_sales.dta,maquis_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+daily_raw_sales.dta,contact_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+daily_raw_sales.dta,total_days_to_enter,int8,How many days of sales and expenses sheets do you have for this maquis for this,KEEP,
+daily_raw_summary.dta,maquis_id,int32,What is the unique maquis identification number (“maquis_id” on Google Maps) of,REKEY,restaurant id -> order-preserving release id
+daily_raw_summary.dta,week_id,int32,,KEEP,
+daily_raw_summary.dta,day_id,int32,,KEEP,
+daily_raw_summary.dta,enumerator,string,Please select your tablet number:,CODE,enumerator -> numeric code
+daily_raw_summary.dta,intervention_week,string,For which week of data collection do you want to enter the data of ____ with the,DROP,text not used by any analysis script
+daily_raw_summary.dta,sales_date,float, Which day are you entering data for? Select date on sales sheet,KEEP,
+daily_raw_summary.dta,daily_revenue_reported,double,Daily revenue as reported on accounting sheet,KEEP,
+daily_raw_summary.dta,daily_expenses_reported,double,Daily expenses as reported on accounting sheet,KEEP,
+daily_raw_summary.dta,daily_profit_reported,double,Daily profits as reported on accounting sheet,KEEP,
+daily_raw_summary.dta,day_added_from_photo,int8,,KEEP,
+daily_raw_summary.dta,day_photo_verified,int8,,KEEP,
+daily_raw_summary.dta,treatment,string,,KEEP,text used by analysis (codes or dish names)
+daily_raw_summary.dta,maquis_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+daily_raw_summary.dta,contact_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+daily_raw_summary.dta,total_days_to_enter,int8,How many days of sales and expenses sheets do you have for this maquis for this,KEEP,
+fieldexperiment_daily.dta,maquis_id,int32,What is the unique maquis identification number (“maquis_id” on Google Maps) of,REKEY,restaurant id -> order-preserving release id
+fieldexperiment_daily.dta,week_id,int32,,KEEP,
+fieldexperiment_daily.dta,day_id,int32,,KEEP,
+fieldexperiment_daily.dta,enumerator,string,Please select your tablet number:,CODE,enumerator -> numeric code
+fieldexperiment_daily.dta,intervention_week,string,For which week of data collection do you want to enter the data of ____ with the,DROP,text not used by any analysis script
+fieldexperiment_daily.dta,treatment,string,,KEEP,text used by analysis (codes or dish names)
+fieldexperiment_daily.dta,sales_date,float, Which day are you entering data for? Select date on sales sheet,KEEP,
+fieldexperiment_daily.dta,summed_sales,double,(sum) number_sold,KEEP,
+fieldexperiment_daily.dta,daily_revenue_reported,double,Daily revenue as reported on accounting sheet,KEEP,
+fieldexperiment_daily.dta,summed_revenues,double,(sum) calculated_item_revenue,KEEP,
+fieldexperiment_daily.dta,revenue_discrepancy,float,,KEEP,
+fieldexperiment_daily.dta,daily_expenses_reported,double,Daily expenses as reported on accounting sheet,KEEP,
+fieldexperiment_daily.dta,summed_expenses,double,(sum) expense_amount,KEEP,
+fieldexperiment_daily.dta,expenses_discrepancy,float,,KEEP,
+fieldexperiment_daily.dta,daily_profit_reported,double,Daily profits as reported on accounting sheet,KEEP,
+fieldexperiment_daily.dta,daily_profit,float,,KEEP,
+fieldexperiment_daily.dta,profit_discrepancy,float,,KEEP,
+fieldexperiment_daily.dta,day_added_from_photo,int8,,KEEP,
+fieldexperiment_daily.dta,day_photo_verified,int8,,KEEP,
+fieldexperiment_daily.dta,maquis_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+fieldexperiment_daily.dta,contact_name,string,,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+fieldexperiment_daily.dta,total_days_to_enter,int8,How many days of sales and expenses sheets do you have for this maquis for this,KEEP,
+fieldexperiment_daily.dta,summed_dishes,double,(sum) _dish_qty,KEEP,
+fieldexperiment_daily.dta,summed_dish_revenues,double,(sum) _dish_rev,KEEP,
+fieldexperiment_daily.dta,total_bushmeat_revenue,double,(sum) bushmeat_revenue,KEEP,
+fieldexperiment_daily.dta,total_bushmeat_sold,double,(sum) bushmeat_qty_sold,KEEP,
+fieldexperiment_daily.dta,total_snailfrog_revenue,double,(sum) snailfrog_revenue,KEEP,
+fieldexperiment_daily.dta,sold_bushmeat_today,float,(max) is_bushmeat,KEEP,
+fieldexperiment_daily.dta,sold_snailfrog_today,int8,(max) is_snail_frog,KEEP,
+fieldexperiment_daily.dta,bushmeat_revenue_share,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_sales_share,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_revenue_share_all,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_sales_share_all,float,,KEEP,
+fieldexperiment_daily.dta,week_number,int32,For which week of data collection do you want to enter the data of ____ with the,KEEP,
+fieldexperiment_daily.dta,intervention_phase,string,,DROP,text not used by any analysis script
+fieldexperiment_daily.dta,treat,int32,,KEEP,
+fieldexperiment_daily.dta,days_open,int8,Days open this week,KEEP,
+fieldexperiment_daily.dta,best_dish,string,What was the best selling dish?,DROP,text not used by any analysis script
+fieldexperiment_daily.dta,special_events,string,Any special events / celebrations?,DROP,text not used by any analysis script
+fieldexperiment_daily.dta,problems,string,Any problems or challenges?,DROP,text not used by any analysis script
+fieldexperiment_daily.dta,accounting_feedback,string,[DO NOT READ] Please provide any feedback to be provided for the accounting done,DROP,text not used by any analysis script
+fieldexperiment_daily.dta,summed_sales_w,float,,KEEP,
+fieldexperiment_daily.dta,summed_revenues_w,float,,KEEP,
+fieldexperiment_daily.dta,summed_dishes_w,float,,KEEP,
+fieldexperiment_daily.dta,summed_dish_revenues_w,float,,KEEP,
+fieldexperiment_daily.dta,summed_expenses_w,float,,KEEP,
+fieldexperiment_daily.dta,daily_profit_w,float,,KEEP,
+fieldexperiment_daily.dta,total_bushmeat_revenue_w,float,,KEEP,
+fieldexperiment_daily.dta,total_bushmeat_sold_w,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_revenue_share_w,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_sales_share_w,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_revenue_share_all_w,float,,KEEP,
+fieldexperiment_daily.dta,bushmeat_sales_share_all_w,float,,KEEP,
+fieldexperiment_daily.dta,sold_bushmeat_today_w,float,,KEEP,
+fieldexperiment_daily.dta,nonbushmeat_dishes_w,double,"Non-wild meat dishes per day (food only, winsorized totals)",KEEP,
+fieldexperiment_daily.dta,nonbushmeat_revenue_w,double,"Non-wild meat revenue per day, CFA (food only)",KEEP,
+fieldexperiment_daily.dta,nonbushmeat_dishes_all_w,double,Non-wild meat items per day incl. drinks (robustness),KEEP,
+fieldexperiment_daily.dta,nonbushmeat_revenue_all_w,double,"Non-wild meat revenue per day incl. drinks, CFA (robustness)",KEEP,
+fieldexperiment_daily.dta,phase,string,Intervention phase based on sales_date,KEEP,text used by analysis (codes or dish names)
+fieldexperiment_daily.dta,phase_num,float,Intervention phase (numeric),KEEP,
+fieldexperiment_daily.dta,has_baseline,int8,Maquis has pre-contract accounting days,KEEP,
+fieldexperiment_daily.dta,est_sample,int8,Estimation sample (all restaurants that started),KEEP,
+control_distances.dta,maquis_id,int32,What is the unique maquis identification number (“maquis_id” on Google Maps) of,REKEY,restaurant id -> order-preserving release id
+control_distances.dta,min_dist_treated,float,Min distance to treated maquis (km),KEEP,
+control_distances.dta,avg_dist_treated,float,Avg distance to treated maquis (km),KEEP,
+control_distances.dta,n_treated_1km,float,Number of treated maquis within 1km,KEEP,
+inspections.dta,maquis_id,int16,,REKEY,restaurant id -> order-preserving release id
+inspections.dta,sales_date,int16,,KEEP,
+inspections.dta,violation,int8,,KEEP,
+prolific_data_rdy.dta,id_in_session,int16,participant.id_in_session,DROP,platform metadata
+prolific_data_rdy.dta,_code,string,participant.code,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+prolific_data_rdy.dta,label,string,participant.label,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+prolific_data_rdy.dta,_index_in_pages,int8,participant._index_in_pages,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+prolific_data_rdy.dta,time_started_utc,string,participant.time_started_utc,DROP,timestamp
+prolific_data_rdy.dta,visited,int8,participant.visited,KEEP,
+prolific_data_rdy.dta,donation_code,string,participant.donation_code,DROP,platform metadata
+prolific_data_rdy.dta,donation,float,participant.donation,KEEP,
+prolific_data_rdy.dta,keep,float,participant.keep,KEEP,
+prolific_data_rdy.dta,quiz_bonus,float,participant.quiz_bonus,KEEP,
+prolific_data_rdy.dta,total_earnings,float,participant.total_earnings,KEEP,
+prolific_data_rdy.dta,correct_total,int8,participant.correct_total,KEEP,
+prolific_data_rdy.dta,wrong_total,int8,participant.wrong_total,KEEP,
+prolific_data_rdy.dta,skipped_total,int8,participant.skipped_total,KEEP,
+prolific_data_rdy.dta,donation_expectat,float,Donation.1.player.donation_expectation,KEEP,
+prolific_data_rdy.dta,quiz1,int8,Donation.1.player.quiz1,KEEP,
+prolific_data_rdy.dta,quiz2,int8,Donation.1.player.quiz2,KEEP,
+prolific_data_rdy.dta,quiz3,int8,Donation.1.player.quiz3,KEEP,
+prolific_data_rdy.dta,quiz4,int8,Donation.1.player.quiz4,KEEP,
+prolific_data_rdy.dta,quiz5,int8,Donation.1.player.quiz5,KEEP,
+prolific_data_rdy.dta,quiz6,int8,Donation.1.player.quiz6,KEEP,
+prolific_data_rdy.dta,quiz7,int8,Donation.1.player.quiz7,KEEP,
+prolific_data_rdy.dta,quiz8,int8,Donation.1.player.quiz8,KEEP,
+prolific_data_rdy.dta,quiz9,int8,Donation.1.player.quiz9,KEEP,
+prolific_data_rdy.dta,quiz10,int8,Donation.1.player.quiz10,KEEP,
+prolific_data_rdy.dta,quiz11,int8,Donation.1.player.quiz11,KEEP,
+prolific_data_rdy.dta,quiz12,int8,Donation.1.player.quiz12,KEEP,
+prolific_data_rdy.dta,quiz13,int8,Donation.1.player.quiz13,KEEP,
+prolific_data_rdy.dta,age,int8,Age (in years),KEEP,
+prolific_data_rdy.dta,sex,int8,Gender,KEEP,
+prolific_data_rdy.dta,employment,int8,survey.1.player.employment,KEEP,
+prolific_data_rdy.dta,income,int8,survey.1.player.income,KEEP,
+prolific_data_rdy.dta,education,int8,survey.1.player.education,KEEP,
+prolific_data_rdy.dta,intervention_belief,int8,survey.1.player.intervention_belief1,KEEP,
+prolific_data_rdy.dta,intervention_belief2,int8,survey.1.player.intervention_belief2,KEEP,
+prolific_data_rdy.dta,intervention_belief3,int8,survey.1.player.intervention_belief3,KEEP,
+prolific_data_rdy.dta,intervention_belief4,int8,survey.1.player.intervention_belief4,KEEP,
+prolific_data_rdy.dta,intervention_belief5,int8,survey.1.player.intervention_belief5,KEEP,
+prolific_data_rdy.dta,intervention_trust,int8,survey.1.player.intervention_trust,KEEP,
+prolific_data_rdy.dta,intervention_trust_,string,survey.1.player.intervention_trust_open,DROP,text not used by any analysis script
+prolific_data_rdy.dta,meat_consumption,int8,survey.1.player.meat_consumption,KEEP,
+prolific_data_rdy.dta,belief_meat_cc,int8,survey.1.player.belief_meat_cc,KEEP,
+prolific_data_rdy.dta,belief_undercooked,int8,survey.1.player.belief_undercooked,KEEP,
+prolific_data_rdy.dta,belief_handling,int8,survey.1.player.belief_handling,KEEP,
+prolific_data_rdy.dta,belief_sick,int8,survey.1.player.belief_sick,KEEP,
+prolific_data_rdy.dta,belief_bio1,int8,survey.1.player.belief_bio1,KEEP,
+prolific_data_rdy.dta,belief_bio2,int8,survey.1.player.belief_bio2,KEEP,
+prolific_data_rdy.dta,belief_bio3,int8,survey.1.player.belief_bio3,KEEP,
+prolific_data_rdy.dta,belief_onehealth,int8,survey.1.player.belief_onehealth,KEEP,
+prolific_data_rdy.dta,belief_pandemics,int8,survey.1.player.belief_pandemics,KEEP,
+prolific_data_rdy.dta,environment,int8,Participation Environment,KEEP,
+prolific_data_rdy.dta,device,int8,Device,DROP,"identifying (name, contact, location, device, platform metadata or timestamp)"
+prolific_data_rdy.dta,feedback,string,survey.1.player.feedback,DROP,text not used by any analysis script
+prolific_data_rdy.dta,epoch_time_completed0,int32,0 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed1,int32,1 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed2,int32,2 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed3,int32,3 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed4,int32,4 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed5,int32,5 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed6,int32,6 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed7,int32,7 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed8,int32,8 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed9,int32,9 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed10,int32,10 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed11,int32,11 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed12,int32,12 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed13,int32,13 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed14,int32,14 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed15,int32,15 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed16,int32,16 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed17,int32,17 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed18,int32,18 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed19,int32,19 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed20,int32,20 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed21,int32,21 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed22,int32,22 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed23,int32,23 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed24,int32,24 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed25,int32,25 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,epoch_time_completed26,int32,26 epoch_time_completed,DROP,timestamp
+prolific_data_rdy.dta,last_page,float,,KEEP,
+prolific_data_rdy.dta,time_total,float,,DROP,timestamp (date and time of day)
+prolific_data_rdy.dta,_merge,int8,Matching result from merge,KEEP,
+prolific_data_rdy.dta,treatment,float,Treatment,KEEP,
+prolific_data_rdy.dta,total_bonus,float,,KEEP,
+prolific_data_rdy.dta,sum_bonus,float,,KEEP,
+prolific_data_rdy.dta,donation_gap,float,Donation-Expectation Gap,KEEP,
+prolific_data_rdy.dta,female,float,Gender: female,KEEP,

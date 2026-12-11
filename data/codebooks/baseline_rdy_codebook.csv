@@ -1,0 +1,91 @@
+name,type,vallab,varlab
+id,int,,Restaurant (release id; order of the original id)
+today,int,,
+consent,byte,yesno_only,[DO NOT READ] Did the respondent give written or oral consent?
+owner,byte,owner,Are you the owner or manager of this business?
+decision_maker,byte,decision_maker,Who is responsible for taking the day-to-day business decisions?
+business_age,byte,year,How many years ago did you start the business?
+organization,byte,yesno_only,Do you belong to a restaurant' organization which represents your business inter
+organization_function1,byte,m_organization_function1,Technical training
+organization_function2,byte,m_organization_function2,Procurement assistance
+organization_function3,byte,m_organization_function3,Organization/accounting training
+organization_function4,byte,m_organization_function4,Access to credit
+organization_function5,byte,m_organization_function5,Access to market information
+organization_function6,byte,m_organization_function6,Problems with administration
+organization_function7,byte,m_organization_function7,Disputes with competitors
+organization_function8,byte,m_organization_function8,Security problems
+accounting,byte,accounting,How do you compile your accounts?
+budget,byte,yesno_only,"Do you have a written budget for monthly costs, such as rent, electricity, maint"
+accounting_interest,byte,yesno_only,Would you be interested in a training where you learn how to write a budget and
+workers_paid,byte,,Number of paid workers:
+workers_unpaid,byte,,Number of unpaid workers:
+opening_days,byte,,How many days per week are you open?
+serving1,byte,m_serving1,Breakfast
+serving2,byte,m_serving2,Lunch
+serving3,byte,m_serving3,Dinner
+serving4,byte,m_serving4,Drinks (alcoholic)
+tables,byte,,How many tables do you have?
+chairs,byte,,How many chairs do you have?
+customers_weekday,byte,,on weekdays? (per day)
+customers_weekend,byte,,on the weekend? (per day)
+total_customers,int,,
+regulars,byte,,How many of your  customers are 'regulars' ? These are people you recognize as t
+dishes,str9,,"In the last seven days, which of the following dishes did you offer?"
+dishes1,byte,m_dishes1,Chicken
+dishes2,byte,m_dishes2,Fish
+dishes3,byte,m_dishes3,Grasscutter
+dishes4,byte,m_dishes4,Beef
+dishes5,byte,m_dishes5,Antelope
+dish_other1,byte,m_dish_other1,"Primate (monkey, ape, ...)"
+dish_other2,byte,m_dish_other2,Pangolin
+dish_other3,byte,m_dish_other3,"Reptiles (snake, crocodile,...)"
+dish_other4,byte,m_dish_other4,Fruit bats
+dish_other5,byte,m_dish_other5,Other
+dish_other6,byte,m_dish_other6,None of the above
+importance_bushmeat,byte,,"Please tell me, in general, how dependent is your business on selling wild meat?"
+motivation_bushmeat,str5,,Why do you offer wild meat dishes?
+motivation_bushmeat1,byte,m_motivation_bushmeat1,High profit margin / important for business
+motivation_bushmeat2,byte,m_motivation_bushmeat2,Diversification of menu by offering 'organic' option
+motivation_bushmeat3,byte,m_motivation_bushmeat3,Cultural service: help maintain culture/identity
+motivation_bushmeat4,byte,m_motivation_bushmeat4,High in demand by consumers
+motivation_bushmeat5,byte,m_motivation_bushmeat5,Other
+supply,str5,,Where do you buy your grasscutter?
+supply1,byte,m_supply1,Local markets
+supply2,byte,m_supply2,Wholesale markets
+supply3,byte,m_supply3,Direct from traders
+supply4,byte,m_supply4,Direct from hunters
+supply5,byte,m_supply5,Other
+farmed_agouti,byte,farmed,What do you know about bred grasscutter?
+uniqueness1,byte,m_uniqueness1,Unique Menu and Signature Dishes
+uniqueness2,byte,m_uniqueness2,Ambiance and Decor
+uniqueness3,byte,m_uniqueness3,Customer service
+uniqueness4,byte,m_uniqueness4,Cleanliness
+uniqueness5,byte,m_uniqueness5,Special offers and promotions
+uniqueness6,byte,m_uniqueness6,Online presence
+uniqueness7,byte,m_uniqueness7,Food Quality
+uniqueness8,byte,m_uniqueness8,Other
+openness1,byte,,"You consider yourself to be ""open"" to make changes to your business."
+openness2,byte,,"Right now, you are receptive to make changes to my business."
+openness3,byte,,You look forward to implement changes in your business.
+openness4,byte,,You are quite willing to consider changing the way you currently run your busine
+openness5,byte,,"From your perspective, implementing changes in your business will be for the bet"
+general_risk,byte,,"Please tell me, in general, how willing or unwilling you are to take risks. Plea"
+duration_survey,long,,
+willingness_participate,byte,yesno_only,"In general, would you be interest in participating in this research project?"
+complete,byte,yesno_only,[DO NOT READ] Did the respondent complete the survey?
+reason_no_consent1,byte,m_reason_no_consent1,Lack of time
+reason_no_consent2,byte,m_reason_no_consent2,Distrust
+reason_no_consent3,byte,m_reason_no_consent3,Fear of negative impact
+reason_no_consent4,byte,m_reason_no_consent4,Privacy / anonymity concerns
+reason_no_consent5,byte,m_reason_no_consent5,Other
+appointment,byte,yesno_only,You said you do not have time right now. Could i come back on another day for th
+date_second_visit,double,,Which day and time work best for you?
+agouti_days,float,,Numb-er of days dish was available in the last 7 days.
+biche_days,float,,Numb-er of days dish was available in the last 7 days.
+beef_days,float,,Numb-er of days dish was available in the last 7 days.
+fish_days,float,,Numb-er of days dish was available in the last 7 days.
+chicken_days,float,,Numb-er of days dish was available in the last 7 days.
+bushmeat_types_sold,float,,
+bushmeat_maquis,float,yes_no,Maquis that sold bushmeat in the past 7 days.
+interviewed,byte,,Interview took place (start time recorded; replaces the timestamp)
+enumerator,int,,Enumerator (numeric code)

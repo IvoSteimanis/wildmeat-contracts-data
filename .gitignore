@@ -1,0 +1,19 @@
+# Written by run.do / run_all_figures.R when the package is run; regenerated, not versioned
+processed/
+data_prolific/
+data_consumer/
+results/estimates/
+results/tables/
+results/intermediate/
+results/_legacy_stata/
+results/figures/*
+!results/figures/poster_final_french.png
+!results/figures/poster_final_english.png
+*.log
+*.smcl
+__pycache__/
+
+# Windows / Nextcloud and Stata graph-editor leftovers
+desktop.ini
+Thumbs.db
+*.grec

@@ -1,0 +1,4 @@
+name,type,vallab,varlab
+maquis_id,int,,Restaurant (release id; order of the original id)
+sales_date,int,,
+violation,byte,,

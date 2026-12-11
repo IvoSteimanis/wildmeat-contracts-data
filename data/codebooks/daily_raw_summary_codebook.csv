@@ -1,0 +1,13 @@
+name,type,vallab,varlab
+maquis_id,long,,Restaurant (release id; order of the original id)
+week_id,long,,
+day_id,long,,
+sales_date,float,, Which day are you entering data for? Select date on sales sheet
+daily_revenue_reported,double,,Daily revenue as reported on accounting sheet
+daily_expenses_reported,double,,Daily expenses as reported on accounting sheet
+daily_profit_reported,double,,Daily profits as reported on accounting sheet
+day_added_from_photo,byte,,
+day_photo_verified,byte,,
+treatment,str24,,
+total_days_to_enter,byte,,How many days of sales and expenses sheets do you have for this maquis for this
+enumerator,int,,Enumerator (numeric code)

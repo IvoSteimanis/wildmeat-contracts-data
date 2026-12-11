@@ -1,0 +1,2105 @@
+* 00000061
+*! version 1.0.0
+* Do not erase or edit this file
+* It is used by Stata to track the ado and help
+* files you have installed.
+
+S http://www.stata.com/users/vwiggins
+N grc1leg.pkg
+D  6 Jan 2022
+U 1
+d grc1leg.  Combine graphs into one graph with a common legend.
+d Program by Vince Wiggins, StataCorp <vwiggins@@stata.com>.
+d Statalist distribution, 16 June 2003.
+d 
+d Exactly like -graph combine- but shows a single common legend for all
+d combined graphs.
+d 
+d Distribution-Date: 02jun2010
+f g\grc1leg.ado
+f g\grc1leg.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/c
+N catplot.pkg
+D  6 Jan 2022
+U 2
+d 'CATPLOT': module for plots of frequencies, fractions or percents of categorical data
+d 
+d catplot shows frequencies (or optionally fractions or percents)
+d of the categories of one, two or three categorical variables. The
+d first named variable is innermost on the display; that is, its
+d categories vary fastest. catplot is a wrapper for graph hbar
+d (default) or graph bar or graph dot. The files catplot_old.* are
+d files for the original 2003 version of catplot: to use fix the
+d names by removing "_old".
+d 
+d KW: graphics
+d KW: categorical data
+d KW: bar charts
+d KW: dot charts
+d 
+d Requires: Stata version 8.0
+d 
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email  N.J.Cox@@durham.ac.uk
+d 
+d Distribution-Date: 20101221
+d 
+f c\catplot.ado
+f c\catplot.hlp
+f c\catplot_old.ado
+f c\catplot_old.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/c
+N cibar.pkg
+D  6 Jan 2022
+U 3
+d 'CIBAR': module to plot bar graphs and confidence intervals over groups
+d 
+d  cibar plots bars and confidence intervals of the mean of a
+d variable over at least one group.  cibar aims at drawing graphs
+d that resemble graphs created by graph bar varname, over(varname)
+d asyvar,  adding confidence intervals to the bars. In order to do
+d so, cibar uses Stata's twoway bar and twoway rcap. cibar shows
+d graphically the differences in the mean of a variable depending
+d on the categories of other variables.
+d 
+d KW: bar graph
+d KW: graphics
+d KW: confidence intervals
+d KW: means
+d 
+d Requires: Stata version 13
+d 
+d Distribution-Date: 20190624
+d 
+d Author: Alexander Staudt, N/A
+d Support: email staudtlex@@live.de
+d 
+f c\cibar.ado
+f c\cibar.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/c
+N coefplot.pkg
+D  6 Jan 2022
+U 4
+d 'COEFPLOT': module to plot regression coefficients and other results
+d 
+d   coefplot plots results from estimation commands or Stata
+d matrices. Results from multiple models or matrices can be
+d combined in a single graph. The default behavior of coefplot is
+d to draw markers for coefficients and horizontal spikes for
+d confidence intervals. However, coefplot can also produce various
+d other types of graphs.
+d 
+d KW: graphics
+d KW: coefficients
+d KW: estimation
+d 
+d Requires: Stata version 11
+d 
+d Distribution-Date: 20211123
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f c\coefplot.ado
+f c\coefplot.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/e
+N estout.pkg
+D  6 Jan 2022
+U 5
+d 'ESTOUT': module to make regression tables
+d 
+d  estout produces a table of regression results from one or
+d several models for use with spreadsheets, LaTeX, HTML, or a
+d word-processor table. eststo stores a quick copy of the active
+d estimation results for later tabulation. esttab is a wrapper for
+d estout. It displays a pretty looking publication-style regression
+d table without much typing. estadd adds additional results to the
+d e()-returns for one or several models previously fitted and
+d stored. This package subsumes the previously circulated esto,
+d esta, estadd,  and estadd_plus. An earlier version of estout is
+d available  as estout1.
+d 
+d KW: estimates
+d KW: LaTeX
+d KW: HTML
+d KW: word processor
+d KW: output
+d 
+d Requires: Stata version 8.2
+d 
+d Distribution-Date: 20210523
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f _\_eststo.ado
+f _\_eststo.hlp
+f e\estadd.ado
+f e\estadd.hlp
+f e\estout.ado
+f e\estout.hlp
+f e\eststo.ado
+f e\eststo.hlp
+f e\estpost.ado
+f e\estpost.hlp
+f e\esttab.ado
+f e\esttab.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/o
+N outreg2.pkg
+D  6 Jan 2022
+U 6
+d 'OUTREG2': module to arrange regression outputs into an illustrative table
+d 
+d  outreg2 provides a fast and easy way to produce an illustrative
+d table  of regression outputs. The regression outputs are produced
+d piecemeal and are  difficult to compare without some type of
+d rearrangement. outreg2  automates this process by concatenating
+d the successive regression outputs in a  vertical format. The
+d resulting table is saved to the disk in ASCII  format, which can
+d be read by other programs. outreg2 thus facilitates  the
+d convertion of regression outputs to a standard format suitable
+d for  inclusion in a scholarly publication. The functionality of
+d outreg2 is based on the earlier package outreg,  by John Luke
+d Gallup. Unlike outreg, outreg2 is capable of writing LaTeX-format
+d tables, as well as ASCII, MS Word and MS Excel.
+d 
+d KW: regression
+d KW: output
+d KW: tables
+d KW: tab-delimited output
+d KW: LaTeX
+d KW: Word
+d KW: Excel
+d 
+d Requires: Stata version 7
+d 
+d Distribution-Date: 20140817
+d 
+d Author: Roy Wada
+d Support: email roywada@@hotmail.com
+d 
+f o\outreg2.ado
+f o\outreg2_prf.ado
+f o\outreg2.hlp
+f s\shellout.ado
+f s\shellout.hlp
+f s\seeout.ado
+f s\seeout.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N schemepack.pkg
+D  6 Jan 2022
+U 7
+d 'SCHEMEPACK': module providing ready-to-use graph schemes
+d 
+d  schemepack releases a suite of graph schemes as part of The
+d Stata Guide (https://medium.com/the-stata-guide) series. See the
+d help file (help schemepack) for details after installation.
+d 
+d KW: Stata
+d KW: scheme
+d KW: graphs
+d 
+d Requires: Stata version 15
+d 
+d Distribution-Date: 20211116
+d 
+d Author: Asjad Naqvi, WU Vienna
+d Support: email asjadnaqvi@@gmail.com
+d 
+f s\schemepack.sthlp
+f s\scheme-black_brbg.scheme
+f s\scheme-black_cividis.scheme
+f s\scheme-black_hue.scheme
+f s\scheme-black_jet.scheme
+f s\scheme-black_piyg.scheme
+f s\scheme-black_ptol.scheme
+f s\scheme-black_set3.scheme
+f s\scheme-black_tableau.scheme
+f s\scheme-black_viridis.scheme
+f s\scheme-black_w3d.scheme
+f s\scheme-gg_brbg.scheme
+f s\scheme-gg_cividis.scheme
+f s\scheme-gg_hue.scheme
+f s\scheme-gg_jet.scheme
+f s\scheme-gg_piyg.scheme
+f s\scheme-gg_ptol.scheme
+f s\scheme-gg_set3.scheme
+f s\scheme-gg_tableau.scheme
+f s\scheme-gg_viridis.scheme
+f s\scheme-gg_w3d.scheme
+f s\scheme-neon.scheme
+f s\scheme-rainbow.scheme
+f s\scheme-swift_red.scheme
+f s\scheme-white_brbg.scheme
+f s\scheme-white_cividis.scheme
+f s\scheme-white_hue.scheme
+f s\scheme-white_jet.scheme
+f s\scheme-white_piyg.scheme
+f s\scheme-white_ptol.scheme
+f s\scheme-white_set3.scheme
+f s\scheme-white_tableau.scheme
+f s\scheme-white_viridis.scheme
+f s\scheme-white_w3d.scheme
+e
+S http://fmwww.bc.edu/repec/bocode/i
+N ietoolkit.pkg
+D  6 Jan 2022
+U 8
+d 'IETOOLKIT': module providing commands specially developed for Impact Evaluations
+d 
+d  ietookit provides a set of commands that address different
+d aspects of data management and data analysis in relation to
+d Impact Evaluations. The list of commands will be extended
+d continuously, and suggestions on new commands are highly
+d appreciated. Some of the commands are related to standardized
+d practices developed at the World Bank’s unit for Impact
+d Evaluations (DIME) and might not apply to practices adopted at
+d other institutions. For these commands, the corresponding help
+d files provide justifications for the standardized practices
+d applied. ieduplicates and iecompdup are useful tools to identify
+d and correct for duplicates. iebaltab is a tool for multiple
+d treatment arm balance tables. ieboilstart standardizes the
+d boilerplate code at the top of all do-files. iegraph produces
+d graphs based on common impact evaluation regression models. See
+d https://github.com/worldbank/ietoolkit for more details.
+d 
+d KW: impact evaluations
+d KW: data management
+d KW: survey data
+d KW: data analysis
+d KW: balance tables
+d KW: difference-in-differences
+d KW: matching
+d 
+d Requires: Stata version 11
+d 
+d Distribution-Date: 20191108
+d 
+d Author: DIME Analytics, The World Bank, DECIE
+d Support: email  lcardosodeandrad@@worldbank.org
+d 
+f i\ietoolkit.ado
+f i\ietoolkit.sthlp
+f i\iebaltab.ado
+f i\iebaltab.sthlp
+f i\ieboilsave.ado
+f i\ieboilsave.sthlp
+f i\ieboilstart.ado
+f i\ieboilstart.sthlp
+f i\ieddtab.ado
+f i\ieddtab.sthlp
+f i\iedropone.ado
+f i\iedropone.sthlp
+f i\iefolder.ado
+f i\iefolder.sthlp
+f i\iegitaddmd.ado
+f i\iegitaddmd.sthlp
+f i\iegraph.ado
+f i\iegraph.sthlp
+f i\iekdensity.ado
+f i\iekdensity.sthlp
+f i\iematch.ado
+f i\iematch.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N mylabels.pkg
+D  6 Jan 2022
+U 9
+d 'MYLABELS': module for axis labels or ticks on transformed scales or for daily dates
+d 
+d mylabels and myticks generate axis labels and ticks on
+d transformed scales. Their use is best explained by example. You
+d draw a graph and one axis is on a transformed square root scale.
+d You wish the axis labels to show untransformed values. For some
+d values this is easy; for example, ylabel(0 1 2 "4" 3 "9" 4 "16" 5
+d "25") says use "4" as label for 2, and so forth. For other values
+d and/or other transformations the conversion may be more difficult
+d to do in your head. The idea behind mylabels is that you feed it
+d the numeric labels you want shown and the transformation being
+d used. It will then place the appropriate specification in a local
+d macro which you name. You may then use that local macro as part
+d of a later graphics command. The idea behind myticks is similar.
+d  mydays displays a formatted list of specified days that lie
+d within the range of a tsset daily date variable describing a time
+d series and puts the numeric version of that list in a specified
+d local macro. The result may be useful for specifying axis label
+d or tick positions on graphs of time series. mydays requires Stata
+d 9.0.
+d 
+d KW: graphics
+d KW: transformations
+d KW: axis labels
+d KW: axis ticks
+d KW: daily dates
+d KW: time series
+d 
+d Requires: Stata version 8.0 (9.0 for mydays)
+d 
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+d Author: Scott Merryman
+d Support: email scott.merryman@@gmail.com
+d 
+d Distribution-Date: 20160923
+d 
+f m\mylabels.ado
+f m\mylabels.sthlp
+f m\myticks.ado
+f m\myticks.hlp
+f m\mydays.ado
+f m\mydays.hlp
+e
+S https://raw.githubusercontent.com/worldbank/ietoolkit/master/src
+N ietoolkit.pkg
+D  2 Mar 2022
+U 10
+d iefieldkit. DIME Analytics iefieldkit public beta
+d DIME Analytics, World Bank Group, Development Economics Research
+f i\iebaltab.ado
+f i\ieboilsave.ado
+f i\ieboilstart.ado
+f i\ieddtab.ado
+f i\iedropone.ado
+f i\iefolder.ado
+f i\iegitaddmd.ado
+f i\iegraph.ado
+f i\iematch.ado
+f i\ietoolkit.ado
+f i\iebaltab.sthlp
+f i\ieboilsave.sthlp
+f i\ieboilstart.sthlp
+f i\ieddtab.sthlp
+f i\iedropone.sthlp
+f i\iefolder.sthlp
+f i\iegitaddmd.sthlp
+f i\iegraph.sthlp
+f i\iematch.sthlp
+f i\ietoolkit.sthlp
+e
+S https://raw.githubusercontent.com/benjann/palettes/master
+N palettes.pkg
+D  2 Mar 2022
+U 11
+d palettes: module providing color palettes, symbol palettes, and line pattern palettes
+d 
+d Author: Ben Jann, University of Bern, ben.jann@soz.unibe.ch
+d 
+d Distribution-Date: 20200527
+f c\colorpalette.ado
+f c\colorpalette.sthlp
+f s\symbolpalette.hlp
+f c\colorpalette9.hlp
+f s\symbolpalette.ado
+f c\colorpalette9.ado
+f p\palettes.hlp
+f l\linepalette.ado
+f l\linepalette.hlp
+e
+S https://raw.githubusercontent.com/benjann/colrspace/master
+N colrspace.pkg
+D  2 Mar 2022
+U 12
+d colrspace: module providing a class-based color management system in Mata
+d 
+d Author: Ben Jann, University of Bern, ben.jann@soz.unibe.ch
+d 
+d Distribution-Date: 20200606
+f c\colrspace_library_generators.sthlp
+f c\colrspace_library_matplotlib.sthlp
+f c\colrspace_library_namedcolors.sthlp
+f l\lcolrspace.mlib
+f c\colrspace_source.sthlp
+f c\colrspace_library_palettes.sthlp
+f c\colrspace.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/d
+N distplot.pkg
+D  2 Mar 2022
+U 13
+d 'DISTPLOT': module to generate distribution function plot
+d 
+d distplot produces a plot of cumulative distribution function(s).
+d This shows the proportion (or if desired the frequency) of values
+d  less than or equal to each value. With the reverse option,
+d distplot produces a plot of the complementary function.  This
+d version is for Stata 8 or later.  Also included in this package
+d are distplot7 files, a clone of the  last version of this program
+d written for Stata 7.
+d 
+d KW: graphics
+d KW: frequency distributions
+d KW: cumulative distribution function
+d 
+d Requires: Stata version 8.0 (7.0 for distplot7)
+d 
+d 
+d Author: Nicholas J. Cox, University of Durham
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+d Distribution-Date: 20170916
+d 
+f d\distplot.ado
+f d\distplot.sthlp
+f d\distplot7.ado
+f d\distplot7.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/g
+N geo2xy.pkg
+D  2 Mar 2022
+U 14
+d 'GEO2XY': module to convert latitude and longitude to xy using map projections
+d 
+d  geo2xy converts geographic latitude and longitude to cartesian
+d coordinates (x,y) using map projection transformations. The
+d default projection is a Web Mercator, which is the same used by
+d most web mapping applications (Google Maps, Bing Maps, etc.). As
+d an option, -geo2xy- can generate Tissot's indicatrices (grid of
+d circles) which, when overlaid on a map of the projected
+d coordinates, help visualize the distortions of the chosen
+d projection. With projected coordinates, high quality maps can be
+d produced using standard Stata graph commands or with user-written
+d commands like -spmap-.
+d 
+d KW: map projection
+d KW: shapefiles
+d KW:  latitude and longitude
+d KW:  coordinates
+d KW: shp2dta
+d KW: spmap
+d 
+d Requires: Stata version 9.2
+d 
+d Distribution-Date: 20170608
+d 
+d Author: Robert Picard
+d Support: email picard@@netbox.com
+d 
+d Author: Michael Stepner
+d Support: email stepner@@mit.edu
+d 
+f g\geo2xy.ado
+f g\geo2xy_albers_sphere.hlp
+f g\geo2xy_albers.hlp
+f g\geo2xy_equidistant_cylindrical.hlp
+f g\geo2xy_fun_with_maps.hlp
+f g\geo2xy_lambert_sphere.hlp
+f g\geo2xy_mercator_sphere.hlp
+f g\geo2xy_mercator.hlp
+f g\geo2xy_picard.hlp
+f g\geo2xy_web_mercator.hlp
+f g\geo2xy.hlp
+f g\geo2xy_lambert_sphere.ado
+f g\geo2xy_run.ado
+e
+S http://fmwww.bc.edu/repec/bocode/g
+N grstyle.pkg
+D  2 Mar 2022
+U 15
+d 'GRSTYLE': module to customize the overall look of graphs
+d 
+d  grstyle allows you to customize the overall look of graphs from
+d within a do-file without having to fiddle around with external
+d scheme files. The advantage of grstyle over manually editing a
+d scheme file is that everything needed to reproduce your graphs
+d can be included in a single do-file.
+d 
+d KW: graphics
+d KW: scheme files
+d KW: custom graphics
+d KW: plot
+d 
+d Requires: Stata version 9.2 and palettes from SSC (q.v.)
+d 
+d Distribution-Date: 20200919
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f g\grstyle.ado
+f g\grstyle.hlp
+f g\grstyle_set.ado
+f g\grstyle_set.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N mif2dta.pkg
+D  2 Mar 2022
+U 16
+d 'MIF2DTA': module convert MapInfo Interchange Format boundary files to Stata boundary files
+d 
+d   This is a program that converts MapInfo Interchange
+d Format boundary files      into Stata boundary files to be used
+d with the latest release of the -tmap-      package.
+d 
+d KW: maps
+d KW: MapInfo
+d 
+d Requires: Stata version 9.2
+d 
+d Distribution-Date: 20080314
+d 
+d Author: Maurizio Pisati, University of Milano Bicocca - Italy
+d Support: email maurizio.pisati@@unimib.it
+d 
+f m\mif2dta.ado
+f m\mif2dta.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N moss.pkg
+D  2 Mar 2022
+U 17
+d 'MOSS': module to find multiple occurrences of substrings
+d 
+d  moss finds occurrences of substrings matching a pattern in a
+d given string variable. Depending on what is sought and what is
+d found, variables are created giving the count of occurrences
+d (always); the positions of occurrences (whenever any are found);
+d and the exact substrings found (when a regular expression defines
+d a subexpression to be returned).
+d 
+d KW:  data management
+d KW: strings
+d KW: substrings
+d KW: regular expressions
+d 
+d Requires: Stata version 9
+d 
+d Distribution-Date: 20160429
+d 
+d Author: Robert Picard, Durham University
+d Support: email picard@@netbox.com
+d 
+d Author: Nicholas J. Cox
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+f m\moss.ado
+f m\moss.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N shp2dta.pkg
+D  2 Mar 2022
+U 18
+d 'SHP2DTA': module to converts shape boundary files to Stata datasets
+d 
+d  shp2dta reads a shape (.shp) and dbase (.dbf) file from disk and
+d converts them into Stata datasets.  The shape and dbase files
+d must have the same name and be saved in the same directory.  The
+d user-written command tmap can use the two datasets that shp2dta
+d creates. shp2dta can convert only polygon shapefiles (type 5).
+d 
+d KW: tmap
+d KW: shape files
+d KW: maps
+d 
+d Requires: Stata version 9.1
+d 
+d Distribution-Date: 20150717
+d 
+d Author: Kevin Crow , StataCorp LP
+d Support: email kcrow@@stata.com
+d 
+f s\shp2dta.ado
+f s\shp2dta.hlp
+f s\shp2dta.dlg
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N spmap.pkg
+D  2 Mar 2022
+U 19
+d 'SPMAP': module to visualize spatial data
+d 
+d   spmap is aimed at visualizing several kinds of spatial data,
+d and is particularly suited for drawing thematic maps and
+d displaying the results of spatial data analyses. Proper
+d specification of spmap options and suboptions, combined with the
+d availability of properly formatted spatial data, allows the user
+d to draw several kinds of maps, including choropleth maps,
+d proportional symbol maps, pin maps, pie chart maps, and
+d noncontiguous area cartograms. spmap completely supersedes its
+d predecessor tmap.
+d 
+d KW: maps
+d KW: thematic
+d KW: spatial data
+d KW: choropleth
+d 
+d Requires: Stata version 9.2
+d 
+d Distribution-Date: 20180118
+d 
+d Author: Maurizio Pisati, University of Milano Bicocca - Italy
+d Support: email maurizio.pisati@@unimib.it
+d 
+f s\spmap.ado
+f s\spmap.hlp
+f s\spmap_arrow.ado
+f s\spmap_color.ado
+f s\spmap_diagram.ado
+f s\spmap_examples.ado
+f s\spmap_label.ado
+f s\spmap_line.ado
+f s\spmap_point.ado
+f s\spmap_polygon.ado
+f s\spmap_psl.ado
+f s\spmap_scalebar.ado
+e
+S https://raw.githubusercontent.com/benjann/palettes/master
+N palettes.pkg
+D 22 Aug 2022
+U 20
+d palettes: module providing color palettes, symbol palettes, and line pattern palettes
+d 
+d Author: Ben Jann, University of Bern, ben.jann@unibe.ch
+d 
+d Distribution-Date: 20220602
+f c\colorpalette.ado
+f c\colorcheck.ado
+f c\colorpalette.sthlp
+f c\colorcheck.sthlp
+f s\symbolpalette.hlp
+f c\colorpalette9.hlp
+f s\symbolpalette.ado
+f c\colorpalette9.ado
+f p\palettes.hlp
+f l\linepalette.ado
+f l\linepalette.hlp
+e
+S https://raw.githubusercontent.com/benjann/colrspace/master
+N colrspace.pkg
+D 22 Aug 2022
+U 21
+d colrspace: module providing a class-based color management system in Mata
+d 
+d Author: Ben Jann, University of Bern, ben.jann@unibe.ch
+d 
+d Distribution-Date: 20220530
+f c\colrspace_library_generators.sthlp
+f c\colrspace_library_namedcolors.sthlp
+f l\lcolrspace.mlib
+f c\colrspace_library_rgbmaps.sthlp
+f c\colrspace_source.sthlp
+f c\colrspace_library_lsmaps.sthlp
+f c\colrspace_library_palettes.sthlp
+f c\colrspace.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/c
+N coefplot.pkg
+D 22 Aug 2022
+U 22
+d 'COEFPLOT': module to plot regression coefficients and other results
+d 
+d   coefplot plots results from estimation commands or Stata
+d matrices. Results from multiple models or matrices can be
+d combined in a single graph. The default behavior of coefplot is
+d to draw markers for coefficients and horizontal spikes for
+d confidence intervals. However, coefplot can also produce various
+d other types of graphs.
+d 
+d KW: graphics
+d KW: coefficients
+d KW: estimation
+d 
+d Requires: Stata version 11
+d 
+d Distribution-Date: 20220421
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f c\coefplot.ado
+f c\coefplot.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/e
+N estout.pkg
+D 22 Aug 2022
+U 23
+d 'ESTOUT': module to make regression tables
+d 
+d  estout produces a table of regression results from one or
+d several models for use with spreadsheets, LaTeX, HTML, or a
+d word-processor table. eststo stores a quick copy of the active
+d estimation results for later tabulation. esttab is a wrapper for
+d estout. It displays a pretty looking publication-style regression
+d table without much typing. estadd adds additional results to the
+d e()-returns for one or several models previously fitted and
+d stored. This package subsumes the previously circulated esto,
+d esta, estadd,  and estadd_plus. An earlier version of estout is
+d available  as estout1.
+d 
+d KW: estimates
+d KW: LaTeX
+d KW: HTML
+d KW: word processor
+d KW: output
+d 
+d Requires: Stata version 8.2
+d 
+d Distribution-Date: 20220326
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f _\_eststo.ado
+f _\_eststo.hlp
+f e\estadd.ado
+f e\estadd.hlp
+f e\estout.ado
+f e\estout.hlp
+f e\eststo.ado
+f e\eststo.hlp
+f e\estpost.ado
+f e\estpost.hlp
+f e\esttab.ado
+f e\esttab.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/k
+N kobo2stata.pkg
+D 22 Aug 2022
+U 24
+d 'KOBO2STATA': module to create labelled Stata datasets from KoboToolbox
+d 
+d     kobo2stata combines the information contained in the raw data
+d file and the XLSForm, and creates labelled Stata datasets. The
+d main focus is on applying the variable labels and value labels in
+d the XLSForm to the data. There are also some secondary
+d functions, e.g. the removal of HTML tags from labels.  Please
+d read the    important remarks below on generating the input files
+d in KoboToolbox.
+d 
+d KW: data management
+d KW: Kobo Toolbox
+d 
+d Requires: Stata version 14
+d 
+d Distribution-Date: 20210723
+d 
+d Author:  Felix Schmieding
+d Support: email kobo2stata@@gmail.com
+d 
+f k\kobo2stata.ado
+f k\kobo2stata.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N mylabels.pkg
+D 22 Aug 2022
+U 25
+d 'MYLABELS': module for axis labels or ticks on transformed scales or for daily dates
+d 
+d  mylabels and myticks generate axis labels and ticks on
+d transformed scales. Their use is best explained by example. You
+d draw a graph and one axis is on a transformed square root scale.
+d You wish the axis labels to show untransformed values. For some
+d values this is easy; for example, ylabel(0 1 2 "4" 3 "9" 4 "16" 5
+d "25") says use "4" as label for 2, and so forth. For other values
+d and/or other transformations the conversion may be more difficult
+d to do in your head. The idea behind mylabels is that you feed it
+d the numeric labels you want shown and the transformation being
+d used. It will then place the appropriate specification in a local
+d macro which you name. You may then use that local macro as part
+d of a later graphics command. The idea behind myticks is similar.
+d  mydays displays a formatted list of specified days that lie
+d within the range of a tsset daily date variable describing a time
+d series and puts the numeric version of that list in a specified
+d local macro. The result may be useful for specifying axis label
+d or tick positions on graphs of time series. mydays requires Stata
+d 9.0.
+d 
+d KW: graphics
+d KW: transformations
+d KW: axis labels
+d KW: axis ticks
+d KW: daily dates
+d KW: time series
+d 
+d Requires: Stata version 8.0 (9.0 for mydays)
+d 
+d Distribution-Date: 20220515
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+d Author: Scott Merryman
+d Support: email scott.merryman@@gmail.com
+d 
+f m\mylabels.ado
+f m\mylabels.sthlp
+f m\myticks.ado
+f m\myticks.hlp
+f m\mydays.ado
+f m\mydays.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N missings.pkg
+D 23 Aug 2022
+U 26
+d 'MISSINGS': module to manage missing values
+d 
+d  missings includes utility commands for managing variables  that
+d (may) have missing values, which variously report, list  and
+d tabulate missing values; generate a variable containing  numbers
+d of missing values; and drop variables and/or observations that
+d are all missing.   missings is intended to unite and supersede
+d the author's previous commands nmissing and dropmiss.
+d 
+d KW: missings
+d KW: drop
+d KW: data management
+d KW: missing values
+d 
+d Requires: Stata version 9
+d 
+d Distribution-Date: 20170511
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+f m\missings.ado
+f m\missings.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/w
+N winsor2.pkg
+D 24 Aug 2022
+U 27
+d 'WINSOR2': module to winsorize data
+d 
+d    winsor2 can winsorize a varlist, operate with the by prefix,
+d and offers a replace option.
+d 
+d KW: winsor
+d KW: winsorize
+d KW: data management
+d 
+d Requires: Stata version 8
+d 
+d Distribution-Date: 20201125
+d 
+d Author: Yujun Lian, Department of Finance, Sun Yat-Sen University, China
+d Support: email arlionn@@163.com
+d 
+f w\winsor2.ado
+f w\winsor2.sthlp
+e
+S https://raw.githubusercontent.com/worldbank/ietoolkit/master/src
+N ietoolkit.pkg
+D  2 Mar 2023
+U 28
+d iefieldkit. DIME Analytics iefieldkit public beta
+d DIME Analytics, World Bank Group, Development Economics Research
+f i\iebaltab.ado
+f i\ieboilstart.ado
+f i\ieddtab.ado
+f i\iedorep.ado
+f i\iedropone.ado
+f i\iefolder.ado
+f i\iegitaddmd.ado
+f i\iegraph.ado
+f i\iekdensity.ado
+f i\iematch.ado
+f i\iesave.ado
+f i\ietoolkit.ado
+f i\iebaltab.sthlp
+f i\ieboilstart.sthlp
+f i\ieddtab.sthlp
+f i\iedorep.sthlp
+f i\iedropone.sthlp
+f i\iefolder.sthlp
+f i\iegitaddmd.sthlp
+f i\iegraph.sthlp
+f i\iekdensity.sthlp
+f i\iematch.sthlp
+f i\iesave.sthlp
+f i\ietoolkit.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/c
+N coefplot.pkg
+D  2 Mar 2023
+U 29
+d 'COEFPLOT': module to plot regression coefficients and other results
+d 
+d   coefplot plots results from estimation commands or Stata
+d matrices. Results from multiple models or matrices can be
+d combined in a single graph. The default behavior of coefplot is
+d to draw markers for coefficients and horizontal spikes for
+d confidence intervals. However, coefplot can also produce various
+d other types of graphs.
+d 
+d KW: graphics
+d KW: coefficients
+d KW: estimation
+d 
+d Requires: Stata version 11
+d 
+d Distribution-Date: 20230225
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f c\coefplot.ado
+f c\coefplot.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/e
+N estout.pkg
+D  2 Mar 2023
+U 30
+d 'ESTOUT': module to make regression tables
+d 
+d  estout produces a table of regression results from one or
+d several models for use with spreadsheets, LaTeX, HTML, or a
+d word-processor table. eststo stores a quick copy of the active
+d estimation results for later tabulation. esttab is a wrapper for
+d estout. It displays a pretty looking publication-style regression
+d table without much typing. estadd adds additional results to the
+d e()-returns for one or several models previously fitted and
+d stored. This package subsumes the previously circulated esto,
+d esta, estadd,  and estadd_plus. An earlier version of estout is
+d available  as estout1.
+d 
+d KW: estimates
+d KW: LaTeX
+d KW: HTML
+d KW: word processor
+d KW: output
+d 
+d Requires: Stata version 8.2
+d 
+d Distribution-Date: 20230212
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f _\_eststo.ado
+f _\_eststo.hlp
+f e\estadd.ado
+f e\estadd.hlp
+f e\estout.ado
+f e\estout.hlp
+f e\eststo.ado
+f e\eststo.hlp
+f e\estpost.ado
+f e\estpost.hlp
+f e\esttab.ado
+f e\esttab.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N missings.pkg
+D  2 Mar 2023
+U 31
+d 'MISSINGS': module to manage missing values
+d 
+d  missings includes utility commands for managing variables  that
+d (may) have missing values, which variously report, list  and
+d tabulate missing values; generate a variable containing  numbers
+d of missing values; and drop variables and/or observations that
+d are all missing.   missings is intended to unite and supersede
+d the author's previous commands nmissing and dropmiss.
+d 
+d KW: missings
+d KW: drop
+d KW: data management
+d KW: missing values
+d 
+d Requires: Stata version 12
+d 
+d Distribution-Date: 20170511
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+f m\missings.ado
+f m\missings.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/p
+N psmatch2.pkg
+D  2 Mar 2023
+U 32
+d 'PSMATCH2': module to perform full Mahalanobis and propensity score matching, common support graphing, and covariate imbalance testing
+d 
+d psmatch2 implements full Mahalanobis and propensity score
+d matching, common support graphing, and covariate imbalance
+d testing. This routine supersedes the previous 'psmatch' routine
+d of B. Sianesi. The April 2012 revision of pstest changes the
+d syntax of that command.
+d 
+d KW: propensity score
+d KW: matching
+d KW: treatment
+d 
+d Requires: Stata version 11
+d 
+d 
+d Author: Edwin Leuven, Ecole Nationale de la Statistique et Administration Economique (ENSAE)
+d Support: email edwin.leuven@@ensae.fr
+d 
+d Author: Barbara Sianesi, Institute for Fiscal Studies
+d Support: email barbara_s@@ifs.org.uk
+d 
+d Distribution-Date: 20180201
+d 
+f p\psmatch2.ado
+f p\psmatch2.sthlp
+f p\psmatch2.dlg
+f p\pstest.ado
+f p\pstest2.ado
+f p\pstest.sthlp
+f d\density2.ado
+f p\psgraph.ado
+f p\psgraph.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N schemepack.pkg
+D  2 Mar 2023
+U 33
+d 'SCHEMEPACK': module providing ready-to-use graph schemes
+d 
+d  schemepack releases a suite of graph schemes as part of The
+d Stata Guide (https://medium.com/the-stata-guide) series. See the
+d help file (help schemepack) for details after installation.
+d 
+d KW: Stata
+d KW: scheme
+d KW: graphs
+d 
+d Requires: Stata version 15
+d 
+d Distribution-Date: 20221111
+d 
+d Author: Asjad Naqvi, WU Vienna
+d Support: email asjadnaqvi@@gmail.com
+d 
+f s\schemepack.sthlp
+f s\scheme-black_brbg.scheme
+f s\scheme-black_cividis.scheme
+f s\scheme-black_hue.scheme
+f s\scheme-black_jet.scheme
+f s\scheme-black_piyg.scheme
+f s\scheme-black_ptol.scheme
+f s\scheme-black_set3.scheme
+f s\scheme-black_tableau.scheme
+f s\scheme-black_viridis.scheme
+f s\scheme-black_w3d.scheme
+f s\scheme-cblind1.scheme
+f s\scheme-gg_brbg.scheme
+f s\scheme-gg_cividis.scheme
+f s\scheme-gg_hue.scheme
+f s\scheme-gg_jet.scheme
+f s\scheme-gg_piyg.scheme
+f s\scheme-gg_ptol.scheme
+f s\scheme-gg_set3.scheme
+f s\scheme-gg_tableau.scheme
+f s\scheme-gg_viridis.scheme
+f s\scheme-gg_w3d.scheme
+f s\scheme-neon.scheme
+f s\scheme-rainbow.scheme
+f s\scheme-swift_red.scheme
+f s\scheme-tab1.scheme
+f s\scheme-tab2.scheme
+f s\scheme-tab3.scheme
+f s\scheme-ukraine.scheme
+f s\scheme-white_brbg.scheme
+f s\scheme-white_cividis.scheme
+f s\scheme-white_hue.scheme
+f s\scheme-white_jet.scheme
+f s\scheme-white_piyg.scheme
+f s\scheme-white_ptol.scheme
+f s\scheme-white_set3.scheme
+f s\scheme-white_tableau.scheme
+f s\scheme-white_viridis.scheme
+f s\scheme-white_w3d.scheme
+e
+S https://raw.githubusercontent.com/worldbank/ietoolkit/master/src
+N ietoolkit.pkg
+D  3 Jan 2024
+U 34
+d iefieldkit. DIME Analytics iefieldkit public beta
+d DIME Analytics, World Bank Group, Development Economics Research
+f i\iebaltab.ado
+f i\ieboilstart.ado
+f i\ieddtab.ado
+f i\iedorep.ado
+f i\iedropone.ado
+f i\iefolder.ado
+f i\iegitaddmd.ado
+f i\iegraph.ado
+f i\iekdensity.ado
+f i\iematch.ado
+f i\iesave.ado
+f i\ietoolkit.ado
+f i\iebaltab.sthlp
+f i\ieboilstart.sthlp
+f i\ieddtab.sthlp
+f i\iedorep.sthlp
+f i\iedropone.sthlp
+f i\iefolder.sthlp
+f i\iegitaddmd.sthlp
+f i\iegraph.sthlp
+f i\iekdensity.sthlp
+f i\iematch.sthlp
+f i\iesave.sthlp
+f i\ietoolkit.sthlp
+e
+S https://raw.githubusercontent.com/benjann/colrspace/master
+N colrspace.pkg
+D  3 Jan 2024
+U 35
+d colrspace: module providing a class-based color management system in Mata
+d 
+d Author: Ben Jann, University of Bern, ben.jann@unibe.ch
+d 
+d Distribution-Date: 20230512
+f c\colrspace_library_generators.sthlp
+f c\colrspace_library_namedcolors.sthlp
+f l\lcolrspace.mlib
+f c\colrspace_library_rgbmaps.sthlp
+f c\colrspace_source.sthlp
+f c\colrspace_library_lsmaps.sthlp
+f c\colrspace_library_palettes.sthlp
+f c\colrspace.sthlp
+e
+S https://raw.githubusercontent.com/ryanedmundkessler/simultaneous_confidence_bands/master/ado
+N estimate_supt_critical_value.pkg
+D  3 Jan 2024
+U 36
+d estimate_supt_critical_value: Stata module for computing critical value underlying simultaneous sup-t confidence bands
+d 
+d Requires: Stata version 14
+d 
+d Distribution-Date: 01262019
+d 
+d Authors: Sergey Egiev, Ryan Kessler, Michael Sielski
+d Contact: ryan.edmund.kessler@gmail.com
+d 
+f e\estimate_supt_critical_value.ado
+f e\estimate_supt_critical_value.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N stripplot.pkg
+D  3 Jan 2024
+U 37
+d 'STRIPPLOT': module for strip plots (one-way dot plots)
+d 
+d stripplot plots data as a series of marks against a single
+d     magnitude axis, horizontal or vertical. It is an Stata 8
+d  alternative to gr7, oneway or dotplot with more flexibility in
+d    several respects. Its predecessor, onewplot, remains available
+d to   users of Stata 7 or Stata 6 as a separate module.
+d 
+d KW: graphics
+d KW: dot plots
+d KW: oneway plots
+d KW: strip plots
+d KW: onewayplot
+d KW: scatter plot
+d KW: box plot
+d KW: confidence intervals
+d 
+d Requires: Stata version 8.2
+d 
+d Distribution-Date: 20231211
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+f s\stripplot.ado
+f s\stripplot.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N seq.pkg
+D 21 May 2024
+U 38
+d 'SEQ': module to generate sequences of integers
+d 
+d seq creates newvar containing one or more sequences of integers.
+d It is principally useful for quick creation of observation
+d identifiers or automatic numbering of levels of factors or
+d categorical variables. This is an improved version of the
+d software that appeared in STB-37.
+d 
+d Author: Nicholas J. Cox, University of Durham
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+d Distribution-Date: 19980426
+f s\seq.ado
+f s\seq.hlp
+e
+S http://www.stata-journal.com/software/sj14-4
+N st0362.pkg
+D 21 May 2024
+U 39
+d SJ14-4 st0362. femlogit: Implementation of...
+d femlogit: Implementation of the multinomial
+d   logit model with fixed effects
+d by Klaus Pforr, GESIS - Leibniz Institute for
+d      the Social Sciences, Mannheim, Germany
+d Support:  klaus.pforr@@gesis.org
+d After installation, type help ^femlogit^
+f f\femlogit.ado
+f m\mata_eval_moptgf2.mata
+f f\femlogit_eval_gf2.mo
+f f\femlogit.sthlp
+e
+S https://raw.githubusercontent.com/worldbank/ietoolkit/master/src
+N ietoolkit.pkg
+D 13 Jun 2024
+U 40
+d iefieldkit. DIME Analytics iefieldkit public beta
+d DIME Analytics, World Bank Group, Development Economics Research
+f i\iebaltab.ado
+f i\ieboilstart.ado
+f i\ieddtab.ado
+f i\iedorep.ado
+f i\iedropone.ado
+f i\iefolder.ado
+f i\iegitaddmd.ado
+f i\iegraph.ado
+f i\iekdensity.ado
+f i\iematch.ado
+f i\iesave.ado
+f i\ietoolkit.ado
+f i\iebaltab.sthlp
+f i\ieboilstart.sthlp
+f i\ieddtab.sthlp
+f i\iedorep.sthlp
+f i\iedropone.sthlp
+f i\iefolder.sthlp
+f i\iegitaddmd.sthlp
+f i\iegraph.sthlp
+f i\iekdensity.sthlp
+f i\iematch.sthlp
+f i\iesave.sthlp
+f i\ietoolkit.sthlp
+e
+S https://raw.githubusercontent.com/benjann/palettes/master
+N palettes.pkg
+D 13 Jun 2024
+U 41
+d palettes: module providing color palettes, symbol palettes, and line pattern palettes
+d 
+d Author: Ben Jann, University of Bern, ben.jann@unibe.ch
+d 
+d Distribution-Date: 20240523
+f c\colorpalette.ado
+f c\colorcheck.ado
+f c\colorpalette.sthlp
+f c\colorcheck.sthlp
+f s\symbolpalette.hlp
+f c\colorpalette9.hlp
+f s\symbolpalette.ado
+f c\colorpalette9.ado
+f p\palettes.hlp
+f l\linepalette.ado
+f l\linepalette.hlp
+e
+S https://raw.githubusercontent.com/benjann/colrspace/master
+N colrspace.pkg
+D 13 Jun 2024
+U 42
+d colrspace: module providing a class-based color management system in Mata
+d 
+d Author: Ben Jann, University of Bern, ben.jann@unibe.ch
+d 
+d Distribution-Date: 20240522
+f c\colrspace_library_generators.sthlp
+f c\colrspace_library_namedcolors.sthlp
+f l\lcolrspace.mlib
+f c\colrspace_library_rgbmaps.sthlp
+f c\colrspace_source.sthlp
+f c\colrspace_library_lsmaps.sthlp
+f c\colrspace_library_palettes.sthlp
+f c\colrspace.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/b
+N betterbar.pkg
+D 13 Jun 2024
+U 43
+d 'BETTERBAR': module to produce bar graphs with optional standard error bars and cross-group comparisons
+d 
+d  betterbar and betterbarci produce bar graphs with optional
+d standard error bars and cross-group comparisons.
+d 
+d KW: graphics
+d KW: bar graph
+d 
+d Requires: Stata version 13.1
+d 
+d Distribution-Date: 20200209
+d 
+d Author: Benjamin Daniels, World Bank
+d Support: email bbdaniels@@gmail.com
+d 
+f b\betterbar.ado
+f b\betterbar.sthlp
+f b\betterbarci.ado
+f b\betterbarci.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N stripplot.pkg
+D 13 Jun 2024
+U 44
+d 'STRIPPLOT': module for strip plots (one-way dot plots)
+d 
+d stripplot plots data as a series of marks against a single
+d     magnitude axis, horizontal or vertical. It is an Stata 8
+d  alternative to gr7, oneway or dotplot with more flexibility in
+d    several respects. Its predecessor, onewplot, remains available
+d to   users of Stata 7 or Stata 6 as a separate module.
+d 
+d KW: graphics
+d KW: dot plots
+d KW: oneway plots
+d KW: strip plots
+d KW: onewayplot
+d KW: scatter plot
+d KW: box plot
+d KW: confidence intervals
+d 
+d Requires: Stata version 8.2
+d 
+d Distribution-Date: 20240505
+d 
+d Author: Nicholas J. Cox, Durham University
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+f s\stripplot.ado
+f s\stripplot.sthlp
+e
+S https://raw.githubusercontent.com/worldbank/ietoolkit/master/src
+N ietoolkit.pkg
+D 10 Jul 2024
+U 45
+d 'IETOOLKIT':
+d module providing commands specially developed for Impact Evaluations
+d 
+d Requires: Stata version 12.0
+d 
+d Author: DIME Analytics
+d Contact: dimeanalytics@worldbank.org
+d URL: https://github.com/worldbank/ietoolkit/
+d 
+d Distribution-Date: 20240404
+f i\iesave.ado
+f i\iematch.ado
+f i\iekdensity.ado
+f i\iegraph.ado
+f i\iegitaddmd.ado
+f i\iefolder.ado
+f i\iedropone.ado
+f i\ieddtab.ado
+f i\ieboilstart.ado
+f i\iebaltab.ado
+f i\ietoolkit.ado
+f i\iesave.sthlp
+f i\iematch.sthlp
+f i\iekdensity.sthlp
+f i\iegraph.sthlp
+f i\iegitaddmd.sthlp
+f i\iefolder.sthlp
+f i\iedropone.sthlp
+f i\ieddtab.sthlp
+f i\ieboilstart.sthlp
+f i\iebaltab.sthlp
+f i\ietoolkit.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/w
+N wtp.pkg
+D 10 Jul 2024
+U 46
+d 'WTP': module to estimate confidence intervals for willingness to pay measures
+d 
+d wtp estimates confidence intervals for willingness to pay (WTP)
+d measures of the type -b_k/b_c, where b_c is the cost coefficient
+d and b_k is the coefficient for attribute x_k. It uses one of
+d three methods: the delta method, Fieller's method or the Krinsky
+d Robb (parametric bootstrap) method.
+d 
+d KW: willingness to pay; delta method; Fieller; Krinsky Robb
+d 
+d Requires: Stata version 9.2
+d 
+d Distribution-Date: 20071001
+d 
+d Author: Arne Risa Hole, Centre for Health Economics, University of York
+d Support: email  ah522@@york.ac.uk
+d 
+f w\wtp.ado
+f w\wtp.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/s
+N spider.pkg
+D 13 Nov 2024
+U 47
+d 'SPIDER': module for spider plots
+d 
+d  This is a Stata package for plotting spider plots.  The command
+d is based on the following guide on Medium: Spider plots.
+d 
+d KW: graphics
+d KW: spider plots. radar plots
+d 
+d Requires: Stata version 15 and palettes, colrspace from SSC
+d 
+d Distribution-Date: 20241019
+d 
+d Author: Asjad Naqvi, Austrian Institute of Economic Research (WIFO)
+d Support: email asjadnaqvi@@gmail.com
+d 
+f s\spider.ado
+f s\spider.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/l
+N labutil.pkg
+D 13 Nov 2024
+U 48
+d 'LABUTIL': modules for managing value and variable labels
+d 
+d labcopy copies value labels, or swaps them around. labdel deletes
+d  them.  lablog defines value labels for values which are base 10
+d logarithms containing the antilogged values. labcd defines value
+d labels in which decimal points and commas are  interchanged
+d compared with the Stata default. labdtch detaches value labels.
+d labmap maps numeric  values to numeric labels. labnoeq removes
+d text up to and including "==" from variable labels. labvalch
+d supersedes labcopy and labdel.   labvarch is a more general tool
+d to change variable labels.  labmask assigns the values (or
+d value labels) of one variable  to another.  These  command-line
+d tools may complement John Gleason's interactive  labedit
+d (STB-51). labvalclone clones a set of value labels under a new
+d label name.  labvalcombine combines two or more sets of value
+d labels. It requires Stata 8.
+d 
+d KW: value labels
+d KW: variable labels
+d KW: data management
+d KW: logarithm
+d 
+d Requires: Stata version 7.0 (version 8 for labvalcombine).
+d 
+d 
+d Author: Nicholas J. Cox, University of Durham
+d Support: email N.J.Cox@@durham.ac.uk
+d 
+d Distribution-Date: 20131123
+d 
+f l\labcd.ado
+f l\labcd.hlp
+f l\labcopy.ado
+f l\labcopy.hlp
+f l\labdel.ado
+f l\labdel.hlp
+f l\lablog.ado
+f l\lablog.hlp
+f l\labdtch.ado
+f l\labdtch.hlp
+f l\labmap.ado
+f l\labmap.hlp
+f l\labnoeq.ado
+f l\labnoeq.hlp
+f l\labvarch.ado
+f l\labvarch.hlp
+f l\labvalch.ado
+f l\labvalch.hlp
+f l\labmask.ado
+f l\labmask.hlp
+f l\labvalclone.ado
+f l\labvalclone.sthlp
+f l\labvalcombine.ado
+f l\labvalcombine.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/g
+N graphfunctions.pkg
+D 13 Nov 2024
+U 49
+d 'GRAPHFUNCTIONS': module providing a suite of programs to support visualization customizations
+d 
+d  This is a suite of programs to support visualization
+d customizations.
+d 
+d KW: graphics
+d KW: label wrap
+d KW: word wrap
+d 
+d Requires: Stata version 15
+d 
+d Distribution-Date: 20241019
+d 
+d Author: Asjad Naqvi, Austrian Institute of Economic Research (WIFO)
+d Support: email asjadnaqvi@@gmail.com
+d 
+f g\graphfunctions.sthlp
+f a\arc.ado
+f a\arc.sthlp
+f c\catspline.ado
+f c\catspline.sthlp
+f l\labsplit.ado
+f l\labsplit.sthlp
+f s\shape.ado
+f s\shape.sthlp
+f s\shapes.ado
+f s\shapes.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/g
+N grc1leg2.pkg
+D 13 Nov 2024
+U 50
+d 'GRC1LEG2': module to combine multiple graphs with a single common legend
+d 
+d    grc1leg2 is an enhanced version of Vince Wiggins' grc1leg.
+d Like grc1leg, grc1leg2 is a wrapper for Stata's graph    combine,
+d invoking its ability to array separate, previously drawn graphs
+d as panels in a single combined graph.    By default, the
+d characteristics of the common legend are inherited from the
+d original version of the legend in the first  component graph,
+d or in the graph specified by the option legendfrom(name).  With
+d grc1leg2's legend options, the user can    precisely control the
+d placement of the common legend within the combined graph.  Other
+d legend options allow the user to    override some of the
+d characteristics of the legend inherited from its original
+d creation as part of one of the component    graphs.
+d 
+d KW: graphics
+d KW: legend
+d 
+d Requires: Stata version 13
+d 
+d Distribution-Date: 20240812
+d 
+d Author:   Mead Over, Center for Global Development
+d Support: email MOver@@cgdev.org
+d 
+f g\grc1leg2.ado
+f g\grc1leg2.sthlp
+f g\grc1leg2_examples.ado
+f g\grc1leg2.dlg
+e
+S http://fmwww.bc.edu/repec/bocode/c
+N combomarginsplot.pkg
+D 13 Nov 2024
+U 51
+d 'COMBOMARGINSPLOT': module to combine the saved results from multiple calls to margins into one marginsplot
+d 
+d  combomarginsplot combines the saved results from multiple calls
+d to margins  into one marginsplot. combomarginsplot works by
+d appending the saved margins file, treating each as a distinct
+d level of a factor variable. By default the variable that indexes
+d the file number  is _filenumber, though an alternative variable
+d name can be specified with the filevarname() option.
+d 
+d KW: margins
+d KW: marginsplot
+d KW: cmp
+d 
+d Requires: Stata version 16
+d 
+d Distribution-Date: 20211112
+d 
+d Author: Nick Winter, University of Virginia
+d Support: email  nwinter@@virginia.edu
+d 
+f c\combomarginsplot.ado
+f c\combomp.ado
+f c\cmpmargins.ado
+f c\combomarginsplot12.ado
+f c\combomarginsplot.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/b
+N balancetable.pkg
+D 14 Nov 2024
+U 52
+d 'BALANCETABLE': module to build a balance table and print it in a LaTeX file or an Excel file
+d 
+d  The command balancetable allows checking the balance of
+d variables across subsamples (typically a treatment group and a
+d control group), by creating a table with subsample means and
+d standard deviations for the aforementioned variables, as well as
+d differences in means and corresponding standard errors (or
+d p-values). This well-formatted table is exported to LaTeX or
+d Excel, and it can be customized using several formatting options. d
+d KW: balance table
+d KW: export
+d KW: Excel
+d KW: LaTeX
+d 
+d Requires: Stata version 14 and listtab from SSC (q.v.)
+d 
+d Distribution-Date: 20181123
+d 
+d Author: Mattia Chiapello
+d Support: email chiapello.ma@@gmail.com
+d 
+f b\balancetable.ado
+f b\balancetable.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/l
+N listtab.pkg
+D 14 Nov 2024
+U 53
+d 'LISTTAB': module to list variables as rows of a TeX, HTML or word processor table
+d 
+d   listtab outputs a list of variables to the Stata log or to a
+d file as TeX, HTML or word processor table rows, which can then be
+d inserted into a TeX, HTML or word processor table by cutting and
+d pasting and/or file linking and/or embedding (eg using the TeX
+d \input command). listtab produces the table rows, but may also
+d produce a set of header lines before the table rows and/or footer
+d lines after the table rows, containing preambles and/or table
+d definitions and/or table headers and/or table footers, as
+d specified by the user.
+d 
+d KW: output
+d KW: LaTeX
+d KW: HTML
+d KW: RTF
+d 
+d Requires: Stata version 11.0
+d 
+d Distribution-Date: 20210709
+d 
+d Author: Roger Newson,  King's College London
+d Support: email roger.newson@@kcl.ac.uk
+d 
+f l\listtab.ado
+f l\listtab.sthlp
+f l\listtab_rstyle.ado
+f l\listtab_rstyle.sthlp
+f l\listtab_vars.ado
+f l\listtab_vars.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/w
+N whereis.pkg
+D 13 Mar 2025
+U 54
+d 'WHEREIS': module to keep track of ancillary programs and files
+d 
+d  Stata programs that use external programs or files that are not
+d in the ado path, for example the pandoc document converter, need
+d to know the location of the resource. The -whereis- command helps
+d users and developers alike by maintaining a directory of
+d programs, files and folders. The user stores the full path to the
+d resource by typing in Stata -whereis name location- using a
+d unique name and the full path. A program that needs the resource
+d calls -whereis name- and retrieves the location from a macro
+d -r(name)- named after the resource. An advantage over the
+d alternative of storing resource locations in global macros in
+d profile.do is that -whereis- checks that the file or folder
+d exists at the specified location. For more information, including
+d tips for users and notes for developers, see the help file or
+d visit https://data.princeton.edu/stata/whereis.
+d 
+d KW: programming
+d KW: ancillary programs
+d 
+d Requires: Stata version 14
+d 
+d Distribution-Date: 20200228
+d 
+d Author:  German Rodriguez, Princeton University
+d Support: email grodri@@princeton.edu
+d 
+f w\whereis.ado
+f w\whereis.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N markstat.pkg
+D 13 Mar 2025
+U 55
+d 'MARKSTAT': module to support literate data analysis using Stata and Markdown
+d 
+d  The markstat command can be used to combine Stata code and
+d results with comments and annotations written in Markdown,
+d producing by default a web page. If a LaTeX installation is
+d available, -markstat- can produce a PDF file from exactly the
+d same input script. The command works by separating the code from
+d the narrative, running the code through Stata, translating the
+d narrative from Markdown to HTML or LaTeX using Pandoc, and then
+d weaving the output files together. This avoids tedious cutting
+d and pasting, and promotes reproducible research.  The command
+d puts a high premium on the simplicity of the input file, which
+d emphasizes readability much in the spirit of Markdown itself. It
+d supports Stata and Mata inline code, strict code blocks with an
+d option to hide the commands, and mathematical equations. It can
+d also handle citations, resolving them using a BiBTeX database and
+d listing them at the end of the document. The command is described
+d in a forthcoming Stata Journal article, and is supported by a
+d website at http://data.princeton.edu/stata/markdown, which
+d includes installation instructions, documentation, examples, and
+d a comparison with the new tools in Stata 15.
+d 
+d KW: markdown
+d KW: data analysis
+d 
+d Requires: Stata version 14, whereis from SSC, pandoc
+d 
+d Distribution-Date: 20210603
+d 
+d Author:  German Rodriguez, Princeton University
+d Support: email grodri@@princeton.edu
+d 
+f m\markstat.ado
+f m\markstat.css
+f m\markstat.sthlp
+f m\markstat.docx
+f m\markstats5.zip
+e
+S http://fmwww.bc.edu/repec/bocode/b
+N bundle.pkg
+D 13 Mar 2025
+U 56
+d 'BUNDLE': module to bundle image files in a web page using base64 encoding
+d 
+d  Stata commands and other tools that generate web pages often
+d include images. Usually, however, the resulting documents are not
+d self-contained because all they have are links to the images. The
+d -bundle- command helps produce a stand-alone file by going
+d through the document, grabbing all images in PNG format, and
+d encoding them as text in a data URI using base64, the same format
+d as email attachments. For more information please see the help
+d file or visit http://data.princeton.edu/stata/bundle.
+d 
+d KW: HTML
+d KW: graphics
+d KW: png
+d 
+d Requires: Stata version 11
+d 
+d Distribution-Date: 20170314
+d 
+d Author:  German Rodriguez, Princeton University
+d Support: email grodri@@princeton.edu
+d 
+f b\bundle.ado
+f b\bundle.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/v
+N violinplot.pkg
+D  8 Oct 2025
+U 57
+d 'VIOLINPLOT': module to draw violin plots
+d 
+d  violinplot draws so-called violin plots that illustrate the
+d distributions of the specified variables. A violin plot is an
+d overlay of a (reflected) density estimate and a box plot.
+d 
+d KW: violin plot
+d KW: box plot
+d KW: density
+d 
+d Requires: Stata version 15 and dstat, moremata, palettes, and colrspace from SSC (q.v.)
+d 
+d Distribution-Date: 20250613
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f v\violinplot.ado
+f v\violinplot.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/d
+N dstat.pkg
+D  8 Oct 2025
+U 58
+d 'DSTAT': module to compute summary statistics and distribution functions including standard errors and optional covariate balancing
+d 
+d  dstat unites a variety of methods to describe (univariate)
+d statistical distributions. Covered are density estimation,
+d histograms, cumulative distribution functions, probability
+d distributions, quantile functions, lorenz curves, percentile
+d shares, and a large collection of summary statistics such as
+d classical and robust measures of location, scale, skewness, and
+d kurtosis, as well as inequality and poverty measures. Particular
+d features of the command are that it provides consistent standard
+d errors supporting complex sample designs for all covered
+d statistics and that the simultaneous analysis of multiple
+d variables across multiple subpopulations is possible.
+d Furthermore, the command supports covariate balancing based on
+d reweighting techniques (inverse probability weighting and entropy
+d balancing), including appropriate correction of standard errors.
+d Standard error estimation is implemented in terms of influence
+d functions, which can be stored for further analysis, for example,
+d using RIF regression.
+d 
+d KW: distribution function
+d KW: density estimation
+d KW: histogram
+d KW: quantiles,
+d 
+d Requires: Stata version 14 and moremata, coefplot from SSC (q.v.)
+d 
+d Distribution-Date: 20250926
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f d\dstat.ado
+f d\dstat_svyr.ado
+f d\dstat.sthlp
+e
+S http://fmwww.bc.edu/repec/bocode/m
+N moremata.pkg
+D  8 Oct 2025
+U 59
+d 'MOREMATA': module (Mata) to provide various functions
+d 
+d  This package includes various Mata functions. kern(): various
+d kernel functions; kint(): kernel integral functions; kdel0():
+d canonical bandwidth of kernel; quantile(): quantile function;
+d median(): median; iqrange(): inter-quartile range; ecdf():
+d cumulative distribution function; relrank(): grade
+d transformation; ranks(): ranks/cumulative frequencies; freq():
+d compute frequency counts; histogram(): produce histogram data;
+d mgof(): multinomial goodness-of-fit tests; collapse(): summary
+d statistics by subgroups; collapse(): summary statistics by
+d subgroups; gini(): Gini coefficient; sample(): draw random
+d sample; srswr(): SRS with replacement; srswor(): SRS without
+d replacement; upswr(): UPS with replacement; upswor(): UPS without
+d replacement; bs(): bootstrap estimation; bs2(): bootstrap
+d estimation; bs_report(): report bootstrap results; jk():
+d jackknife estimation; jk_report(): report jackknife results;
+d subset(): obtain subsets, one at a time; composition(): obtain
+d compositions, one by one; ncompositions(): determine number of
+d compositions; partition(): obtain partitions, one at a time;
+d npartitionss(): determine number of partitions; rsubset(): draw
+d random subset; rcomposition(): draw random composition; greedy():
+d one-to-one and one-to-many matching; ebal(): entropy balancing
+d (Stata 11 required); colvar(): variance, by column; meancolvar():
+d mean and variance, by column; variance0(): population variance;
+d meanvariance0(): mean and population variance; mse(): mean
+d squared error; colmse(): mean squared error, by column; sse():
+d sum of squared errors; colsse(): sum of squared errors, by
+d column; benford(): Benford distribution; cauchy(): cumulative
+d Cauchy-Lorentz dist.; cauchyden(): Cauchy-Lorentz density;
+d cauchytail(): reverse cumulative Cauchy-Lorentz; invcauchy():
+d inverse cumulative Cauchy-Lorentz; rbinomial(): generate binomial
+d random numbers; cebinomial(): cond. expect. of binomial r.v.;
+d root(): Brent's univariate zero finder; nrroot(): Newton-Raphson
+d zero finder; finvert(): univariate function inverter;
+d integrate_sr(): univariate function integration (Simpson's rule);
+d integrate_38(): univariate function integration (Simpson's 3/8
+d rule); ipolate(): linear interpolation; polint(): polynomial
+d inter-/extrapolation; sqrt(): square root of a symmetric positive
+d definite matrix; plot(): Draw twoway plot; _plot(): Draw twoway
+d plot; panels(): identify nested panel structure; _panels():
+d identify panel sizes; npanels(): identify number of panels;
+d nunique(): count number of distinct values; nuniqrows(): count
+d number of unique rows; isconstant(): whether matrix is constant;
+d nobs(): number of observations; colrunsum(): running sum of each
+d column; linbin(): linear binning; fastlinbin(): fast linear
+d binning; exactbin(): exact binning; makegrid(): equally spaced
+d grid points; cut(): categorize data vector; posof(): find element
+d in vector; which(): positions of nonzero elements; locate():
+d search an ordered vector; hunt(): consecutive search; cond():
+d matrix conditional operator; expand(): duplicate single
+d rows/columns; _expand(): duplicate rows/columns in place;
+d repeat(): duplicate contents as a whole; _repeat(): duplicate
+d contents in place; unorder2(): stable version of unorder();
+d jumble2(): stable version of jumble(); _jumble2(): stable version
+d of _jumble(); pieces(): break string into pieces; npieces():
+d count number of pieces; _npieces(): count number of pieces;
+d regexr(): regular expression replace; invtokens(): reverse of
+d tokens(); realofstr(): convert string into real; strexpand():
+d expand string argument; matlist(): display a (real) matrix;
+d insheet(): read spreadsheet file; infile(): read free-format
+d file; outsheet(): write spreadsheet file; callf(): pass optional
+d args to function; callf_setup(): setup for mm_callf().
+d 
+d KW: Mata
+d KW:  quantile
+d KW: median
+d KW: inter-quartile range
+d KW: integration
+d KW: cumulative distribution
+d KW: Cauchy distribution
+d KW: Cauchy-Lorentz distribution
+d KW: relative ranks
+d KW: running sum
+d KW: linear interpolation
+d KW: insheet
+d KW: infile
+d KW: outsheet
+d KW: spreadsheet
+d KW: tokens
+d KW: rowvector
+d KW: string
+d KW: real
+d KW: grid
+d KW: linear binning
+d KW: histogram
+d 
+d Requires: Stata version 11
+d 
+d Distribution-Date: 20250630
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f l\lmoremata.mlib
+f l\lmoremata10.mlib
+f l\lmoremata11.mlib
+f l\lmoremata14.mlib
+f m\mf_mm_sample.hlp
+f m\moremata.hlp
+f m\moremata_source.hlp
+f m\moremata10_source.hlp
+f m\moremata11_source.hlp
+f m\moremata14_source.hlp
+f m\mf_mm_unorder2.hlp
+f m\mf_mm_panels.hlp
+f m\mf_mm_quantile.hlp
+f m\mf_mm_strexpand.hlp
+f m\mf_mm_realofstr.hlp
+f m\mf_mm_posof.hlp
+f m\mf_mm_ipolate.hlp
+f m\mf_mm_invtokens.hlp
+f m\mf_mm_linbin.hlp
+f m\mf_mm_histogram.hlp
+f m\mf_mm_ecdf.hlp
+f m\mf_mm_colrunsum.hlp
+f m\mf_mm_rbinomial.hlp
+f m\mf_mm_insheet.hlp
+f m\mf_mm_cut.hlp
+f m\mf_mm_freq.hlp
+f m\mf_mm_colvar.hlp
+f m\mf_mm_gini.hlp
+f m\mf_mm_nunique.hlp
+f m\mf_mm_bs.hlp
+f m\mf_mm_callf.hlp
+f m\mf_mm_expand.hlp
+f m\mf_mm_finvert.hlp
+f m\mf_mm_greedy.hlp
+f m\mf_mm_jk.hlp
+f m\mf_mm_kern.hlp
+f m\mf_mm_locate.hlp
+f m\mf_mm_nobs.hlp
+f m\mf_mm_nrroot.hlp
+f m\mf_mm_polint.hlp
+f m\mf_mm_root.hlp
+f m\mf_mm_which.hlp
+f m\mf_mm_plot.hlp
+f m\mf_mm_pieces.hlp
+f m\mf_mm_benford.hlp
+f m\mf_mm_isconstant.hlp
+f m\mf_mm_mgof.hlp
+f m\mf_mm_subset.hlp
+f m\mf_mm_cauchy.hlp
+f m\mf_mm_matlist.hlp
+f m\mf_mm_cond.hlp
+f m\mf_mm_collapse.hlp
+f m\mf_mm_integrate.hlp
+f m\mf_mm_regexr.hlp
+f m\mf_mm_sqrt.hlp
+f m\mf_mm_ebal.sthlp
+f m\mf_mm_clip.hlp
+f m\mf_mm_ddens.hlp
+f m\mf_mm_density.sthlp
+f m\mf_mm_diff.hlp
+f m\mf_mm_group.hlp
+f m\mf_mm_minim.hlp
+f m\mf_mm_prod.hlp
+f m\mf_mm_ranks.hlp
+f m\mf_mm_relrank.hlp
+f m\mf_mm_seq.hlp
+f m\mf_mm_sort.hlp
+f m\mf_mm_hl.hlp
+f m\mf_mm_mloc.hlp
+f m\mf_mm_ls.hlp
+f m\mf_mm_qr.sthlp
+f m\mf_mm_areg.hlp
+f m\mf_mm_aqreg.hlp
+f m\mf_mm_hdq.hlp
+f m\mf_mm_version.hlp
+f m\mf_mm_ebalance.sthlp
+f m\mf_mm_wbal.sthlp
+f m\mf_mm_crosswalk.sthlp
+f m\mf_mm_read_csv.hlp
+f m\mf_mm_linbin2.hlp
+f m\mf_mm_loclin.hlp
+e
+S http://fmwww.bc.edu/repec/bocode/g
+N geoplot.pkg
+D 15 Oct 2025
+U 60
+d 'GEOPLOT': module to draw maps
+d 
+d  geoplot draws maps from shape files and other datasets. The
+d procedure is to first create one or several frames containing the
+d source data using geoframe and then apply geoplot to plot the
+d data from these frames. Multiple layers of elements such as
+d regions, borders, lakes, roads, labels, and symbols can be freely
+d combined. The look of the elements (e.g. their color) can be
+d varied depending on the values of variables.
+d 
+d KW: maps
+d KW: spatial data
+d KW: choropleth maps
+d 
+d Requires: Stata version 16.1 and moremata, palettes, colrspace from SSC (q.v.)
+d 
+d Distribution-Date: 20250806
+d 
+d Author: Ben Jann, University of Bern
+d Support: email jann@@soz.unibe.ch
+d 
+f g\geoplot.ado
+f g\geoplot.sthlp
+f g\geoframe.ado
+f g\geoframe.sthlp
+f _\__geoplot_layer.ado
+f l\lgeoplot_source.sthlp
+f _\_geoplot_bar.ado
+f _\_geoplot_label.ado
+f _\_geoplot_pie.ado
+f _\_geoplot_symbol.ado
+f l\lgeoplot.mlib
+e
+S http://fmwww.bc.edu/repec/bocode/b
+N boottest.pkg
+D  8 Jul 2026
+U 61
+d 'BOOTTEST': module to provide fast execution of the wild bootstrap with null imposed
+d 
+d  boottest is a post-estimation command that offers fast execution
+d of the wild bootstrap (Wu 1986) with null imposed, as recommended
+d by Cameron, Gelbach, and Miller (2008) for estimates with
+d clustered standard errors and few clusters. It also performs the
+d “score bootstrap” (Kline and Santos 2012), which adapts the
+d wild approach to Maximum Likelihood estimators. Two wrappers,
+d waldtest and scoretest, give easy access to the classical Wald
+d (1943) and Rao (1948) score/Lagrange multiplier tests. boottest
+d works after regress, cnsreg, ivreg, ivregress, ivreg2 and most
+d Stata ML-based estimation commands. boottest offers inference
+d based on multi-way clustering after many Stata estimation
+d commands that do not otherwise support it. When bootstrapping, it
+d offers a choice of Rademacher, Mammen (1993), Webb (2014), and
+d standard normal weights. boottest requires Stata version 11.2 or
+d later and runs fastest in version 13 or later.
+d 
+d KW: wild bootstrap
+d KW: Cameron
+d KW: Gelbach
+d KW: Miller
+d KW: score bootstrap
+d KW: Rao LM test
+d KW: multi-way clustering
+d 
+d Requires: Stata version 13
+d 
+d Distribution-Date: 20260609
+d 
+d Author: David Roodman
+d Support: email david@@davidroodman.com
+d 
+f b\boottest.ado
+f b\boottest.mata
+f b\boottest.sthlp
+f b\boottest_1.ado
+f a\artest.ado
+f s\scoretest.ado
+f w\waldtest.ado
+f l\lboottest.mlib
+e

@@ -1,0 +1,55 @@
+name,type,vallab,varlab
+maquis_id,long,,Restaurant (release id; order of the original id)
+week_id,long,,
+day_id,long,,
+treatment,str24,,
+sales_date,float,, Which day are you entering data for? Select date on sales sheet
+summed_sales,double,,(sum) number_sold
+daily_revenue_reported,double,,Daily revenue as reported on accounting sheet
+summed_revenues,double,,(sum) calculated_item_revenue
+revenue_discrepancy,float,,
+daily_expenses_reported,double,,Daily expenses as reported on accounting sheet
+summed_expenses,double,,(sum) expense_amount
+expenses_discrepancy,float,,
+daily_profit_reported,double,,Daily profits as reported on accounting sheet
+daily_profit,float,,
+profit_discrepancy,float,,
+day_added_from_photo,byte,,
+day_photo_verified,byte,,
+total_days_to_enter,byte,,How many days of sales and expenses sheets do you have for this maquis for this
+summed_dishes,double,,(sum) _dish_qty
+summed_dish_revenues,double,,(sum) _dish_rev
+total_bushmeat_revenue,double,,(sum) bushmeat_revenue
+total_bushmeat_sold,double,,(sum) bushmeat_qty_sold
+total_snailfrog_revenue,double,,(sum) snailfrog_revenue
+sold_bushmeat_today,float,,(max) is_bushmeat
+sold_snailfrog_today,byte,,(max) is_snail_frog
+bushmeat_revenue_share,float,,
+bushmeat_sales_share,float,,
+bushmeat_revenue_share_all,float,,
+bushmeat_sales_share_all,float,,
+week_number,long,week_number,For which week of data collection do you want to enter the data of ____ with the
+treat,long,treat_lab,
+days_open,byte,,Days open this week
+summed_sales_w,float,,
+summed_revenues_w,float,,
+summed_dishes_w,float,,
+summed_dish_revenues_w,float,,
+summed_expenses_w,float,,
+daily_profit_w,float,,
+total_bushmeat_revenue_w,float,,
+total_bushmeat_sold_w,float,,
+bushmeat_revenue_share_w,float,,
+bushmeat_sales_share_w,float,,
+bushmeat_revenue_share_all_w,float,,
+bushmeat_sales_share_all_w,float,,
+sold_bushmeat_today_w,float,,
+nonbushmeat_dishes_w,double,,"Non-wild meat dishes per day (food only, winsorized totals)"
+nonbushmeat_revenue_w,double,,"Non-wild meat revenue per day, CFA (food only)"
+nonbushmeat_dishes_all_w,double,,Non-wild meat items per day incl. drinks (robustness)
+nonbushmeat_revenue_all_w,double,,"Non-wild meat revenue per day incl. drinks, CFA (robustness)"
+phase,str17,,Intervention phase based on sales_date
+phase_num,float,phase_lbl,Intervention phase (numeric)
+has_baseline,byte,,Maquis has pre-contract accounting days
+est_sample,byte,,Estimation sample (all restaurants that started)
+enumerator,int,,Enumerator (numeric code)

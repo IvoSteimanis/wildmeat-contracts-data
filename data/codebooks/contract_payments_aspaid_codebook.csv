@@ -1,0 +1,7 @@
+name,type,vallab,varlab
+maquis_id,long,,Restaurant (release id; order of the original id)
+poster_cfa,long,,
+completer,byte,,
+contract_cfa,long,,
+contract_weeks,byte,,
+post_weeks,byte,,

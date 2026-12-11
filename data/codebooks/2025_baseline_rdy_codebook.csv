@@ -1,0 +1,161 @@
+name,type,vallab,varlab
+maquis_id,int,,Restaurant (release id; order of the original id)
+treatment,str24,,
+today,int,,
+maquis_previous,byte,yesno_only,Has this maquis already been visited in a previous data collection and has a uni
+female,byte,gender,[DO NOT READ] What is the gender of the respondent?
+contract_length,byte,,list(1 = 2-weeks; 2 = 4-weeks)
+owner,byte,owner,Are you the owner or manager of this business?
+business_age,byte,year,How many years ago did you start the business?
+workers_paid,byte,,Number of paid workers:
+workers_unpaid,byte,,Number of unpaid workers:
+opening_days,byte,,How many days per week are you open?
+serving1,byte,m_serving1,Breakfast
+serving2,byte,m_serving2,Lunch
+serving3,byte,m_serving3,Dinner
+serving4,byte,m_serving4,Drinks (alcoholic)
+tables,byte,,How many tables do you have?
+chairs,byte,,How many chairs do you have?
+customers_weekday,int,,on weekdays? (per day)
+customers_weekend,int,,on the weekend? (per day)
+total_customers,int,,
+regulars,int,,How many of your  customers are 'regulars' ? These are people you recognize as t
+meats_offered1,byte,,
+meats_offered2,byte,,
+meats_offered3,byte,,
+meats_offered4,byte,,
+meats_offered5,byte,,
+meats_offered6,byte,,
+meats_offered7,byte,,
+meats_offered8,byte,,
+meats_offered9,byte,,
+meats_offered10,byte,,
+meats_offered11,byte,,
+meats_offered12,byte,,
+meats_offered13,byte,,
+meats_offered14,byte,,
+meats_offered15,byte,,
+meats_offered66,byte,,
+meats_offered88,byte,,
+meats_offered99,byte,,
+daily_profit,byte,daily_profitey,"On a typical day, how much profit do you make? Considering all the input  cost o"
+share_bushmeat1,byte,,"Out of 10  dishes sold, how many typically contain bushmeat (agouti, biche, pang"
+share_bushmeat2,byte,share_bush,"How much of your daily profit comes from bushmeat (such as agouti, biche, pangol"
+importance_bushmeat,byte,,"Please tell me, in general, how dependent is your business on selling wild meat?"
+empirical_expectations,byte,,Make a guess of how many out of 10 maquis in this area offer bushmeat regularly?
+opinion_biodiversity,byte,,"Hunting, trading and eating bushmeat threatens wild animal populations in our fo"
+opinion_biodiversity2,byte,,Some wild animals might completely disappear from Côte d'Ivoire's forests.
+opinion_zoonoses,byte,,Diseases can spread from wild animals to humans through contact causing public h
+opinion_zoonoses2,byte,,"Bushmeat hunting, trade and consumption increase the risk of such disease outbre"
+complete,byte,yesno_only,[DO NOT READ] Did the respondent complete the survey?
+consent,float,,
+bushmeat_maquis,float,,
+no_accounting_training,float,,
+consequences_stop_bushmeat1,byte,m_consequences_stop_bushmeat1,Customer loss
+consequences_stop_bushmeat2,byte,m_consequences_stop_bushmeat2,Difficult to substitute
+consequences_stop_bushmeat3,byte,m_consequences_stop_bushmeat3,Lower profits
+consequences_stop_bushmeat4,byte,m_consequences_stop_bushmeat4,Issues with suppliers
+consequences_stop_bushmeat5,byte,m_consequences_stop_bushmeat5,Reputation concern
+consequences_stop_bushmeat6,byte,m_consequences_stop_bushmeat6,Customer disapproval
+consequences_stop_bushmeat66,byte,m_consequences_stop_bushmeat66,Other
+consequences_stop_bushmeat88,byte,m_consequences_stop_bushmeat88,Don't know
+consequences_stop_bushmeat99,byte,m_consequences_stop_bushmeat99,Will not say
+consequences_customers,byte,,Do you think you could maintain your current customer base with non-bushmeat dis
+wta_poster,byte,wta_post,Suppose you were offered a one-time payment to:  - Display an A1-size informatio
+wta_poster_certainty,byte,,How certain are you about this amount?
+poster_concern,byte,risk_poster,What is your main concern about displaying the poster?
+willingness_participate,byte,yesno_only,Would you be interested to be  contacted by us with offers for financial trainin
+decision_maker,byte,yesno_only,"Suppose you were offered such a contract,  can you take the final decision of si"
+reason_no_consent1,byte,m_reason_no_consent1,Lack of time
+reason_no_consent2,byte,m_reason_no_consent2,Distrust
+reason_no_consent3,byte,m_reason_no_consent3,Fear of negative impact
+reason_no_consent4,byte,m_reason_no_consent4,Privacy / anonymity concerns
+reason_no_consent66,byte,m_reason_no_consent66,Other
+appointment,byte,yesno_only,You said you do not have time right now. Could i come back on another day for th
+dish_days_other,byte,,1 dish_days
+dish_plates_other,byte,n_sales,1 dish_plates
+dish_price_other,byte,dish_pricey,1 dish_price
+dish_profit_other,byte,dish_profitey,1 dish_profit
+dish_days_beef,byte,,2 dish_days
+dish_plates_beef,byte,n_sales,2 dish_plates
+dish_price_beef,byte,dish_pricey,2 dish_price
+dish_profit_beef,byte,dish_profitey,2 dish_profit
+dish_days_bat,byte,,3 dish_days
+dish_plates_bat,byte,n_sales,3 dish_plates
+dish_price_bat,byte,dish_pricey,3 dish_price
+dish_profit_bat,byte,dish_profitey,3 dish_profit
+dish_days_chimpanzee,byte,,4 dish_days
+dish_plates_chimpanzee,byte,n_sales,4 dish_plates
+dish_price_chimpanzee,byte,dish_pricey,4 dish_price
+dish_profit_chimpanzee,byte,dish_profitey,4 dish_profit
+dish_days_goat,byte,,5 dish_days
+dish_plates_goat,byte,n_sales,5 dish_plates
+dish_price_goat,byte,dish_pricey,5 dish_price
+dish_profit_goat,byte,dish_profitey,5 dish_profit
+dish_days_antilope,byte,,6 dish_days
+dish_plates_antilope,byte,n_sales,6 dish_plates
+dish_price_antilope,byte,dish_pricey,6 dish_price
+dish_profit_antilope,byte,dish_profitey,6 dish_profit
+dish_days_sheep,byte,,7 dish_days
+dish_plates_sheep,byte,n_sales,7 dish_plates
+dish_price_sheep,byte,dish_pricey,7 dish_price
+dish_profit_sheep,byte,dish_profitey,7 dish_profit
+dish_days_bird,byte,,8 dish_days
+dish_plates_bird,byte,n_sales,8 dish_plates
+dish_price_bird,byte,dish_pricey,8 dish_price
+dish_profit_bird,byte,dish_profitey,8 dish_profit
+dish_days_pangolin,byte,,9 dish_days
+dish_plates_pangolin,byte,n_sales,9 dish_plates
+dish_price_pangolin,byte,dish_pricey,9 dish_price
+dish_profit_pangolin,byte,dish_profitey,9 dish_profit
+dish_days_fish,byte,,10 dish_days
+dish_plates_fish,byte,n_sales,10 dish_plates
+dish_price_fish,byte,dish_pricey,10 dish_price
+dish_profit_fish,byte,dish_profitey,10 dish_profit
+dish_days_porc,byte,,11 dish_days
+dish_plates_porc,byte,n_sales,11 dish_plates
+dish_price_porc,byte,dish_pricey,11 dish_price
+dish_profit_porc,byte,dish_profitey,11 dish_profit
+dish_days_chicken,byte,,12 dish_days
+dish_plates_chicken,byte,n_sales,12 dish_plates
+dish_price_chicken,byte,dish_pricey,12 dish_price
+dish_profit_chicken,byte,dish_profitey,12 dish_profit
+dish_days_reptiles,byte,,13 dish_days
+dish_plates_reptiles,byte,n_sales,13 dish_plates
+dish_price_reptiles,byte,dish_pricey,13 dish_price
+dish_profit_reptiles,byte,dish_profitey,13 dish_profit
+dish_days_agouti,byte,,14 dish_days
+dish_plates_agouti,byte,n_sales,14 dish_plates
+dish_price_agouti,byte,dish_pricey,14 dish_price
+dish_profit_agouti,byte,dish_profitey,14 dish_profit
+dish_days_monkey,byte,,15 dish_days
+dish_plates_monkey,byte,n_sales,15 dish_plates
+dish_price_monkey,byte,dish_pricey,15 dish_price
+dish_profit_monkey,byte,dish_profitey,15 dish_profit
+bushmeat_frequency_14,float,,
+wta_stop_bushmeat,float,wta_amount,
+wta_certainty,float,,
+bushmeat_interest,float,,
+bushmeat_willing,float,willie,
+bushmeat_profit_share1,byte,,None (0%)
+bushmeat_profit_share2,byte,,Very little (1-20%)
+bushmeat_profit_share3,byte,,Some (21-40%)
+bushmeat_profit_share4,byte,,About half (41-50%)
+bushmeat_profit_share5,byte,,Most (61-80%)
+bushmeat_profit_share6,byte,,Almost all (81-100%)
+bio_zoonoses_index,float,,mean(unstandardized items)
+participate_ft,byte,,participate_ft
+contract_offered,byte,,contract_offered
+contract_type,byte,,contract_type
+contract_accepted,byte,,contract_accepted
+started_project,byte,,started_project
+finished_project,byte,,finished_project
+contract_type_recorded,byte,,
+started_project_recorded,byte,,
+intervention,float,intie,
+participation,float,party,
+avg_daily_customers,float,,
+avg_daily_busmeat_sales,float,,
+wave,str8,,
+interviewed,byte,,Interview took place (start time recorded; replaces the timestamp)
+enumerator,int,,Enumerator (numeric code)
