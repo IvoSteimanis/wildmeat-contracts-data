@@ -39,7 +39,8 @@ keep if wave2 == 1
 * not in the attendance model: they were excluded on 2026-07-31 (IS) for an
 * apparent coverage of 119/172, which was a construction-order artefact fixed on
 * 2026-10-16 (coverage now 161/172; see _sel_covariates.do and decisions.md
-* 2026-12-11). The list is unchanged; adding them is an open question (IS).
+* 2026-12-11). The list is unchanged: the attendance model is not pre-registered,
+* and the PAP take-up model (4b) includes daily customers (IS, 2026-12-11).
 * The list lives in scripts/_sel_covariates.do (since 2026-08-13) so that this
 * script and 02_analysis_intervention_survey.do cannot drift apart again.
 do "$working_ANALYSIS/scripts/_sel_covariates.do"

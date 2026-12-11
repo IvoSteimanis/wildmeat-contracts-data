@@ -20,7 +20,8 @@
 *     short-form survey was appended, so its respondents (mostly attendees) had the
 *     two items but no average. Fixed on 2026-10-16; coverage is now 161/172, the
 *     11 missing being the never-interviewed sellers. The list was left unchanged;
-*     whether to add daily customers is open (decisions.md 2026-12-11).
+*     daily customers are not added because the attendance model is not
+*     pre-registered; the PAP take-up model includes them (decisions.md 2026-12-11).
 *   - empirical_expectations is excluded for the same reason, 266/546 non-missing.
 *     R dropped it on 2026-07-09; Stata had not followed until today.
 *   - opinion_zoonoses is the SINGLE survey item. Do not substitute zoonosis_risk,
