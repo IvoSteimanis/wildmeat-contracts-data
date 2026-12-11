@@ -216,14 +216,17 @@ esttab workshop_ame contract_lpm using ///
 * 2026-10-22: the contract-acceptance LPM among attendees is dropped from the SI table
 * (only 1 of 12 decliners has baseline data, so it cannot show anything about who
 * declines); the PAP take-up model (4) takes its place.
-* 2026-12-11: the take-up model on all 161 interviewed sellers (4b) is column 3 (main); complete case is column 4.
-esttab takeup_h1 workshop_ame takeup_pap_all takeup_pap using ///
+* 2026-12-11: the take-up model on all 161 interviewed sellers (4b) is column 2 (main); complete case is column 3.
+* 2026-12-11 (IS): the workshop-attendance model is no longer in the SI table. Attendance stands in for take-up,
+* so it would take the PAP take-up covariates; but 54 of the 57 interviewed attendees took up, so that model
+* nearly coincides with column 2. Its exploratory four-covariate version stays in probit_selection.rtf only.
+esttab takeup_h1 takeup_pap_all takeup_pap using ///
     "$working_ANALYSIS/results/tables/selection_models.tex", ///
     se(%9.3f) star(* 0.05 ** 0.01 *** 0.001) label booktabs ///
-    keep(2.participation $sel_covariates share_bushmeat1 avg_daily_customers 2.business_age 3.business_age 4.business_age 9.business_age imp_missing bio_concern) ///
+    keep(2.participation share_bushmeat1 importance_bushmeat imp_missing avg_daily_customers 2.business_age 3.business_age 4.business_age 9.business_age bio_concern opinion_zoonoses) ///
     order(2.participation share_bushmeat1 importance_bushmeat imp_missing avg_daily_customers 2.business_age 3.business_age 4.business_age 9.business_age bio_concern opinion_zoonoses) ///
     coeflabels(2.participation "Offered poster+compensation (vs poster)" 9.business_age "Business age not reported" imp_missing "Importance not reported (imputed at mean)") ///
-    mtitles("Take-up by offer (AME)" "Workshop attendance (AME)" "Take-up, PAP covariates (`pap_est')" "Take-up, complete cases (`pap_est')") ///
+    mtitles("Take-up by offer (AME)" "Take-up, PAP covariates (`pap_est')" "Take-up, complete cases (`pap_est')") ///
     stats(N, labels("Observations") fmt(%9.0f)) ///
     nonotes nonumbers replace
 
