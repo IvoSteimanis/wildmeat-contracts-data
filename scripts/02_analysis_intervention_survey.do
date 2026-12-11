@@ -441,7 +441,8 @@ restore
 * Sourced, not retyped. See scripts/_sel_covariates.do for why these four.
 * Realigned 2026-08-13 (IS): this script previously used its own set including
 * empirical_expectations and avg_daily_customers, both of which R and
-* 02_robustness_selection.do exclude on coverage grounds. Listwise deletion took
+* 02_robustness_selection.do excluded on coverage grounds (for avg_daily_customers
+* the low coverage was an artefact fixed on 2026-10-16; see _sel_covariates.do). Listwise deletion took
 * the extended and full models to N = 10 with nine regressors, after the probit
 * failed outright. Estimator note below now reports what actually ran.
 do "$working_ANALYSIS/scripts/_sel_covariates.do"
@@ -498,8 +499,8 @@ esttab takeup_simple takeup_extended takeup_full using ///
 	"Col 2: `est_extended'. Col 3: `est_full'." ///
 	"Dependent variable: started_project (=1 if contract accepted and started)." ///
 	"Sample: wild meat-selling maquis offered a contract." ///
-	"Covariates as defined in scripts/_sel_covariates.do; daily customers and" ///
-	"beliefs about other vendors are excluded for coverage, not for fit." ///
+	"Covariates as defined in scripts/_sel_covariates.do; daily customers are not" ///
+	"included, and beliefs about other vendors are excluded for coverage." ///
 	"Robust standard errors. * p<0.05, ** p<0.01, *** p<0.001.") ///
 	replace
 

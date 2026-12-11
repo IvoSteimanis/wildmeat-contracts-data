@@ -35,18 +35,13 @@ keep if wave2 == 1
 
 * --- Define covariates ---------------------------------------------------
 * The figure (r/fig_selection.R) contrasts six variables univariately. Two of
-* them, avg_daily_customers and the avg_daily_busmeat_sales built from it,
-* cannot enter a joint model here: coverage is 119/172 in the attendance frame
-* and only 18/68 in the acceptance frame, so listwise deletion would estimate
-* the acceptance model on a quarter of the attendees (complete cases 115 and 17
-* with them, 157 and 56 without). Both are therefore excluded and the exclusion
-* is stated in the table notes. Decision by IS, 2026-07-31.
-* Moved to scripts/_sel_covariates.do on 2026-08-13 so that this script and
-* 02_analysis_intervention_survey.do cannot drift apart again. The list and the
-* labels are unchanged; see that file for why these four and not others.
-* 2026-12-11: the coverage counts above are from July. In the frozen data avg_daily_customers
-* is observed for 161 of the 172 sellers (all interviewed sellers). The attendance model keeps
-* the four covariates as decided; whether to add daily customers is an open question (IS).
+* them, avg_daily_customers and the avg_daily_busmeat_sales built from it, are
+* not in the attendance model: they were excluded on 2026-07-31 (IS) for an
+* apparent coverage of 119/172, which was a construction-order artefact fixed on
+* 2026-10-16 (coverage now 161/172; see _sel_covariates.do and decisions.md
+* 2026-12-11). The list is unchanged; adding them is an open question (IS).
+* The list lives in scripts/_sel_covariates.do (since 2026-08-13) so that this
+* script and 02_analysis_intervention_survey.do cannot drift apart again.
 do "$working_ANALYSIS/scripts/_sel_covariates.do"
 
 * Coverage report for the estimation frames, so the sample sizes below are

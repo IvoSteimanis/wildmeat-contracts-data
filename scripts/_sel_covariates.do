@@ -13,10 +13,14 @@
 * after the probit failed outright and fell back to a linear probability model.
 *
 * WHY THESE FOUR, and why the obvious additions are absent:
-*   - avg_daily_customers and the avg_daily_busmeat_sales derived from it are
-*     excluded on COVERAGE, not on fit: 119/172 in the attendance frame and only
-*     18/68 in the acceptance frame. Including them takes complete cases to 17.
-*     Decision by IS, 2026-07-31, stated in the SI table notes.
+*   - avg_daily_customers and the avg_daily_busmeat_sales derived from it are not
+*     in the list. They were excluded on 2026-07-31 (IS) because coverage then
+*     appeared to be 119/172 in the attendance frame and 18/68 in the acceptance
+*     frame. That was an artefact: 01_2 built the average before the May 2025
+*     short-form survey was appended, so its respondents (mostly attendees) had the
+*     two items but no average. Fixed on 2026-10-16; coverage is now 161/172, the
+*     11 missing being the never-interviewed sellers. The list was left unchanged;
+*     whether to add daily customers is open (decisions.md 2026-12-11).
 *   - empirical_expectations is excluded for the same reason, 266/546 non-missing.
 *     R dropped it on 2026-07-09; Stata had not followed until today.
 *   - opinion_zoonoses is the SINGLE survey item. Do not substitute zoonosis_risk,
@@ -24,7 +28,7 @@
 *     opinion_zoonoses2. r/fig_selection.R uses the single item, so the scale would
 *     silently reintroduce the mismatch this file exists to prevent.
 *
-* The exclusions are coverage rules fixed in advance of these estimates, not
+* The exclusions were fixed in advance of these estimates, not
 * choices made to obtain a result. Keep it that way: if a covariate is added or
 * removed here, record the reason and the coverage in decisions.md.
 *-------------------------------------------------------------------------------------------------------
